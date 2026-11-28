@@ -43,6 +43,9 @@ Neue Ideen kommen unten in „Ideen-Speicher“, nicht mitten in die Liste.
 - ✅ 28.11.2026 (0.42) **19. Lesetexte in der Probe-Arbeit** – 2 Fragen zu einem Lesetext der Klasse (Text über der Frage), nicht bei Hausaufgaben-Codes (bleiben für alle gleich); 6 neue Texte (18 gesamt, 3 je Klasse). Später: noch mehr Texte je Klasse.
 - ✅ 28.11.2026 (0.43) **20. Abi-Lesetexte (Kl. 11–13)** – 4 Sachtexte (Globalisierung, Fake News, American Dream, Klimagerechtigkeit) mit Fragen + Abi-Aufgaben (Operatoren), auch in der Probe-Klausur; berufliche Schule nutzt Texte aus 9/10. Später: mehr Abi-Texte, Literatur-Auszüge (eigene), Mediation Deutsch → Englisch.
 - ✅ 28.11.2026 (0.44) **21. Weitere Berufsfelder** – IT und Medien, Handel und Verkauf, Lager und Logistik (Pakete b_it, b_sales, b_log; Pläne bsi/bsv/bsl, Code-Buchstaben I/V/L).
+- ✅ 28.11.2026 (0.45) **Extra: 6 weitere Lesetexte** (jetzt 4 je Klasse 5–10).
+- ⬜ **23. Lesen belohnen** – Lesetexte zählen für den Raben (z. B. 1 Feder je neu gelesenem Text mit ≥ 75 %) und erscheinen im Eltern-Bereich („gelesene Texte“). Nur hinzufügen, bestehende Federn nicht verändern.
+- ⬜ **24. Hörverstehen mit Lesetexten** – Modus „Nur hören“: Text wird vorgelesen, ohne ihn zu zeigen, dann die Fragen (Hörverstehen wie in der Klassenarbeit).
 - ⬜ **22. Größe weiter senken (bei Bedarf)** – `culture` (26 KB) nach data-more.json, mit Warte-Schutz an allen Stellen (Quiz, Duell-Codes).
 
 ## Erledigt

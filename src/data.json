@@ -35342,6 +35342,13 @@
  ],
  "news": [
   {
+   "v": "0.45",
+   "date": "2026-11-28",
+   "de": [
+    "Sechs neue Lesetexte im Schulbereich – jetzt vier für jede Klasse von 5 bis 10. Zum Beispiel: ein Flohmarkt für das Tierheim, ein Schneetag mit Plastikkiste statt Schlitten und Rollstuhlbasketball."
+   ]
+  },
+  {
    "v": "0.44",
    "date": "2026-11-28",
    "de": [
@@ -40431,6 +40438,684 @@
       "Erörtere, ob sich die Verantwortung für den Klimawandel nach vergangenen oder heutigen Emissionen richten sollte.",
       "Erörtere, ob sich die Verantwortung für den Klimawandel nach vergangenen oder heutigen Emissionen richten sollte."
      ]
+    }
+   ]
+  },
+  {
+   "id": "l5d",
+   "k": 5,
+   "t": [
+    "Der Flohmarkt",
+    "Der Flohmarkt"
+   ],
+   "lines": [
+    {
+     "pl": "On Saturday there is a flea market at our school.",
+     "tr": [
+      "Am Samstag gibt es an unserer Schule einen Flohmarkt.",
+      "Am Samstag gibt es an unserer Schule einen Flohmarkt."
+     ]
+    },
+    {
+     "pl": "My friend Lina and I have got a table together.",
+     "tr": [
+      "Meine Freundin Lina und ich haben zusammen einen Tisch.",
+      "Meine Freundin Lina und ich haben zusammen einen Tisch."
+     ]
+    },
+    {
+     "pl": "We sell old books, toys and a pink bike.",
+     "tr": [
+      "Wir verkaufen alte Bücher, Spielzeug und ein rosa Fahrrad.",
+      "Wir verkaufen alte Bücher, Spielzeug und ein rosa Fahrrad."
+     ]
+    },
+    {
+     "pl": "A little boy wants the bike, but he has only five euros.",
+     "tr": [
+      "Ein kleiner Junge möchte das Fahrrad, aber er hat nur fünf Euro.",
+      "Ein kleiner Junge möchte das Fahrrad, aber er hat nur fünf Euro."
+     ]
+    },
+    {
+     "pl": "Lina says: 'OK, you can have it for five euros and a smile.'",
+     "tr": [
+      "Lina sagt: „Okay, du kannst es für fünf Euro und ein Lächeln haben.“",
+      "Lina sagt: „Okay, du kannst es für fünf Euro und ein Lächeln haben.“"
+     ]
+    },
+    {
+     "pl": "At the end of the day we have got forty-two euros.",
+     "tr": [
+      "Am Ende des Tages haben wir zweiundvierzig Euro.",
+      "Am Ende des Tages haben wir zweiundvierzig Euro."
+     ]
+    },
+    {
+     "pl": "We give the money to the animal shelter in our town.",
+     "tr": [
+      "Wir geben das Geld dem Tierheim in unserer Stadt.",
+      "Wir geben das Geld dem Tierheim in unserer Stadt."
+     ]
+    }
+   ],
+   "q": [
+    {
+     "q": "Where is the flea market?",
+     "tr": [
+      "Wo ist der Flohmarkt?",
+      "Wo ist der Flohmarkt?"
+     ],
+     "o": [
+      "at school",
+      "in the park",
+      "at Lina's house"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What colour is the bike?",
+     "tr": [
+      "Welche Farbe hat das Fahrrad?",
+      "Welche Farbe hat das Fahrrad?"
+     ],
+     "o": [
+      "pink",
+      "blue",
+      "black"
+     ],
+     "a": 0
+    },
+    {
+     "q": "How much money does the little boy have?",
+     "tr": [
+      "Wie viel Geld hat der kleine Junge?",
+      "Wie viel Geld hat der kleine Junge?"
+     ],
+     "o": [
+      "five euros",
+      "ten euros",
+      "forty-two euros"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What do the girls do with the money?",
+     "tr": [
+      "Was machen die Mädchen mit dem Geld?",
+      "Was machen die Mädchen mit dem Geld?"
+     ],
+     "o": [
+      "They give it to the animal shelter.",
+      "They buy sweets.",
+      "They buy a new bike."
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "l6d",
+   "k": 6,
+   "t": [
+    "Der Schneetag",
+    "Der Schneetag"
+   ],
+   "lines": [
+    {
+     "pl": "Last January it snowed all night.",
+     "tr": [
+      "Letzten Januar schneite es die ganze Nacht.",
+      "Letzten Januar schneite es die ganze Nacht."
+     ]
+    },
+    {
+     "pl": "In the morning the radio said that all schools were closed.",
+     "tr": [
+      "Am Morgen sagte das Radio, dass alle Schulen geschlossen waren.",
+      "Am Morgen sagte das Radio, dass alle Schulen geschlossen waren."
+     ]
+    },
+    {
+     "pl": "Max called his friends and they met at the big hill behind the church.",
+     "tr": [
+      "Max rief seine Freunde an, und sie trafen sich am großen Hügel hinter der Kirche.",
+      "Max rief seine Freunde an, und sie trafen sich am großen Hügel hinter der Kirche."
+     ]
+    },
+    {
+     "pl": "They didn't have a sledge, so they used an old plastic box.",
+     "tr": [
+      "Sie hatten keinen Schlitten, also nahmen sie eine alte Plastikkiste.",
+      "Sie hatten keinen Schlitten, also nahmen sie eine alte Plastikkiste."
+     ]
+    },
+    {
+     "pl": "It was faster than a real sledge – and much harder to stop!",
+     "tr": [
+      "Sie war schneller als ein echter Schlitten – und viel schwerer anzuhalten!",
+      "Sie war schneller als ein echter Schlitten – und viel schwerer anzuhalten!"
+     ]
+    },
+    {
+     "pl": "At lunchtime Max's grandpa brought them hot soup in a flask.",
+     "tr": [
+      "Mittags brachte Max' Opa ihnen heiße Suppe in einer Thermoskanne.",
+      "Mittags brachte Max' Opa ihnen heiße Suppe in einer Thermoskanne."
+     ]
+    },
+    {
+     "pl": "The next day the snow melted and school started again.",
+     "tr": [
+      "Am nächsten Tag schmolz der Schnee und die Schule fing wieder an.",
+      "Am nächsten Tag schmolz der Schnee und die Schule fing wieder an."
+     ]
+    }
+   ],
+   "q": [
+    {
+     "q": "Why was there no school?",
+     "tr": [
+      "Warum fiel die Schule aus?",
+      "Warum fiel die Schule aus?"
+     ],
+     "o": [
+      "because of the snow",
+      "because it was a holiday",
+      "because the teacher was ill"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Where did the friends meet?",
+     "tr": [
+      "Wo trafen sich die Freunde?",
+      "Wo trafen sich die Freunde?"
+     ],
+     "o": [
+      "at a hill behind the church",
+      "at the station",
+      "in the school yard"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What did they use as a sledge?",
+     "tr": [
+      "Was nahmen sie als Schlitten?",
+      "Was nahmen sie als Schlitten?"
+     ],
+     "o": [
+      "an old plastic box",
+      "a door",
+      "their schoolbags"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What did Max's grandpa bring?",
+     "tr": [
+      "Was brachte Max' Opa?",
+      "Was brachte Max' Opa?"
+     ],
+     "o": [
+      "hot soup",
+      "a new sledge",
+      "gloves"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "l7d",
+   "k": 7,
+   "t": [
+    "Die Schülerzeitung",
+    "Die Schülerzeitung"
+   ],
+   "lines": [
+    {
+     "pl": "Have you ever written an article for a newspaper?",
+     "tr": [
+      "Hast du schon mal einen Artikel für eine Zeitung geschrieben?",
+      "Hast du schon mal einen Artikel für eine Zeitung geschrieben?"
+     ]
+    },
+    {
+     "pl": "Since last term I've been part of our school magazine team.",
+     "tr": [
+      "Seit dem letzten Halbjahr bin ich im Team unserer Schülerzeitung.",
+      "Seit dem letzten Halbjahr bin ich im Team unserer Schülerzeitung."
+     ]
+    },
+    {
+     "pl": "We meet every Thursday after lunch and plan the next issue.",
+     "tr": [
+      "Wir treffen uns jeden Donnerstag nach dem Mittagessen und planen die nächste Ausgabe.",
+      "Wir treffen uns jeden Donnerstag nach dem Mittagessen und planen die nächste Ausgabe."
+     ]
+    },
+    {
+     "pl": "For my first article I interviewed the caretaker, Mr Okafor.",
+     "tr": [
+      "Für meinen ersten Artikel habe ich den Hausmeister, Herrn Okafor, interviewt.",
+      "Für meinen ersten Artikel habe ich den Hausmeister, Herrn Okafor, interviewt."
+     ]
+    },
+    {
+     "pl": "I found out that he has worked at our school for twenty-five years and that he used to be a professional footballer.",
+     "tr": [
+      "Ich habe herausgefunden, dass er seit fünfundzwanzig Jahren an unserer Schule arbeitet und früher Profi-Fußballer war.",
+      "Ich habe herausgefunden, dass er seit fünfundzwanzig Jahren an unserer Schule arbeitet und früher Profi-Fußballer war."
+     ]
+    },
+    {
+     "pl": "The article was so popular that the next issue sold out in two days.",
+     "tr": [
+      "Der Artikel war so beliebt, dass die nächste Ausgabe in zwei Tagen ausverkauft war.",
+      "Der Artikel war so beliebt, dass die nächste Ausgabe in zwei Tagen ausverkauft war."
+     ]
+    },
+    {
+     "pl": "Next month we're going to interview the new head teacher.",
+     "tr": [
+      "Nächsten Monat werden wir die neue Schulleiterin interviewen.",
+      "Nächsten Monat werden wir die neue Schulleiterin interviewen."
+     ]
+    }
+   ],
+   "q": [
+    {
+     "q": "When does the team meet?",
+     "tr": [
+      "Wann trifft sich das Team?",
+      "Wann trifft sich das Team?"
+     ],
+     "o": [
+      "every Thursday after lunch",
+      "every morning",
+      "on Saturdays"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Who did the writer interview first?",
+     "tr": [
+      "Wen hat die Person zuerst interviewt?",
+      "Wen hat die Person zuerst interviewt?"
+     ],
+     "o": [
+      "the caretaker",
+      "the head teacher",
+      "a football star"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What was surprising about Mr Okafor?",
+     "tr": [
+      "Was war überraschend an Herrn Okafor?",
+      "Was war überraschend an Herrn Okafor?"
+     ],
+     "o": [
+      "He used to be a professional footballer.",
+      "He is new at the school.",
+      "He writes for a newspaper."
+     ],
+     "a": 0
+    },
+    {
+     "q": "What will they do next month?",
+     "tr": [
+      "Was machen sie nächsten Monat?",
+      "Was machen sie nächsten Monat?"
+     ],
+     "o": [
+      "interview the new head teacher",
+      "stop the magazine",
+      "sell old issues"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "l8d",
+   "k": 8,
+   "t": [
+    "Ein Tag ohne Strom",
+    "Ein Tag ohne Strom"
+   ],
+   "lines": [
+    {
+     "pl": "Last winter a storm cut off the electricity in our town for a whole day.",
+     "tr": [
+      "Letzten Winter legte ein Sturm in unserer Stadt einen ganzen Tag lang den Strom lahm.",
+      "Letzten Winter legte ein Sturm in unserer Stadt einen ganzen Tag lang den Strom lahm."
+     ]
+    },
+    {
+     "pl": "At first it felt like an adventure: candles, board games and cold pizza.",
+     "tr": [
+      "Zuerst fühlte es sich wie ein Abenteuer an: Kerzen, Brettspiele und kalte Pizza.",
+      "Zuerst fühlte es sich wie ein Abenteuer an: Kerzen, Brettspiele und kalte Pizza."
+     ]
+    },
+    {
+     "pl": "But after a few hours the house was getting colder and colder.",
+     "tr": [
+      "Aber nach ein paar Stunden wurde es im Haus immer kälter.",
+      "Aber nach ein paar Stunden wurde es im Haus immer kälter."
+     ]
+    },
+    {
+     "pl": "My phone battery was dead, so I couldn't text my friends.",
+     "tr": [
+      "Mein Handyakku war leer, also konnte ich meinen Freunden nicht schreiben.",
+      "Mein Handyakku war leer, also konnte ich meinen Freunden nicht schreiben."
+     ]
+    },
+    {
+     "pl": "Our neighbour, who has a wood stove, invited us for tea.",
+     "tr": [
+      "Unsere Nachbarin, die einen Holzofen hat, lud uns zum Tee ein.",
+      "Unsere Nachbarin, die einen Holzofen hat, lud uns zum Tee ein."
+     ]
+    },
+    {
+     "pl": "I had never really talked to her before, but she told the most amazing stories.",
+     "tr": [
+      "Ich hatte vorher nie richtig mit ihr gesprochen, aber sie erzählte die tollsten Geschichten.",
+      "Ich hatte vorher nie richtig mit ihr gesprochen, aber sie erzählte die tollsten Geschichten."
+     ]
+    },
+    {
+     "pl": "If the power hadn't gone off, I would never have got to know her.",
+     "tr": [
+      "Wäre der Strom nicht ausgefallen, hätte ich sie nie kennengelernt.",
+      "Wäre der Strom nicht ausgefallen, hätte ich sie nie kennengelernt."
+     ]
+    }
+   ],
+   "q": [
+    {
+     "q": "What caused the power cut?",
+     "tr": [
+      "Was verursachte den Stromausfall?",
+      "Was verursachte den Stromausfall?"
+     ],
+     "o": [
+      "a storm",
+      "a fire",
+      "a broken cable in the house"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What became a problem after a few hours?",
+     "tr": [
+      "Was wurde nach ein paar Stunden zum Problem?",
+      "Was wurde nach ein paar Stunden zum Problem?"
+     ],
+     "o": [
+      "It got colder in the house.",
+      "There were no candles.",
+      "The pizza was too hot."
+     ],
+     "a": 0
+    },
+    {
+     "q": "Why couldn't the writer text friends?",
+     "tr": [
+      "Warum konnte die Person den Freunden nicht schreiben?",
+      "Warum konnte die Person den Freunden nicht schreiben?"
+     ],
+     "o": [
+      "The phone battery was dead.",
+      "The friends had no phones.",
+      "Phones were not allowed."
+     ],
+     "a": 0
+    },
+    {
+     "q": "What was the good thing about the day?",
+     "tr": [
+      "Was war das Gute an dem Tag?",
+      "Was war das Gute an dem Tag?"
+     ],
+     "o": [
+      "getting to know the neighbour",
+      "a day off school",
+      "eating a lot of pizza"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "l9d",
+   "k": 9,
+   "t": [
+    "Sport ohne Grenzen",
+    "Sport ohne Grenzen"
+   ],
+   "lines": [
+    {
+     "pl": "Wheelchair basketball is one of the fastest-growing sports in Europe.",
+     "tr": [
+      "Rollstuhlbasketball ist eine der am schnellsten wachsenden Sportarten in Europa.",
+      "Rollstuhlbasketball ist eine der am schnellsten wachsenden Sportarten in Europa."
+     ]
+    },
+    {
+     "pl": "In many clubs, players with and without disabilities are allowed to play in the same team.",
+     "tr": [
+      "In vielen Vereinen dürfen Spieler mit und ohne Behinderung im selben Team spielen.",
+      "In vielen Vereinen dürfen Spieler mit und ohne Behinderung im selben Team spielen."
+     ]
+    },
+    {
+     "pl": "Sixteen-year-old Finn started playing after he had been asked by a friend who uses a wheelchair.",
+     "tr": [
+      "Der sechzehnjährige Finn fing an zu spielen, nachdem ihn ein Freund, der Rollstuhl fährt, gefragt hatte.",
+      "Der sechzehnjährige Finn fing an zu spielen, nachdem ihn ein Freund, der Rollstuhl fährt, gefragt hatte."
+     ]
+    },
+    {
+     "pl": "He was surprised at how difficult it was to control the chair and throw at the same time.",
+     "tr": [
+      "Er war überrascht, wie schwierig es war, den Stuhl zu steuern und gleichzeitig zu werfen.",
+      "Er war überrascht, wie schwierig es war, den Stuhl zu steuern und gleichzeitig zu werfen."
+     ]
+    },
+    {
+     "pl": "'In the first training I was beaten by everyone,' he laughs.",
+     "tr": [
+      "„Im ersten Training wurde ich von allen geschlagen“, lacht er.",
+      "„Im ersten Training wurde ich von allen geschlagen“, lacht er."
+     ]
+    },
+    {
+     "pl": "Today his team is ranked third in the regional league.",
+     "tr": [
+      "Heute steht sein Team auf Platz drei der Regionalliga.",
+      "Heute steht sein Team auf Platz drei der Regionalliga."
+     ]
+    },
+    {
+     "pl": "Finn says the sport has changed the way he thinks about disability.",
+     "tr": [
+      "Finn sagt, der Sport habe verändert, wie er über Behinderung denkt.",
+      "Finn sagt, der Sport habe verändert, wie er über Behinderung denkt."
+     ]
+    }
+   ],
+   "q": [
+    {
+     "q": "Who can play in the same team in many clubs?",
+     "tr": [
+      "Wer darf in vielen Vereinen im selben Team spielen?",
+      "Wer darf in vielen Vereinen im selben Team spielen?"
+     ],
+     "o": [
+      "players with and without disabilities",
+      "only professional players",
+      "only teenagers"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Why did Finn start playing?",
+     "tr": [
+      "Warum fing Finn an zu spielen?",
+      "Warum fing Finn an zu spielen?"
+     ],
+     "o": [
+      "A friend asked him.",
+      "His school made him.",
+      "He saw it on TV."
+     ],
+     "a": 0
+    },
+    {
+     "q": "What did Finn find difficult?",
+     "tr": [
+      "Was fand Finn schwierig?",
+      "Was fand Finn schwierig?"
+     ],
+     "o": [
+      "controlling the chair and throwing at the same time",
+      "finding a club",
+      "running fast"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Where is his team in the regional league?",
+     "tr": [
+      "Auf welchem Platz steht sein Team in der Regionalliga?",
+      "Auf welchem Platz steht sein Team in der Regionalliga?"
+     ],
+     "o": [
+      "third",
+      "first",
+      "last"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "l10d",
+   "k": 10,
+   "t": [
+    "Soziale Medien ab 16?",
+    "Soziale Medien ab 16?"
+   ],
+   "lines": [
+    {
+     "pl": "Several countries are discussing whether social media should be banned for children under sixteen.",
+     "tr": [
+      "Mehrere Länder diskutieren, ob soziale Medien für Kinder unter sechzehn verboten werden sollten.",
+      "Mehrere Länder diskutieren, ob soziale Medien für Kinder unter sechzehn verboten werden sollten."
+     ]
+    },
+    {
+     "pl": "Australia was among the first to pass such a law.",
+     "tr": [
+      "Australien gehörte zu den Ersten, die ein solches Gesetz beschlossen.",
+      "Australien gehörte zu den Ersten, die ein solches Gesetz beschlossen."
+     ]
+    },
+    {
+     "pl": "Supporters say that young people would be better protected from cyberbullying and harmful content.",
+     "tr": [
+      "Befürworter sagen, junge Menschen wären besser vor Cybermobbing und schädlichen Inhalten geschützt.",
+      "Befürworter sagen, junge Menschen wären besser vor Cybermobbing und schädlichen Inhalten geschützt."
+     ]
+    },
+    {
+     "pl": "Opponents point out that teenagers also use social media to stay in touch, learn and find support.",
+     "tr": [
+      "Gegner weisen darauf hin, dass Jugendliche soziale Medien auch nutzen, um in Kontakt zu bleiben, zu lernen und Unterstützung zu finden.",
+      "Gegner weisen darauf hin, dass Jugendliche soziale Medien auch nutzen, um in Kontakt zu bleiben, zu lernen und Unterstützung zu finden."
+     ]
+    },
+    {
+     "pl": "They also doubt that age checks would work, since many users simply give a false date of birth.",
+     "tr": [
+      "Sie bezweifeln außerdem, dass Alterskontrollen funktionieren würden, da viele Nutzer einfach ein falsches Geburtsdatum angeben.",
+      "Sie bezweifeln außerdem, dass Alterskontrollen funktionieren würden, da viele Nutzer einfach ein falsches Geburtsdatum angeben."
+     ]
+    },
+    {
+     "pl": "Some experts suggest that platforms should be made safer instead of keeping young people out.",
+     "tr": [
+      "Manche Experten schlagen vor, die Plattformen sicherer zu machen, statt junge Menschen auszuschließen.",
+      "Manche Experten schlagen vor, die Plattformen sicherer zu machen, statt junge Menschen auszuschließen."
+     ]
+    },
+    {
+     "pl": "Had parents and schools been involved earlier, the debate might look very different today.",
+     "tr": [
+      "Wären Eltern und Schulen früher einbezogen worden, sähe die Debatte heute vielleicht ganz anders aus.",
+      "Wären Eltern und Schulen früher einbezogen worden, sähe die Debatte heute vielleicht ganz anders aus."
+     ]
+    }
+   ],
+   "q": [
+    {
+     "q": "What is being discussed in several countries?",
+     "tr": [
+      "Was wird in mehreren Ländern diskutiert?",
+      "Was wird in mehreren Ländern diskutiert?"
+     ],
+     "o": [
+      "a social media ban for under-16s",
+      "free phones for teenagers",
+      "longer school days"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Which country was among the first to pass a law?",
+     "tr": [
+      "Welches Land gehörte zu den Ersten mit einem Gesetz?",
+      "Welches Land gehörte zu den Ersten mit einem Gesetz?"
+     ],
+     "o": [
+      "Australia",
+      "Canada",
+      "Ireland"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Why do opponents doubt that age checks would work?",
+     "tr": [
+      "Warum bezweifeln Gegner, dass Alterskontrollen funktionieren?",
+      "Warum bezweifeln Gegner, dass Alterskontrollen funktionieren?"
+     ],
+     "o": [
+      "Many users give a false date of birth.",
+      "Computers are too slow.",
+      "Parents do not want them."
+     ],
+     "a": 0
+    },
+    {
+     "q": "What do some experts suggest instead?",
+     "tr": [
+      "Was schlagen manche Experten stattdessen vor?",
+      "Was schlagen manche Experten stattdessen vor?"
+     ],
+     "o": [
+      "making platforms safer",
+      "banning phones at home",
+      "closing all apps"
+     ],
+     "a": 0
     }
    ]
   }

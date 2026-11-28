@@ -509,7 +509,7 @@ with sync_playwright() as p:
     (ok if sp.locator('[data-sg]').count() else bad)('Startcheck: Themen zum Wiederholen verlinkt')
     # 0.41: Lesetexte Klasse 7 (+ frühere Klassen eingeklappt), lesen, Fragen beantworten, Ergebnis in S.read
     nsr = sp.locator('#sc-read [data-sr]').count(); cur = sp.locator('#sc-read > .list [data-sr]').count()
-    (ok if cur == 3 and nsr >= 9 else bad)('Lesetexte: 3 für Klasse 7, %d insgesamt' % nsr)
+    (ok if cur == 4 and nsr >= 12 else bad)('Lesetexte: 4 für Klasse 7, %d insgesamt' % nsr)
     sp.click('#sc-read > .list [data-sr="l7a"]'); sp.wait_for_selector('.rd-q')
     (ok if sp.locator('.rd-line').count() >= 6 and sp.locator('.rd-q').count() == 4 and not sp.locator('#rd-check:not([disabled])').count() else bad)('Lesetext: 7 Sätze, 4 Fragen, Prüfen erst nach allen Antworten')
     for qi in range(4): sp.locator('.rd-q').nth(qi).locator('.opt').first.click()
@@ -600,7 +600,7 @@ with sync_playwright() as p:
     (ok if rx['r'] == 2 and rx['lines'] >= 6 and rx['n'] == 20 else bad)('Probe-Arbeit: 2 Fragen zu einem Lesetext (%s)' % rx)
     sp.evaluate("() => window.PSApp.go('school')"); sp.wait_for_selector('#sc-exam'); sp.click('#sc-exam'); sp.wait_for_selector('.game')
     seen = False
-    for _ in range(60):
+    for _ in range(250):
         if sp.locator('.passage p').count() >= 6: seen = True; break
         if sp.locator('.result').count(): break
         if sp.locator('#nx').count() and sp.locator('#nx').is_visible(): sp.click('#nx'); continue

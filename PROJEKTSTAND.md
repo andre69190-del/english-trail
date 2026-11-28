@@ -440,3 +440,7 @@ Datenmodell (geplant, `src/data.json` → `school`):
 - `content/beruf.py`: FIELDS + it „IT und Medien“ (Plan bsi), han „Handel und Verkauf“ (bsv), log „Lager und Logistik“ (bsl); Pakete b_it (Helpdesk-Szene, Datenschutz: nie nach Passwörtern fragen), b_sales (Umtausch im Sportgeschäft), b_log (Lieferung annehmen, Schaden dokumentieren) – je 16 Wörter, 6 Sätze, Szene. Hinten an PACKS angehängt.
 - core.js: Plan-Buchstaben I, V, L (PLAN_L/L_PLAN und alle drei Code-Muster: Duell, Ergebnis, Hausaufgabe). TX sch_niv_it/han/log. SEO-Seite Berufsschule nennt die neuen Felder.
 - progress_lock aktualisiert (99 Einheiten, 1717 Wörter). Tests: Core 82 (neu: Pläne + Codes für I/V/L), UI 273 OK.
+
+## Release 0.45 (28.11.2026) – 6 weitere Lesetexte (Samstagslauf)
+- l5d Flohmarkt, l6d Schneetag, l7d Schülerzeitung, l8d Tag ohne Strom, l9d Rollstuhlbasketball, l10d Social Media ab 16 → 28 Lesetexte (4 je Klasse 5–10 + 4 Abi).
+- UI-Test „Lesetext über der Frage“ sucht jetzt bis zu 250 Schritte (vorher 60 – bei ungünstiger Reihenfolge zu wenig). Tests: Core 82, UI 273 OK.

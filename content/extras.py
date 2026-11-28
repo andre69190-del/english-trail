@@ -282,6 +282,7 @@ NEWS = [
 ]
 
 NEWS_ALL = [
+  ('0.45', '2026-11-28', ['Sechs neue Lesetexte im Schulbereich – jetzt vier für jede Klasse von 5 bis 10. Zum Beispiel: ein Flohmarkt für das Tierheim, ein Schneetag mit Plastikkiste statt Schlitten und Rollstuhlbasketball.']),
   ('0.44', '2026-11-28', ['Für Azubis: drei neue Berufsfelder in der beruflichen Schule – IT und Medien (Helpdesk), Handel und Verkauf (Beratung und Umtausch) sowie Lager und Logistik (Lieferung annehmen). Jedes mit Wörtern, Sätzen und einer Szene zum Durchspielen.']),
   ('0.43', '2026-11-28', ['Für die Oberstufe: vier Abi-Lesetexte (Globalisierung, Fake News, American Dream, Klimagerechtigkeit) mit Verständnisfragen und echten Abi-Aufgaben wie „Summarise …“, „Analyse …“ und „Comment on …“. Auch die Probe-Klausur fragt jetzt nach einem dieser Texte.']),
   ('0.42', '2026-11-28', ['Die Probe-Klassenarbeit hat jetzt ein echtes Leseverstehen: Oben steht ein kurzer englischer Text, darunter die Frage. Außerdem gibt es sechs neue Lesetexte – zum Beispiel über ein Klassen-Meerschweinchen, einen verbrannten Geburtstagskuchen und KI in der Schule.']),
