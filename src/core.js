@@ -187,6 +187,9 @@
     return 'boss';
   }
   /* Der Brief: ein Satz pro Stadt wird lesbar, sobald die Stadt geschafft (oder per Einstufung übersprungen) ist */
+  /* 0.46: Lesen belohnen – 1 Feder je Lesetext/Buchkapitel mit mindestens 75 % (bestes Ergebnis in S.read). Kommt zu den bisherigen Federn dazu. */
+  var READ_OK = 75;
+  function readFeathers(read) { var n = 0; if (!read || typeof read !== 'object') return 0; Object.keys(read).forEach(function (k) { var v = read[k]; if (typeof v === 'number' && v >= READ_OK) n++; }); return n; }
   function letterRead(lines, st) {
     return (lines || []).map(function (l) { return !!((st.boss && st.boss[l.u]) || (st.skipped && st.skipped[l.u])); });
   }
@@ -781,7 +784,7 @@
     stripDia: stripDia, norm: norm, variants: variants, lev: lev, checkAnswer: checkAnswer,
     numToPl: numToPl, zlotyForm: zlotyForm, priceWords: priceWords,
     INTERVALS: INTERVALS, MASTERED_BOX: MASTERED_BOX, srsUpdate: srsUpdate, isDue: isDue,
-    dayKey: dayKey, addDays: addDays, weekKey: weekKey, prevWeek: prevWeek, daysInWeek: daysInWeek, daysSince: daysSince, STEPS: STEPS, nextStep: nextStep, cityRipe: cityRipe, letterRead: letterRead,
+    dayKey: dayKey, addDays: addDays, weekKey: weekKey, prevWeek: prevWeek, daysInWeek: daysInWeek, daysSince: daysSince, STEPS: STEPS, nextStep: nextStep, cityRipe: cityRipe, letterRead: letterRead, READ_OK: READ_OK, readFeathers: readFeathers,
     weekStreak: weekStreak, totalDays: totalDays,
     duelPlan: duelPlan, duelNewCode: duelNewCode, duelParse: duelParse, duelCheck: duelCheck, duelResultText: duelResultText, duelReadResult: duelReadResult, duelCompare: duelCompare, fmtTime: fmtTime, duelWeight: duelWeight, duelScore: duelScore, duelSign: duelSign, duelName: duelName, rankAdd: rankAdd, rankList: rankList, boardRead: boardRead, boardAdd: boardAdd, boardList: boardList, boardText: boardText, mergeSave: mergeSave,
     hash: hash, rng: rng, shuffle: shuffle, sample: sample,

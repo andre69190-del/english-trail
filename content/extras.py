@@ -282,6 +282,7 @@ NEWS = [
 ]
 
 NEWS_ALL = [
+  ('0.46', '2026-11-28', ['Lesen lohnt sich jetzt doppelt: Für jeden Lesetext und jedes Buchkapitel mit mindestens 75 % bekommt dein Rabe eine Feder.', 'Im Eltern-Bereich und im Wochenbericht steht jetzt auch, wie viele Texte du schon gelesen hast.']),
   ('0.45', '2026-11-28', ['Sechs neue Lesetexte im Schulbereich – jetzt vier für jede Klasse von 5 bis 10. Zum Beispiel: ein Flohmarkt für das Tierheim, ein Schneetag mit Plastikkiste statt Schlitten und Rollstuhlbasketball.']),
   ('0.44', '2026-11-28', ['Für Azubis: drei neue Berufsfelder in der beruflichen Schule – IT und Medien (Helpdesk), Handel und Verkauf (Beratung und Umtausch) sowie Lager und Logistik (Lieferung annehmen). Jedes mit Wörtern, Sätzen und einer Szene zum Durchspielen.']),
   ('0.43', '2026-11-28', ['Für die Oberstufe: vier Abi-Lesetexte (Globalisierung, Fake News, American Dream, Klimagerechtigkeit) mit Verständnisfragen und echten Abi-Aufgaben wie „Summarise …“, „Analyse …“ und „Comment on …“. Auch die Probe-Klausur fragt jetzt nach einem dieser Texte.']),
@@ -360,7 +361,7 @@ GUIDE = {
     ['Blitz, Memory, Stadt-Land-Fluss, Zungenbrecher', 'Schnelle Spiele für zwischendurch.'],
     ['KI-Gespräch', 'Unterhalte dich auf Englisch – passend zu deiner Klasse.']]},
   {'ico': '🏅', 't': 'Sammeln & Belohnungen', 'go': 'album', 'items': [
-    ['Mein Rabe', 'Gestalte deinen eigenen Raben. Federn bekommst du fürs Üben (1 pro 50 XP, 2 pro gefundenem Raben, 1 Extra-Feder pro 5 selbst geschriebenen Wörtern).'],
+    ['Mein Rabe', 'Gestalte deinen eigenen Raben. Federn bekommst du fürs Üben (1 pro 50 XP, 2 pro gefundenem Raben, 1 Extra-Feder pro 5 selbst geschriebenen Wörtern, 1 Feder pro Lesetext oder Buchkapitel mit mindestens 75 %).'],
     ['Raben-Album', 'Sammle 24 Raben auf deiner Reise.'],
     ['Wochenziel statt Tages-Druck', 'Ein Tag Pause ist kein Problem – es zählt die Woche.'],
     ['Joker', '50:50, Tipp und Pause-Joker für schwere Fragen.']]},

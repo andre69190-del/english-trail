@@ -6,7 +6,7 @@ Speichern in localStorage, Freischalten per Stadtprüfung und Dark Mode.
 Aufruf: python3 tests/ui_test.py [--shots]    (Screenshots nach tests/shots/)
 Voraussetzung: pip install playwright && python3 -m playwright install chromium
 """
-import os, sys, pathlib
+import os, re, sys, pathlib
 from playwright.sync_api import sync_playwright
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -294,14 +294,14 @@ with sync_playwright() as p:
     page.evaluate("(i) => window.PSApp.startMode('scene', i)", ix); (ok if play_through(page) else bad)('Alltags-Paket Restaurant: Szene spielbar')
 
     # Mein Rabe (C): Federn nur aus XP/Raben, freischalten, bleibt gespeichert
-    page.evaluate("() => { const s = window.PSApp.state(); s._xp = s.xp; s.xp = 150; s._kr = s.krasnale; s.krasnale = []; window.PSApp.go('album'); }")
+    page.evaluate("() => { const s = window.PSApp.state(); s._xp = s.xp; s.xp = 150; s._kr = s.krasnale; s.krasnale = []; s._rd = s.read; s.read = {}; window.PSApp.go('album'); }")
     page.click('[data-rvopen]'); page.wait_for_selector('[data-rv]')
     page.click('[data-rv="hat:crown"]'); page.wait_for_timeout(100)
     (ok if page.evaluate("() => window.PSApp.state().raven.on.hat") == 'none' else bad)('Mein Rabe: zu wenig Federn → nichts freigeschaltet')
     page.click('[data-rv="hat:cap"]'); page.wait_for_timeout(100)
     rv = page.evaluate("() => window.PSApp.state().raven")
     (ok if rv['on']['hat'] == 'cap' and 'hat:cap' in rv['own'] and '🪶 0' in page.inner_text('main') else bad)('Mein Rabe: Cap für 3 Federn freigeschaltet (%s)' % rv)
-    page.evaluate("() => { const s = window.PSApp.state(); s.xp = s._xp; s.krasnale = s._kr; delete s._xp; delete s._kr; }")
+    page.evaluate("() => { const s = window.PSApp.state(); s.xp = s._xp; s.krasnale = s._kr; s.read = s._rd; delete s._xp; delete s._kr; delete s._rd; }")
     col = page.evaluate("() => getComputedStyle(document.querySelector('[data-rv][aria-pressed=true]')).color") ; bgc = page.evaluate("() => getComputedStyle(document.querySelector('[data-rv][aria-pressed=true]')).backgroundColor")
     (ok if col != bgc else bad)('Gewählter Chip lesbar (Text ≠ Hintergrund)')
     # 0.35: Eltern-Bereich mit PIN
@@ -311,6 +311,7 @@ with sync_playwright() as p:
     page.fill('#pa-p1', '1234'); page.fill('#pa-p2', '1234'); page.click('#pa-set'); page.wait_for_selector('.pa-tab')
     pin = page.evaluate("() => window.PSApp.state().parent.pin")
     (ok if pin and '1234' not in pin and page.locator('.pa-day').count() == 14 and page.locator('.pa-tab tr').count() == 5 else bad)('Eltern: PIN nur als Hash, Übersicht 14 Tage + 4 Wochen')
+    (ok if 'Gelesene Texte' in page.inner_text('#pa-read') else bad)('Eltern: gelesene Texte angezeigt')
     page.click('#pa-goal [data-v="5"]'); page.wait_for_timeout(100)
     (ok if page.evaluate("() => window.PSApp.state().goal") == 5 else bad)('Eltern: Wochenziel ändern')
     page.uncheck('#pa-chat'); page.click('#pa-lock'); page.wait_for_selector('#pa-open')
@@ -518,6 +519,23 @@ with sync_playwright() as p:
     (ok if isinstance(srv, int) and 0 <= srv <= 100 else bad)('Lesetext: Ergebnis gespeichert (%s %%)' % srv)
     sp.click('#sr-done'); sp.wait_for_selector('#sc-read')
     (ok if sp.locator('#sc-read [data-sr="l7a"] .badge.num').count() == 1 else bad)('Lesetext: Ergebnis in der Liste')
+    # 0.46: Lesen belohnen – Text mit allen richtigen Antworten bringt 1 Feder, Eltern-Bereich zeigt gelesene Texte
+    rvf = lambda: int(re.search(r'🪶\s*(-?\d+)', sp.inner_text('main')).group(1)) - sp.evaluate("() => Math.floor((window.PSApp.state().xp || 0) / 50)")   # ohne XP-Federn
+    sp.evaluate("() => window.PSApp.go('album')"); sp.wait_for_selector('[data-rvopen]'); f_before = rvf()
+    sp.evaluate("() => window.PSApp.go('sread', 'l7b')"); sp.wait_for_selector('.rd-q')
+    ans = sp.evaluate("() => window.PSApp.data().sread.find(x => x.id === 'l7b').q.map(q => q.a)")
+    for qi, a in enumerate(ans): sp.click('.rd-q [data-q="%d"][data-k="%d"]' % (qi, a))
+    sp.click('#rd-check'); sp.wait_for_selector('#sr-res'); sp.wait_for_timeout(1400)
+    (ok if 'Feder fürs Lesen' in sp.inner_text('body') else bad)('Lesen belohnen: Hinweis +1 Feder')
+    sp.evaluate("() => window.PSApp.go('album')"); sp.wait_for_selector('[data-rvopen]')
+    (ok if rvf() == f_before + 1 else bad)('Lesen belohnen: genau 1 Feder mehr (%d → %d)' % (f_before, rvf()))
+    sp.evaluate("() => window.PSApp.go('sread', 'l7b')"); sp.wait_for_selector('.rd-q'); sp.click('#rd-again')
+    for qi, a in enumerate(ans): sp.click('.rd-q [data-q="%d"][data-k="%d"]' % (qi, a))
+    sp.click('#rd-check'); sp.wait_for_selector('#sr-res')
+    sp.evaluate("() => window.PSApp.go('album')"); sp.wait_for_selector('[data-rvopen]')
+    (ok if rvf() == f_before + 1 else bad)('Lesen belohnen: derselbe Text bringt keine zweite Feder')
+    sp.evaluate("() => window.PSApp.go('school')"); sp.wait_for_selector('#par-txt')
+    (ok if re.search(r'Gelesene Texte: \d+ \(davon [1-9]\d* mit mindestens 75 %\)', sp.inner_text('#par-txt')) else bad)('Eltern-Bericht: Zeile gelesene Texte')
     # Wechsel mit Warnung und Bestätigung
     sp.click('#sc-edit'); sp.click('#sc-g [data-v="8"]'); sp.click('#sc-save'); sp.wait_for_selector('#sc-conf')
     sp.click('#sc-conf-no'); sp.wait_for_timeout(150)

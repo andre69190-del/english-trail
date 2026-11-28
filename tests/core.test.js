@@ -775,3 +775,9 @@ test('0.44: weitere Berufsfelder IT, Handel, Logistik – eigene Pläne und Code
   });
   const old = C.schPlanObj(DATA, 'bst'); assert.ok(!old.p.b_it && old.p.b_tech === 11, 'alte Pläne unverändert');
 });
+
+test('0.46: Lesen belohnen – 1 Feder je Text/Kapitel mit mindestens 75 %', () => {
+  assert.equal(C.READ_OK, 75);
+  assert.equal(C.readFeathers(undefined), 0); assert.equal(C.readFeathers(null), 0); assert.equal(C.readFeathers({}), 0);
+  assert.equal(C.readFeathers({ l5a: 75, l5b: 74, l6a: 100, gcw: 67, abd: 100, bad: '100' }), 3);
+});

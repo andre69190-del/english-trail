@@ -444,3 +444,9 @@ Datenmodell (geplant, `src/data.json` → `school`):
 ## Release 0.45 (28.11.2026) – 6 weitere Lesetexte (Samstagslauf)
 - l5d Flohmarkt, l6d Schneetag, l7d Schülerzeitung, l8d Tag ohne Strom, l9d Rollstuhlbasketball, l10d Social Media ab 16 → 28 Lesetexte (4 je Klasse 5–10 + 4 Abi).
 - UI-Test „Lesetext über der Frage“ sucht jetzt bis zu 250 Schritte (vorher 60 – bei ungünstiger Reihenfolge zu wenig). Tests: Core 82, UI 273 OK.
+
+## Release 0.46 (28.11.2026) – Lesen belohnen (AUTOPLAN 23, Samstagslauf abends)
+- core.js: `READ_OK = 75`, `readFeathers(read)` zählt Einträge in `S.read` (Lesetexte + Buchkapitel Trail 3) mit bestem Ergebnis ≥ 75 %. `rvEarned()` = bisherige Federn **+** `readFeathers(S.read)` – nur hinzugefügt, bestehende Federn/Käufe bleiben (kein neues Speicherfeld, `S.read` gab es schon).
+- Toast „🪶 +1 Feder fürs Lesen!“, wenn ein Text erstmals ≥ 75 % erreicht (Schul-Lesetext und Buchkapitel). Hinweis: Buchkapitel haben 3 Fragen → Feder nur bei 3/3.
+- Eltern-Bereich (`#pa-read`) und Wochenbericht: „Gelesene Texte: n (davon g mit mindestens 75 %)“. Texte `rv_how` und Anleitung „Mein Rabe“ ergänzt.
+- Tests: Core 83 (readFeathers), UI 278 OK (Feder +1, keine zweite Feder für denselben Text, Eltern-Ansicht, Bericht). Kein neuer Datenfluss → Datenschutz unverändert.

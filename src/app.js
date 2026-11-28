@@ -204,7 +204,7 @@
       vc_auto: 'Automatisch (empfohlen)', vc_apple: 'Auf iPhone/iPad/Mac: Wähl nur Stimmen, die unter Einstellungen → Bedienungshilfen → Gesprochene Inhalte → Stimmen → Englisch geladen sind – sonst bleibt es stumm.',
       par_title: 'Bericht für Eltern', par_d: 'Ein kurzer Überblick zum Teilen, z. B. per Messenger. Nur Zahlen von diesem Gerät, kein Name.', par_share: 'Bericht teilen', par_h: 'English Trail – Wochenbericht (Klasse {g})', par_week: 'Diese Woche: an {d} von {goal} Tagen geübt · {n} neue Wörter · {r} richtig, {w} falsch', par_words: 'Sicher gelernte Wörter insgesamt: {m}', par_mine: 'Eigene Buch-Vokabeln: {n} in {u} Units', par_exam: 'Beste Probe-Klassenarbeit: {p} % (Note {m})', par_noexam: 'Probe-Klassenarbeit: noch nicht geschrieben', par_hard: 'Knifflige Wörter:', sync_u16: 'Ich bin 16 oder älter – oder meine Eltern sind einverstanden.', sync_u16_need: 'Bitte bestätige zuerst: 16 oder älter oder Einverständnis der Eltern.',
       hw: 'Hausaufgabe per Code', hw_d: 'Deine Lehrkraft oder jemand aus der Klasse hat einen Code geschickt? Eingeben – alle bekommen dieselben Fragen.', hw_go: 'Los', hw_bad: 'Diesen Code kenne ich nicht. Er sieht so aus: HA7-P3-T5', hw_make: 'Als Hausaufgaben-Code teilen', hw_made: 'Code:', hw_share: 'Englisch-Hausaufgabe (Klasse {g}): Code {c} in English Trail unter Schule → Hausaufgabe eingeben.', hw_done: 'Erledigt:', hw_res: 'Ergebnis teilen', hw_res_t: 'Hausaufgabe {c} erledigt: {p} %',
-      rv_title: 'Mein Rabe', rv_open: 'Gestalten', rv_feathers: 'Federn', rv_how: 'Federn verdienst du nur durchs Üben: 1 Feder pro 50 XP, 2 für jeden gefundenen Raben und 1 Extra-Feder für je 5 selbst geschriebene Wörter.', rv_wfeather: '🪶 +1 Feder fürs Selbstschreiben!', rv_fair: 'Keine Käufe, kein Geld, keine Werbung. Alles, was du freischaltest, bleibt deins.', rv_need: 'Dir fehlen noch {n} Federn – weiter üben!', rv_got: 'Freigeschaltet!', rv_name_ph: 'Name deines Raben', rv_c_col: 'Gefieder', rv_c_hat: 'Kopf', rv_c_neck: 'Hals', rv_c_eyes: 'Augen', rv_c_extra: 'Dabei', rv_c_bg: 'Hintergrund', rv_col_black: 'Schwarz', rv_col_night: 'Nachtblau', rv_col_grey: 'Grau', rv_col_purple: 'Lila', rv_col_green: 'Grün', rv_col_white: 'Weiß', rv_col_gold: 'Gold', rv_hat_none: 'Nichts', rv_hat_cap: 'Cap', rv_hat_beanie: 'Mütze', rv_hat_crown: 'Krone', rv_hat_wizard: 'Zauberhut', rv_hat_tophat: 'Zylinder', rv_hat_cowboy: 'Cowboyhut', rv_neck_none: 'Nichts', rv_neck_scarf: 'Schal rot', rv_neck_scarfb: 'Schal blau', rv_neck_bow: 'Fliege', rv_neck_medal: 'Medaille', rv_eyes_none: 'Normal', rv_eyes_round: 'Brille', rv_eyes_sun: 'Sonnenbrille', rv_eyes_star: 'Glitzerstern', rv_extra_none: 'Nichts', rv_extra_phones: 'Kopfhörer', rv_extra_ball: 'Fußball', rv_extra_book: 'Buch', rv_extra_guitar: 'Gitarre', rv_extra_pad: 'Controller', rv_bg_sky: 'Himmel', rv_bg_grass: 'Wiese', rv_bg_sunset: 'Abendrot', rv_bg_night: 'Nacht', rv_bg_london: 'London',
+      rv_title: 'Mein Rabe', rv_open: 'Gestalten', rv_feathers: 'Federn', rv_how: 'Federn verdienst du nur durchs Üben: 1 Feder pro 50 XP, 2 für jeden gefundenen Raben und 1 Extra-Feder für je 5 selbst geschriebene Wörter und 1 Feder für jeden Lesetext oder jedes Buchkapitel mit mindestens 75 %.', rd_feather: '🪶 +1 Feder fürs Lesen!', pa_read: 'Gelesene Texte: {n} · davon {g} mit mindestens 75 % (je 1 Feder)', pa_read_none: 'Gelesene Texte: noch keine', par_read: 'Gelesene Texte: {n} (davon {g} mit mindestens 75 %)', rv_wfeather: '🪶 +1 Feder fürs Selbstschreiben!', rv_fair: 'Keine Käufe, kein Geld, keine Werbung. Alles, was du freischaltest, bleibt deins.', rv_need: 'Dir fehlen noch {n} Federn – weiter üben!', rv_got: 'Freigeschaltet!', rv_name_ph: 'Name deines Raben', rv_c_col: 'Gefieder', rv_c_hat: 'Kopf', rv_c_neck: 'Hals', rv_c_eyes: 'Augen', rv_c_extra: 'Dabei', rv_c_bg: 'Hintergrund', rv_col_black: 'Schwarz', rv_col_night: 'Nachtblau', rv_col_grey: 'Grau', rv_col_purple: 'Lila', rv_col_green: 'Grün', rv_col_white: 'Weiß', rv_col_gold: 'Gold', rv_hat_none: 'Nichts', rv_hat_cap: 'Cap', rv_hat_beanie: 'Mütze', rv_hat_crown: 'Krone', rv_hat_wizard: 'Zauberhut', rv_hat_tophat: 'Zylinder', rv_hat_cowboy: 'Cowboyhut', rv_neck_none: 'Nichts', rv_neck_scarf: 'Schal rot', rv_neck_scarfb: 'Schal blau', rv_neck_bow: 'Fliege', rv_neck_medal: 'Medaille', rv_eyes_none: 'Normal', rv_eyes_round: 'Brille', rv_eyes_sun: 'Sonnenbrille', rv_eyes_star: 'Glitzerstern', rv_extra_none: 'Nichts', rv_extra_phones: 'Kopfhörer', rv_extra_ball: 'Fußball', rv_extra_book: 'Buch', rv_extra_guitar: 'Gitarre', rv_extra_pad: 'Controller', rv_bg_sky: 'Himmel', rv_bg_grass: 'Wiese', rv_bg_sunset: 'Abendrot', rv_bg_night: 'Nacht', rv_bg_london: 'London',
       seo_link_rs: 'Realschule und GMS BW', seo_link_nw: 'Gymnasium NRW', seo_link_by: 'Gymnasium Bayern', seo_link_ni: 'Gymnasium Niedersachsen', seo_link_he: 'Gymnasium Hessen', seo_link_rp: 'Rheinland-Pfalz', seo_link_sn: 'Gymnasium Sachsen', seo_link_bb: 'Berlin/Brandenburg', seo_link_shh: 'Schleswig-Holstein/Hamburg', seo_link_ost: 'Thüringen/Sachsen-Anhalt/MV', seo_link_slhb: 'Saarland/Bremen', seo_link: 'Englisch Klasse 5–10',
       ph_title: 'Vokabeln per Foto', ph_d: 'Fotografiere die Vokabelseite aus deinem Englischbuch. Die App liest die Wörter – du prüfst sie kurz und übernimmst sie mit deiner Unit.', ph_or: 'Oder Wort für Wort eintippen:', ph_take: 'Foto aufnehmen oder auswählen', ph_tips: 'Tipps: Buch flach hinlegen, gutes Licht, nur die Vokabelseite, Handy gerade halten. Das Foto bleibt auf deinem Gerät. Beim ersten Mal lädt die App einmalig ca. 8 MB (am besten im WLAN).', ph_load: 'Texterkennung wird geladen …', ph_read: 'Lese die Wörter …', ph_found: '{n} Wörter erkannt – bitte unten prüfen, verbessern und dann übernehmen.', ph_none: 'Ich konnte keine Wörter erkennen. Versuch es mit mehr Licht und das Buch ganz gerade fotografieren.', ph_fail: 'Das hat nicht geklappt. Bitte noch einmal versuchen.', ph_offline: 'Für das erste Foto braucht die App einmal Internet.',
       sw_title: 'Selbst schreiben', sw_d: 'Alle Wörter, die du schon kennst – selbst eintippen. Bringt Extra-Federn für deinen Raben!', sw_few: 'Lerne erst ein paar Wörter – dann kannst du sie hier selbst schreiben.', sw_first: 'Anfangsbuchstabe', sw_end: 'Selbst geschrieben: {p} % richtig. Schreiben merkt man sich am besten!', wm_title: 'Schreib-Moment!', wm_d: 'Dieses Wort kennst du schon – schreib es diesmal selbst.', wm_set: 'Ab und zu ein bekanntes Wort selbst schreiben (empfohlen)',
@@ -730,6 +730,7 @@
       t('par_week').replace('{d}', days).replace('{goal}', S.goal).replace('{n}', L0.n || 0).replace('{r}', L0.r || 0).replace('{w}', L0.w || 0),
       t('par_words').replace('{m}', masteredCount()).replace('{k}', g),
       t('par_mine').replace('{n}', mw).replace('{u}', Object.keys(mine).length),
+      readLine('par'),
       S.schoolBest && S.schoolBest[g] != null ? t('par_exam').replace('{p}', S.schoolBest[g]).replace('{m}', C.schoolMark(S.schoolBest[g])) : t('par_noexam'),
       (S.mistakes || []).length ? t('par_hard') + ' ' + S.mistakes.map(byId).filter(Boolean).slice(0, 5).map(function (x) { return x.w[0]; }).join(', ') : '',
       SITE];
@@ -741,6 +742,8 @@
   var PAR = { open: false, bad: 0, until: 0, step: '' };
   function parHash(pin) { return 'h' + C.hash('english-trail-parent|' + pin); }
   function parSt() { var p = S.parent = S.parent || {}; return p; }
+  /* 0.46: gelesene Texte (Lesetexte + Buchkapitel) für Eltern-Bereich und Bericht */
+  function readLine(k) { var rd = S.read || {}, n = Object.keys(rd).length; return !n && k === 'pa' ? t('pa_read_none') : t(k + '_read').replace('{n}', n).replace('{g}', C.readFeathers(rd)); }
   function renderParent() {
     var p = parSt(), back = '<button class="btn ghost" id="back" style="justify-self:start;padding-left:0">← ' + esc(t('back')) + '</button><h1>👪 ' + esc(t('pa_title')) + '</h1>', html = back;
     if (!p.pin || PAR.step === 'new') {
@@ -762,6 +765,7 @@
       html += '<section class="card stack"><h2>' + esc(t('pa_act')) + '</h2><div class="pa-days" aria-label="' + esc(t('pa_days14')) + '">' + days.join('') + '</div><p class="small muted">' + esc(t('pa_days14')) + '</p>' +
         '<div style="overflow-x:auto"><table class="pa-tab small"><tr><th></th><th scope="col">' + esc(t('pa_c_days')) + '</th><th scope="col">XP</th><th scope="col">' + esc(t('pa_c_new')) + '</th><th scope="col">' + esc(t('pa_c_rw')) + '</th></tr>' + rows.join('') + '</table></div></section>' +
         '<section class="card stack"><h2>' + esc(t('pa_words')) + '</h2><p class="small num">' + esc(t('pa_words_d').replace('{m}', masteredCount()).replace('{s}', Object.keys(S.cards || {}).length)) + '</p>' +
+        '<p class="small num" id="pa-read">' + esc(readLine('pa')) + '</p>' +
         (hard.length ? '<p class="small"><b>' + esc(t('par_hard')) + '</b> ' + hard.map(function (x) { return '<span class="badge" lang="en">' + esc(x.w[0]) + '</span>'; }).join(' ') + '</p>' : '') + '</section>' +
         (sc.grade ? '<section class="card stack"><h2>' + esc(t('pa_school')) + '</h2><p class="small">' + esc(t('sch_grade').replace('{g}', sc.grade)) + (sc.unit ? ' · ' + esc(sc.unit) : '') + '</p>' +
           Object.keys(best).sort().map(function (g) { return '<p class="small num">' + esc(t('par_exam').replace('{p}', best[g]).replace('{m}', C.schoolMark(best[g]))) + ' (' + esc(t('sch_grade').replace('{g}', g)) + ')</p>'; }).join('') + '</section>' : '') +
@@ -938,7 +942,7 @@
   };
   function rvState() { var r = S.raven = S.raven || {}; r.on = r.on || { col: 'black', hat: 'none', neck: 'none', eyes: 'none', extra: 'none', bg: 'sky' }; r.own = r.own || []; return r; }
   function rvPart(k, id) { var a = RV_PARTS[k]; for (var i = 0; i < a.length; i++) if (a[i][0] === id) return a[i]; return a[0]; }
-  function rvEarned() { return Math.floor((S.xp || 0) / 50) + 2 * (S.krasnale || []).length + Math.floor((S.wrOk || 0) / 5); }
+  function rvEarned() { return Math.floor((S.xp || 0) / 50) + 2 * (S.krasnale || []).length + Math.floor((S.wrOk || 0) / 5) + C.readFeathers(S.read); }   /* 0.46: + 1 Feder je gelesenem Text (≥ 75 %) */
   function rvSpent() { var r = rvState(), n = 0; r.own.forEach(function (key) { var p = key.split(':'); n += rvPart(p[0], p[1])[2]; }); return n; }
   function rvOwns(k, id) { return rvPart(k, id)[2] === 0 || rvState().own.indexOf(k + ':' + id) >= 0; }
   function ravenSvg(on, size) {
@@ -1103,8 +1107,9 @@
     document.querySelectorAll('.rd-q .opt').forEach(function (b) { b.onclick = function () { rdAns.pick[+b.getAttribute('data-q')] = +b.getAttribute('data-k'); renderSRead(id); }; });
     var ck = document.getElementById('rd-check'); if (ck) ck.onclick = function () {
       var ok = x.q.filter(function (q, qi) { return rdAns.pick[qi] === q.a; }).length, sc = Math.round(ok / x.q.length * 100), first = !(S.read && S.read[x.id] != null), xp = first ? 10 + ok * 5 : ok * 2;
-      rdAns.done = true; rdAns.score = sc; S.read = S.read || {}; S.read[x.id] = Math.max(S.read[x.id] || 0, sc);
+      var f0 = C.readFeathers(S.read); rdAns.done = true; rdAns.score = sc; S.read = S.read || {}; S.read[x.id] = Math.max(S.read[x.id] || 0, sc);
       addXp(xp); markActive(); save(); renderSRead(id); toast('+' + xp + ' XP');
+      if (C.readFeathers(S.read) > f0) setTimeout(function () { toast(t('rd_feather')); }, 1200);
     };
     var ag = document.getElementById('rd-again'); if (ag) ag.onclick = function () { rdAns = null; renderSRead(id); };
     var dn = document.getElementById('sr-done'); if (dn) dn.onclick = back;
@@ -1139,8 +1144,9 @@
     document.querySelectorAll('.rd-q .opt').forEach(function (b) { b.onclick = function () { rdAns.pick[+b.getAttribute('data-q')] = +b.getAttribute('data-k'); renderRead(ui); }; });
     var ck = document.getElementById('rd-check'); if (ck) ck.onclick = function () {
       var ok = rd.q.filter(function (q, qi) { return rdAns.pick[qi] === q.a; }).length, sc = Math.round(ok / rd.q.length * 100), first = !(S.read && S.read[u.id] != null);
-      rdAns.done = true; rdAns.score = sc; S.read = S.read || {}; S.read[u.id] = Math.max(S.read[u.id] || 0, sc);
+      var f0 = C.readFeathers(S.read); rdAns.done = true; rdAns.score = sc; S.read = S.read || {}; S.read[u.id] = Math.max(S.read[u.id] || 0, sc);
       addXp(first ? 10 + ok * 10 : ok * 3); markActive(); save(); renderRead(ui); toast('+' + (first ? 10 + ok * 10 : ok * 3) + ' XP');
+      if (C.readFeathers(S.read) > f0) setTimeout(function () { toast(t('rd_feather')); }, 1200);
     };
     var ag = document.getElementById('rd-again'); if (ag) ag.onclick = function () { rdAns = null; renderRead(ui); };
     var tc = document.getElementById('rd-chat'); if (tc) tc.onclick = function () { rdAns = null; startMode('chat', ui); };
@@ -1365,7 +1371,7 @@
     addXp(first ? 150 : 40); markActive(); save(); toast('+' + (first ? 150 : 40) + ' XP');
   }
   /* ---------- Fehler melden (Vorschlag J): Text + Übungs-Kontext in public.ps_feedback, sonst per Mail ---------- */
-  var APP_VER = '0.45', SITE = 'https://english.arndt-software.de/', FB_MAIL = 'farndt691@gmail.com';
+  var APP_VER = '0.46', SITE = 'https://english.arndt-software.de/', FB_MAIL = 'farndt691@gmail.com';
   function reportHtml(id) {
     return '<details class="report" id="' + id + '"><summary class="small">⚑ ' + esc(t('rep')) + '</summary><div class="stack" style="margin-top:8px">' +
       '<p class="small muted">' + esc(t('rep_pick')) + '</p><div class="seg">' + ['rep_c1', 'rep_c2', 'rep_c3', 'rep_c4', 'rep_c5'].map(function (k) { return '<button type="button" class="chip" data-rc="' + k + '" aria-pressed="false">' + esc(t(k)) + '</button>'; }).join('') + '</div>' +
