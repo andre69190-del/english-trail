@@ -736,7 +736,7 @@ test('Klassen-Rangliste: Klassen-Code signiert, Chat einlesen, bestes je Name, S
 
 test('Oberstufe 11–13: Pakete, Themen, Codes, Bereiche', () => {
   const ob = DATA.units.filter(u => u.sch >= 11 && !u.bs).map(u => u.id).join(','); assert.equal(ob, 's11glo,s11med,s11env,s12usa,s12lit,s12wri');
-  assert.equal(DATA.school.pOrd.slice(-15, -9).join(','), ob, 'Oberstufe hinten angehängt');
+  assert.equal(DATA.school.pOrd.slice(-18, -12).join(','), ob, 'Oberstufe hinten angehängt');   /* dahinter 12 Berufspakete (0.44) */
   DATA.units.filter(u => u.sch >= 11).forEach(u => { assert.equal(u.words.length, 16, u.id); assert.equal(u.scene.steps.length, 3, u.id); });
   ['inv', 'cleft', 'wish', 'mixedif'].forEach(k => { assert.equal(DATA.school.topics[k].k, 11, k); assert.equal(DATA.cases.filter(c => c.g === k).length, 6, k); });
   assert.equal(Object.keys(DATA.school.topics).slice(-4).join(','), 'inv,cleft,wish,mixedif', 'Themen hinten angehängt (Hausaufgaben-Codes)');
@@ -755,14 +755,23 @@ test('Oberstufe 11–13: Pakete, Themen, Codes, Bereiche', () => {
 test('Berufliche Schulen: Grundpakete + Berufsfeld, eigene Pläne, Codes', () => {
   const S = DATA.school; assert.ok(S.types.find(x => x.id === 'bs')); assert.ok(S.bsTypes.includes('bs'));
   ['bw-bs', 'nw-bs', 'by-bs', 'th-bs'].forEach(k => { assert.ok(S.combos.includes(k), k); assert.equal(S.planOf[k], 'bs'); });
-  assert.equal(S.niveaus['bw-bs'].join(','), 'alle,tech,wirt,ges,gast'); assert.equal(S.nivPlan['bw-bs'].ges, 'bsg');
-  const bs = DATA.units.filter(u => u.bs); assert.equal(bs.length, 9); bs.forEach(u => { assert.equal(u.words.length, 16, u.id); assert.equal(u.scene.steps.length, 3, u.id); assert.equal(u.sch, 11); });
+  assert.equal(S.niveaus['bw-bs'].join(','), 'alle,tech,wirt,ges,gast,it,han,log'); assert.equal(S.nivPlan['bw-bs'].ges, 'bsg');
+  const bs = DATA.units.filter(u => u.bs); assert.equal(bs.length, 12); bs.forEach(u => { assert.equal(u.words.length, 16, u.id); assert.equal(u.scene.steps.length, 3, u.id); assert.equal(u.sch, 11); });
   const G = C.schPlanObj(DATA, 'bsg'); ['b_apply', 'b_phone', 'b_mail', 'b_cust', 'b_safe', 'b_care'].forEach(id => assert.equal(G.p[id], 11, id));
   assert.ok(!G.p.b_tech && !G.p.s11glo && !G.p.s5sch, 'nur Grundpakete + eigenes Feld'); assert.equal(G.t.pres, 5); assert.ok(!G.t.inv, 'keine Oberstufen-Grammatik');
-  const A = C.schPlanObj(DATA, 'bs'); assert.equal(Object.keys(A.p).length, 9);
+  const A = C.schPlanObj(DATA, 'bs'); assert.equal(Object.keys(A.p).length, 12);   /* 0.44: + IT, Handel, Logistik */
   ['sek1', 'nw', 'e2', 'by'].forEach(p => assert.equal(C.schGradeOf(DATA, bs[0], p), 0, 'Berufspaket nicht in ' + p));
   assert.equal(C.schGradeOf(DATA, bs[0], ''), 0, 'nicht im Gymnasium BW');
   const dc = C.duelNewCode(() => 0.1, '1', 11, 'bsg'); assert.match(dc, /-C11$/); assert.equal(C.duelParse(dc).plan, 'bsg');
   const pl = C.duelPlan(DATA, dc); assert.ok(pl && pl.plan.length >= 15);
   const h = C.hwCode(12, 5, 0, 'bst'); assert.match(h, /^HA12T-/); assert.equal(C.hwParse(h).plan, 'bst');
+});
+
+test('0.44: weitere Berufsfelder IT, Handel, Logistik – eigene Pläne und Code-Buchstaben I, V, L', () => {
+  [['bsi', 'b_it', 'I'], ['bsv', 'b_sales', 'V'], ['bsl', 'b_log', 'L']].forEach(([pl, id, L]) => {
+    const P = C.schPlanObj(DATA, pl); assert.equal(P.p[id], 11, id); assert.equal(P.p.b_apply, 11); assert.ok(!P.p.b_tech && !P.p.b_care, 'nur eigenes Feld');
+    const dc = C.duelNewCode(() => 0.3, '1', 12, pl); assert.match(dc, new RegExp('-' + L + '12$')); assert.equal(C.duelParse(dc).plan, pl);
+    const h = C.hwCode(11, 3, 1, pl); assert.equal(C.hwParse(h).plan, pl);
+  });
+  const old = C.schPlanObj(DATA, 'bst'); assert.ok(!old.p.b_it && old.p.b_tech === 11, 'alte Pläne unverändert');
 });

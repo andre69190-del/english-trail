@@ -178,7 +178,7 @@ with sync_playwright() as p:
     page.click('[data-mode="themes"]'); page.wait_for_selector('[data-th]')
     (ok if page.locator('[data-th]').count() >= 5 else bad)('Nach Thema: Themenliste')
     page.click('[data-th="schule"]'); page.wait_for_selector('[data-tu]')
-    (ok if page.locator('[data-tu]').count() == 46 else bad)('Thema Schule: 46 Lernpakete (Klassen 5–10, Oberstufe, Beruf)')
+    (ok if page.locator('[data-tu]').count() == 49 else bad)('Thema Schule: 49 Lernpakete (Klassen 5–10, Oberstufe, Beruf)')
     page.click('[data-mode="themelearn"]'); (ok if play_through(page) else bad)('Thema: neue Wörter')
     page.click('#home'); page.wait_for_selector('[data-tu]'); (ok if page.locator('h1').inner_text().startswith('Schule') else bad)('Zurück landet im Thema')
     page.click('[data-mode="themeq"]'); (ok if play_through(page) else bad)('Thema üben')
@@ -702,6 +702,16 @@ with sync_playwright() as p:
     bp.evaluate("() => window.PSApp.go('school')"); bp.wait_for_selector('#sc-exam'); bp.click('#sc-exam'); bp.wait_for_selector('.game')
     (ok if play_through(bp, 400) else bad)('Berufliche Schule: Probe-Prüfung durchspielbar')
     (ok if bp.evaluate("() => document.documentElement.scrollWidth") <= 375 else bad)('Berufliche Schule: ohne horizontales Scrollen')
+    # 0.44: neue Berufsfelder IT, Handel, Logistik
+    bp.evaluate("() => window.PSApp.go('school')"); bp.wait_for_selector('#sc-edit'); bp.click('#sc-edit'); bp.wait_for_selector('#sc-nv')
+    fl = bp.eval_on_selector_all('#sc-nv button', 'b => b.map(x => x.getAttribute("data-v"))')
+    bp.click('#sc-nv [data-v="log"]'); bp.click('#sc-save'); bp.wait_for_timeout(150)
+    if bp.locator('#sc-conf-yes').count(): bp.click('#sc-conf-yes')
+    bp.wait_for_selector('#sc-exam')
+    ids = bp.evaluate("() => [...document.querySelectorAll('[data-sp]')].map(b => window.PSApp.data().units[+b.getAttribute('data-sp')].id)")
+    (ok if all(f in fl for f in ('it', 'han', 'log')) and 'b_log' in ids and 'b_care' not in ids and len(ids) == 6 else bad)('Berufliche Schule: Felder IT/Handel/Logistik, Logistik-Paket (%s)' % ids)
+    bp.evaluate("() => window.PSApp.startMode('scene', window.PSApp.data().units.findIndex(u => u.id === 'b_log'))")
+    (ok if play_through(bp) else bad)('Berufliche Schule: Szene Logistik spielbar')
     bx.close()
 
     # ---------- 0.14: Realschule (Bildungsplan Sekundarstufe I) ----------

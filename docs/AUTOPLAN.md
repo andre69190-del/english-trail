@@ -42,7 +42,7 @@ Neue Ideen kommen unten in „Ideen-Speicher“, nicht mitten in die Liste.
 - ✅ 28.11.2026 (0.41) **18. Lesetexte Klasse 5–10** – 12 eigene Texte (2 je Klasse) mit Fragen im Schulbereich, nachgeladen über data-more.json, im Prüfmodus enthalten. Später: mehr Texte je Klasse, Lesetexte auch in der Probe-Klassenarbeit.
 - ✅ 28.11.2026 (0.42) **19. Lesetexte in der Probe-Arbeit** – 2 Fragen zu einem Lesetext der Klasse (Text über der Frage), nicht bei Hausaufgaben-Codes (bleiben für alle gleich); 6 neue Texte (18 gesamt, 3 je Klasse). Später: noch mehr Texte je Klasse.
 - ✅ 28.11.2026 (0.43) **20. Abi-Lesetexte (Kl. 11–13)** – 4 Sachtexte (Globalisierung, Fake News, American Dream, Klimagerechtigkeit) mit Fragen + Abi-Aufgaben (Operatoren), auch in der Probe-Klausur; berufliche Schule nutzt Texte aus 9/10. Später: mehr Abi-Texte, Literatur-Auszüge (eigene), Mediation Deutsch → Englisch.
-- ⬜ **21. Weitere Berufsfelder** – IT, Handel, Logistik als Pakete (je 16 Wörter, 6 Sätze, Szene), Plan-Buchstaben ergänzen.
+- ✅ 28.11.2026 (0.44) **21. Weitere Berufsfelder** – IT und Medien, Handel und Verkauf, Lager und Logistik (Pakete b_it, b_sales, b_log; Pläne bsi/bsv/bsl, Code-Buchstaben I/V/L).
 - ⬜ **22. Größe weiter senken (bei Bedarf)** – `culture` (26 KB) nach data-more.json, mit Warte-Schutz an allen Stellen (Quiz, Duell-Codes).
 
 ## Erledigt

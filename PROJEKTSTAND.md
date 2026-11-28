@@ -435,3 +435,8 @@ Datenmodell (geplant, `src/data.json` → `school`):
 - 4 Oberstufen-Sachtexte in `content/lesen.py` (k = 11: l11a Globalisierung/Textilindustrie, l11b Fake News; k = 12: l12a American Dream, l12b Klimagerechtigkeit), je 8 Sätze, 4 Fragen und neues Feld `task` (Abi-Aufgaben mit Operatoren summarise/outline/analyse/comment/discuss) → Karte „Abi-Aufgaben zum Text“ in `renderSRead`.
 - `srMine(x, g)`: Kl. 5–10 = Texte der Klasse; Oberstufe = Abi-Texte bis min(g, 12) (13 wie 12); berufliche Schule = Texte aus 9/10. Frühere Texte (bis Kl. 10) eingeklappt. Probe-Klausur nimmt Leseverstehen aus diesen Texten.
 - Prüfmodus: Abi-Aufgaben als eigene Einträge. Tests: Core 81, UI 271 OK.
+
+## Release 0.44 (28.11.2026) – weitere Berufsfelder (AUTOPLAN 21, Samstagslauf)
+- `content/beruf.py`: FIELDS + it „IT und Medien“ (Plan bsi), han „Handel und Verkauf“ (bsv), log „Lager und Logistik“ (bsl); Pakete b_it (Helpdesk-Szene, Datenschutz: nie nach Passwörtern fragen), b_sales (Umtausch im Sportgeschäft), b_log (Lieferung annehmen, Schaden dokumentieren) – je 16 Wörter, 6 Sätze, Szene. Hinten an PACKS angehängt.
+- core.js: Plan-Buchstaben I, V, L (PLAN_L/L_PLAN und alle drei Code-Muster: Duell, Ergebnis, Hausaufgabe). TX sch_niv_it/han/log. SEO-Seite Berufsschule nennt die neuen Felder.
+- progress_lock aktualisiert (99 Einheiten, 1717 Wörter). Tests: Core 82 (neu: Pläne + Codes für I/V/L), UI 273 OK.

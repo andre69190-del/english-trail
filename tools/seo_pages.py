@@ -333,7 +333,7 @@ def main():
     import beruf
     b = ['<h1>Englisch für Berufsschule und Berufskolleg – kostenlos üben</h1>',
          '<p>Im <b>Schulmodus</b> von English Trail wählst du <b>Berufliche Schule</b>, dein Ausbildungsjahr und dein Berufsfeld '
-         '(Technik und Handwerk, Wirtschaft und Verwaltung, Gesundheit und Pflege oder Gastronomie und Hotel). '
+         '(Technik und Handwerk, Wirtschaft und Verwaltung, Gesundheit und Pflege, Gastronomie und Hotel, IT und Medien, Handel und Verkauf oder Lager und Logistik). '
          'Die Übungen orientieren sich an den Teilen des KMK-Fremdsprachenzertifikats: Rezeption, Produktion, Mediation und Interaktion.</p>',
          '<a class="cta" href="./">Jetzt kostenlos üben →</a>', '<h2>Berufsenglisch für alle</h2>']
     for k in beruf.BS_PACKS:

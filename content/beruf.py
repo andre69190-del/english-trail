@@ -355,3 +355,120 @@ reception | Rezeption""",
                          opts=[("Of course. Just let me know when you're ready.", 'Natürlich. Sagen Sie einfach Bescheid, wenn Sie so weit sind.', 1), ('No, pay now.', 'Nein, jetzt zahlen.', 0)],
                          hint='Höflich: „Just let me know …“')],
              outro='Das Paar lobt den Abend – und lässt ein großzügiges Trinkgeld da.'))
+
+# 0.44 (28.11.2026, AUTOPLAN 21): weitere Berufsfelder – nur hinten anhängen
+FIELDS += [('it', 'IT und Medien', 'bsi'), ('han', 'Handel und Verkauf', 'bsv'), ('log', 'Lager und Logistik', 'bsl')]
+
+K(id='b_it', field='it', ico='💻', name='IT support', title='IT und Support',
+  can='Ich kann ein Computerproblem erfragen, Schritte zur Lösung erklären und Fachbegriffe der IT verwenden.',
+  tip='Anleitungen im Imperativ: „Click on …“, „Restart …“. Nachfragen: „Have you tried …?“ (present perfect), „What happens when you …?“',
+  fact='Viele IT-Firmen in Irland und Indien arbeiten rund um die Uhr auf Englisch – der „Helpdesk“ ist oft in einem anderen Land als der Kunde.',
+  words="""software | Software
+hardware | Hardware
+network | Netzwerk
+password | Passwort
+to log in | sich anmelden
+to restart | neu starten
+to update | aktualisieren
+to back up | sichern (Daten)
+error message | Fehlermeldung
+screen | Bildschirm
+printer | Drucker
+to connect | verbinden
+user | Nutzer(in)
+data protection | Datenschutz
+to fix a bug | einen Fehler beheben
+ticket | Support-Anfrage (Ticket)""",
+  sentences=[('Have you tried restarting the computer?', 'Haben Sie schon versucht, den Computer neu zu starten?'),
+             ('What does the error message say?', 'Was steht in der Fehlermeldung?'),
+             ('Click on the icon in the top right corner.', 'Klicken Sie auf das Symbol oben rechts.'),
+             ('Please never share your password with anyone.', 'Bitte geben Sie Ihr Passwort nie an andere weiter.'),
+             ('The printer is not connected to the network.', 'Der Drucker ist nicht mit dem Netzwerk verbunden.'),
+             ("I'll open a ticket and a colleague will call you back.", 'Ich lege ein Ticket an, und ein Kollege ruft Sie zurück.')],
+  scene=dict(intro='Am Helpdesk: Eine Mitarbeiterin aus der Londoner Filiale ruft an – ihr Laptop macht Probleme.',
+             steps=[dict(npc=("Hi, my laptop won't connect to the Wi-Fi.", 'Hallo, mein Laptop verbindet sich nicht mit dem WLAN.'),
+                         opts=[("I'm sorry to hear that. Have you tried restarting it?", 'Das tut mir leid. Haben Sie schon versucht, ihn neu zu starten?', 1), ('Your laptop is old. Buy a new one.', 'Ihr Laptop ist alt. Kaufen Sie einen neuen.', 0)],
+                         hint='Höflich reagieren, dann nachfragen: „Have you tried …?“'),
+                    dict(npc=('Yes, twice. Now there is an error message.', 'Ja, zweimal. Jetzt kommt eine Fehlermeldung.'),
+                         opts=[('Could you read the error message to me, please?', 'Könnten Sie mir bitte die Fehlermeldung vorlesen?', 1), ('Error messages are not important.', 'Fehlermeldungen sind nicht wichtig.', 0)],
+                         hint='Genau nachfragen – die Fehlermeldung hilft bei der Lösung.'),
+                    dict(npc=("It says 'password expired'.", 'Da steht „Passwort abgelaufen“.'),
+                         opts=[("OK, I'll send you a link to set a new password. Please don't share it with anyone.", 'Okay, ich schicke Ihnen einen Link, um ein neues Passwort festzulegen. Bitte geben Sie es niemandem weiter.', 1), ('Tell me your old password and I will fix it.', 'Sagen Sie mir Ihr altes Passwort, dann repariere ich das.', 0)],
+                         hint='Datenschutz: Nie nach Passwörtern fragen.')],
+             outro='Zwei Minuten später ist die Kollegin wieder online – und bedankt sich für die schnelle Hilfe.'))
+
+K(id='b_sales', field='han', ico='🛍️', name='In the shop', title='Handel und Verkauf',
+  can='Ich kann Kunden im Geschäft beraten, Preise und Angebote erklären und einen Umtausch abwickeln.',
+  tip='Beraten mit Vergleichen: „This one is lighter / more comfortable than …“. Angebote: „If you buy two, you get …“ (if-Satz Typ I).',
+  fact='In Großbritannien darf man Online-Käufe meist 14 Tage lang zurückgeben – im Laden ist ein Umtausch dagegen oft nur Kulanz.',
+  words="""customer | Kunde / Kundin
+shop assistant | Verkäufer(in)
+receipt | Kassenbon / Quittung
+to exchange | umtauschen
+refund | Rückerstattung
+discount | Rabatt
+special offer | Sonderangebot
+till / checkout | Kasse
+in stock | vorrätig
+out of stock | ausverkauft
+size | Größe
+to try on | anprobieren
+changing room | Umkleidekabine
+to pay by card | mit Karte zahlen
+warranty | Garantie
+shelf | Regal""",
+  sentences=[('Can I help you, or are you just looking?', 'Kann ich Ihnen helfen, oder schauen Sie sich nur um?'),
+             ('The changing rooms are next to the stairs.', 'Die Umkleidekabinen sind neben der Treppe.'),
+             ("I'm afraid this model is out of stock at the moment.", 'Dieses Modell ist leider gerade ausverkauft.'),
+             ('If you buy two, you get twenty per cent off.', 'Wenn Sie zwei kaufen, bekommen Sie zwanzig Prozent Rabatt.'),
+             ('Do you have the receipt with you?', 'Haben Sie den Kassenbon dabei?'),
+             ('This one is lighter and more comfortable than the other one.', 'Dieser ist leichter und bequemer als der andere.')],
+  scene=dict(intro='Im Sportgeschäft: Ein Tourist aus Manchester möchte Laufschuhe umtauschen.',
+             steps=[dict(npc=("Hello, I bought these trainers yesterday, but they're too small.", 'Hallo, ich habe gestern diese Laufschuhe gekauft, aber sie sind zu klein.'),
+                         opts=[('No problem. Do you have the receipt with you?', 'Kein Problem. Haben Sie den Kassenbon dabei?', 1), ('Small shoes are good for running.', 'Kleine Schuhe sind gut zum Laufen.', 0)],
+                         hint='Beim Umtausch zuerst nach dem Kassenbon fragen.'),
+                    dict(npc=('Yes, here it is. Do you have them one size bigger?', 'Ja, hier. Haben Sie sie eine Nummer größer?'),
+                         opts=[("I'm afraid they're out of stock in that size, but this model is very similar.", 'Die sind in der Größe leider ausverkauft, aber dieses Modell ist sehr ähnlich.', 1), ('No. Goodbye.', 'Nein. Auf Wiedersehen.', 0)],
+                         hint='Eine Alternative anbieten statt nur „no“.'),
+                    dict(npc=("Hmm, they're more expensive, aren't they?", 'Hm, die sind teurer, oder?'),
+                         opts=[("Yes, a bit – but they're lighter, and this week there's a ten per cent discount.", 'Ja, etwas – aber sie sind leichter, und diese Woche gibt es zehn Prozent Rabatt.', 1), ('Expensive is better always.', 'Teuer ist besser immer.', 0)],
+                         hint='Mit Vergleichen beraten und ein Angebot nennen.')],
+             outro='Der Kunde probiert die Schuhe an, läuft eine Runde durch den Laden – und nimmt sie.'))
+
+K(id='b_log', field='log', ico='📦', name='Warehouse and logistics', title='Lager und Logistik',
+  can='Ich kann Lieferungen annehmen, Lieferprobleme erklären und Termine für Transporte absprechen.',
+  tip='Prozesse im Passiv: „The goods are checked and stored.“ Verspätungen: „The delivery has been delayed because …“',
+  fact='Der Hafen von Felixstowe ist der größte Containerhafen Großbritanniens – fast die Hälfte aller Container des Landes kommt dort an.',
+  words="""warehouse | Lager(halle)
+delivery | Lieferung
+goods | Waren
+to load | beladen
+to unload | entladen
+pallet | Palette
+forklift | Gabelstapler
+shipment | Sendung
+delivery note | Lieferschein
+to be delayed | sich verspäten
+to store | lagern
+damaged | beschädigt
+container | Container
+to track | verfolgen (Sendung)
+order | Bestellung
+stock | Lagerbestand""",
+  sentences=[('The goods are checked and then stored on the shelves.', 'Die Waren werden geprüft und dann in die Regale eingelagert.'),
+             ('The delivery has been delayed because of a storm.', 'Die Lieferung hat sich wegen eines Sturms verspätet.'),
+             ('Two pallets were damaged during transport.', 'Zwei Paletten wurden beim Transport beschädigt.'),
+             ('Please sign the delivery note here.', 'Bitte unterschreiben Sie hier den Lieferschein.'),
+             ('You can track the shipment online with this number.', 'Mit dieser Nummer können Sie die Sendung online verfolgen.'),
+             ('Only trained staff are allowed to drive the forklift.', 'Nur geschultes Personal darf den Gabelstapler fahren.')],
+  scene=dict(intro='Im Lager: Ein LKW-Fahrer aus Irland bringt eine Lieferung – aber es gibt ein Problem.',
+             steps=[dict(npc=("Morning! I've got twelve pallets for you. Where shall I unload?", 'Morgen! Ich habe zwölf Paletten für Sie. Wo soll ich entladen?'),
+                         opts=[('Good morning! Please use gate three. Can I see the delivery note?', 'Guten Morgen! Bitte nehmen Sie Tor drei. Kann ich den Lieferschein sehen?', 1), ('Unload where you want.', 'Entladen Sie, wo Sie wollen.', 0)],
+                         hint='Genaue Anweisung geben und nach dem Lieferschein fragen.'),
+                    dict(npc=('Here you are. One pallet looks a bit damaged, I think.', 'Bitte schön. Eine Palette sieht etwas beschädigt aus, glaube ich.'),
+                         opts=[("Thanks for telling me. I'll take a photo and write it on the delivery note.", 'Danke für den Hinweis. Ich mache ein Foto und vermerke es auf dem Lieferschein.', 1), ('No problem, I sign everything.', 'Kein Problem, ich unterschreibe alles.', 0)],
+                         hint='Schäden immer dokumentieren, bevor man unterschreibt.'),
+                    dict(npc=('By the way, the second truck has been delayed. It will arrive at about four.', 'Übrigens hat sich der zweite LKW verspätet. Er kommt gegen vier.'),
+                         opts=[("OK, I'll tell my supervisor so that someone is here to unload it.", 'Okay, ich sage meiner Vorgesetzten Bescheid, damit jemand zum Entladen da ist.', 1), ('Four is too late. Go away.', 'Vier ist zu spät. Gehen Sie weg.', 0)],
+                         hint='Verspätung weitergeben und planen.')],
+             outro='Die beschädigte Palette wird reklamiert, der zweite LKW pünktlich um vier entladen – Feierabend!'))

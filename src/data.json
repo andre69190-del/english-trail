@@ -21982,6 +21982,696 @@
    "bs": 1
   },
   {
+   "id": "b_it",
+   "city": "IT support",
+   "cityDe": "Beruf: IT und Support",
+   "cityEn": "IT support",
+   "lon": -0.13,
+   "lat": 51.51,
+   "trail": "blue",
+   "title": [
+    "IT und Support",
+    "IT und Support"
+   ],
+   "can": [
+    "Ich kann ein Computerproblem erfragen, Schritte zur Lösung erklären und Fachbegriffe der IT verwenden.",
+    "Ich kann ein Computerproblem erfragen, Schritte zur Lösung erklären und Fachbegriffe der IT verwenden."
+   ],
+   "tip": [
+    "Anleitungen im Imperativ: „Click on …“, „Restart …“. Nachfragen: „Have you tried …?“ (present perfect), „What happens when you …?“",
+    "Anleitungen im Imperativ: „Click on …“, „Restart …“. Nachfragen: „Have you tried …?“ (present perfect), „What happens when you …?“"
+   ],
+   "fact": [
+    "Viele IT-Firmen in Irland und Indien arbeiten rund um die Uhr auf Englisch – der „Helpdesk“ ist oft in einem anderen Land als der Kunde.",
+    "Viele IT-Firmen in Irland und Indien arbeiten rund um die Uhr auf Englisch – der „Helpdesk“ ist oft in einem anderen Land als der Kunde."
+   ],
+   "words": [
+    [
+     "software",
+     "Software",
+     "Software"
+    ],
+    [
+     "hardware",
+     "Hardware",
+     "Hardware"
+    ],
+    [
+     "network",
+     "Netzwerk",
+     "Netzwerk"
+    ],
+    [
+     "password",
+     "Passwort",
+     "Passwort"
+    ],
+    [
+     "to log in",
+     "sich anmelden",
+     "sich anmelden"
+    ],
+    [
+     "to restart",
+     "neu starten",
+     "neu starten"
+    ],
+    [
+     "to update",
+     "aktualisieren",
+     "aktualisieren"
+    ],
+    [
+     "to back up",
+     "sichern (Daten)",
+     "sichern (Daten)"
+    ],
+    [
+     "error message",
+     "Fehlermeldung",
+     "Fehlermeldung"
+    ],
+    [
+     "screen",
+     "Bildschirm",
+     "Bildschirm"
+    ],
+    [
+     "printer",
+     "Drucker",
+     "Drucker"
+    ],
+    [
+     "to connect",
+     "verbinden",
+     "verbinden"
+    ],
+    [
+     "user",
+     "Nutzer(in)",
+     "Nutzer(in)"
+    ],
+    [
+     "data protection",
+     "Datenschutz",
+     "Datenschutz"
+    ],
+    [
+     "to fix a bug",
+     "einen Fehler beheben",
+     "einen Fehler beheben"
+    ],
+    [
+     "ticket",
+     "Support-Anfrage (Ticket)",
+     "Support-Anfrage (Ticket)"
+    ]
+   ],
+   "sentences": [
+    [
+     "Have you tried restarting the computer?",
+     "Haben Sie schon versucht, den Computer neu zu starten?",
+     "Haben Sie schon versucht, den Computer neu zu starten?"
+    ],
+    [
+     "What does the error message say?",
+     "Was steht in der Fehlermeldung?",
+     "Was steht in der Fehlermeldung?"
+    ],
+    [
+     "Click on the icon in the top right corner.",
+     "Klicken Sie auf das Symbol oben rechts.",
+     "Klicken Sie auf das Symbol oben rechts."
+    ],
+    [
+     "Please never share your password with anyone.",
+     "Bitte geben Sie Ihr Passwort nie an andere weiter.",
+     "Bitte geben Sie Ihr Passwort nie an andere weiter."
+    ],
+    [
+     "The printer is not connected to the network.",
+     "Der Drucker ist nicht mit dem Netzwerk verbunden.",
+     "Der Drucker ist nicht mit dem Netzwerk verbunden."
+    ],
+    [
+     "I'll open a ticket and a colleague will call you back.",
+     "Ich lege ein Ticket an, und ein Kollege ruft Sie zurück.",
+     "Ich lege ein Ticket an, und ein Kollege ruft Sie zurück."
+    ]
+   ],
+   "scene": {
+    "intro": [
+     "Am Helpdesk: Eine Mitarbeiterin aus der Londoner Filiale ruft an – ihr Laptop macht Probleme.",
+     "Am Helpdesk: Eine Mitarbeiterin aus der Londoner Filiale ruft an – ihr Laptop macht Probleme."
+    ],
+    "steps": [
+     {
+      "npc": [
+       "Hi, my laptop won't connect to the Wi-Fi.",
+       "Hallo, mein Laptop verbindet sich nicht mit dem WLAN.",
+       "Hallo, mein Laptop verbindet sich nicht mit dem WLAN."
+      ],
+      "opts": [
+       [
+        "I'm sorry to hear that. Have you tried restarting it?",
+        "Das tut mir leid. Haben Sie schon versucht, ihn neu zu starten?",
+        "Das tut mir leid. Haben Sie schon versucht, ihn neu zu starten?",
+        1
+       ],
+       [
+        "Your laptop is old. Buy a new one.",
+        "Ihr Laptop ist alt. Kaufen Sie einen neuen.",
+        "Ihr Laptop ist alt. Kaufen Sie einen neuen.",
+        0
+       ]
+      ],
+      "hint": [
+       "Höflich reagieren, dann nachfragen: „Have you tried …?“",
+       "Höflich reagieren, dann nachfragen: „Have you tried …?“"
+      ]
+     },
+     {
+      "npc": [
+       "Yes, twice. Now there is an error message.",
+       "Ja, zweimal. Jetzt kommt eine Fehlermeldung.",
+       "Ja, zweimal. Jetzt kommt eine Fehlermeldung."
+      ],
+      "opts": [
+       [
+        "Could you read the error message to me, please?",
+        "Könnten Sie mir bitte die Fehlermeldung vorlesen?",
+        "Könnten Sie mir bitte die Fehlermeldung vorlesen?",
+        1
+       ],
+       [
+        "Error messages are not important.",
+        "Fehlermeldungen sind nicht wichtig.",
+        "Fehlermeldungen sind nicht wichtig.",
+        0
+       ]
+      ],
+      "hint": [
+       "Genau nachfragen – die Fehlermeldung hilft bei der Lösung.",
+       "Genau nachfragen – die Fehlermeldung hilft bei der Lösung."
+      ]
+     },
+     {
+      "npc": [
+       "It says 'password expired'.",
+       "Da steht „Passwort abgelaufen“.",
+       "Da steht „Passwort abgelaufen“."
+      ],
+      "opts": [
+       [
+        "OK, I'll send you a link to set a new password. Please don't share it with anyone.",
+        "Okay, ich schicke Ihnen einen Link, um ein neues Passwort festzulegen. Bitte geben Sie es niemandem weiter.",
+        "Okay, ich schicke Ihnen einen Link, um ein neues Passwort festzulegen. Bitte geben Sie es niemandem weiter.",
+        1
+       ],
+       [
+        "Tell me your old password and I will fix it.",
+        "Sagen Sie mir Ihr altes Passwort, dann repariere ich das.",
+        "Sagen Sie mir Ihr altes Passwort, dann repariere ich das.",
+        0
+       ]
+      ],
+      "hint": [
+       "Datenschutz: Nie nach Passwörtern fragen.",
+       "Datenschutz: Nie nach Passwörtern fragen."
+      ]
+     }
+    ],
+    "outro": [
+     "Zwei Minuten später ist die Kollegin wieder online – und bedankt sich für die schnelle Hilfe.",
+     "Zwei Minuten später ist die Kollegin wieder online – und bedankt sich für die schnelle Hilfe."
+    ]
+   },
+   "pack": 1,
+   "sch": 11,
+   "ico": "💻",
+   "bs": 1
+  },
+  {
+   "id": "b_sales",
+   "city": "In the shop",
+   "cityDe": "Beruf: Handel und Verkauf",
+   "cityEn": "In the shop",
+   "lon": -0.13,
+   "lat": 51.51,
+   "trail": "blue",
+   "title": [
+    "Handel und Verkauf",
+    "Handel und Verkauf"
+   ],
+   "can": [
+    "Ich kann Kunden im Geschäft beraten, Preise und Angebote erklären und einen Umtausch abwickeln.",
+    "Ich kann Kunden im Geschäft beraten, Preise und Angebote erklären und einen Umtausch abwickeln."
+   ],
+   "tip": [
+    "Beraten mit Vergleichen: „This one is lighter / more comfortable than …“. Angebote: „If you buy two, you get …“ (if-Satz Typ I).",
+    "Beraten mit Vergleichen: „This one is lighter / more comfortable than …“. Angebote: „If you buy two, you get …“ (if-Satz Typ I)."
+   ],
+   "fact": [
+    "In Großbritannien darf man Online-Käufe meist 14 Tage lang zurückgeben – im Laden ist ein Umtausch dagegen oft nur Kulanz.",
+    "In Großbritannien darf man Online-Käufe meist 14 Tage lang zurückgeben – im Laden ist ein Umtausch dagegen oft nur Kulanz."
+   ],
+   "words": [
+    [
+     "customer",
+     "Kunde / Kundin",
+     "Kunde / Kundin"
+    ],
+    [
+     "shop assistant",
+     "Verkäufer(in)",
+     "Verkäufer(in)"
+    ],
+    [
+     "receipt",
+     "Kassenbon / Quittung",
+     "Kassenbon / Quittung"
+    ],
+    [
+     "to exchange",
+     "umtauschen",
+     "umtauschen"
+    ],
+    [
+     "refund",
+     "Rückerstattung",
+     "Rückerstattung"
+    ],
+    [
+     "discount",
+     "Rabatt",
+     "Rabatt"
+    ],
+    [
+     "special offer",
+     "Sonderangebot",
+     "Sonderangebot"
+    ],
+    [
+     "till / checkout",
+     "Kasse",
+     "Kasse"
+    ],
+    [
+     "in stock",
+     "vorrätig",
+     "vorrätig"
+    ],
+    [
+     "out of stock",
+     "ausverkauft",
+     "ausverkauft"
+    ],
+    [
+     "size",
+     "Größe",
+     "Größe"
+    ],
+    [
+     "to try on",
+     "anprobieren",
+     "anprobieren"
+    ],
+    [
+     "changing room",
+     "Umkleidekabine",
+     "Umkleidekabine"
+    ],
+    [
+     "to pay by card",
+     "mit Karte zahlen",
+     "mit Karte zahlen"
+    ],
+    [
+     "warranty",
+     "Garantie",
+     "Garantie"
+    ],
+    [
+     "shelf",
+     "Regal",
+     "Regal"
+    ]
+   ],
+   "sentences": [
+    [
+     "Can I help you, or are you just looking?",
+     "Kann ich Ihnen helfen, oder schauen Sie sich nur um?",
+     "Kann ich Ihnen helfen, oder schauen Sie sich nur um?"
+    ],
+    [
+     "The changing rooms are next to the stairs.",
+     "Die Umkleidekabinen sind neben der Treppe.",
+     "Die Umkleidekabinen sind neben der Treppe."
+    ],
+    [
+     "I'm afraid this model is out of stock at the moment.",
+     "Dieses Modell ist leider gerade ausverkauft.",
+     "Dieses Modell ist leider gerade ausverkauft."
+    ],
+    [
+     "If you buy two, you get twenty per cent off.",
+     "Wenn Sie zwei kaufen, bekommen Sie zwanzig Prozent Rabatt.",
+     "Wenn Sie zwei kaufen, bekommen Sie zwanzig Prozent Rabatt."
+    ],
+    [
+     "Do you have the receipt with you?",
+     "Haben Sie den Kassenbon dabei?",
+     "Haben Sie den Kassenbon dabei?"
+    ],
+    [
+     "This one is lighter and more comfortable than the other one.",
+     "Dieser ist leichter und bequemer als der andere.",
+     "Dieser ist leichter und bequemer als der andere."
+    ]
+   ],
+   "scene": {
+    "intro": [
+     "Im Sportgeschäft: Ein Tourist aus Manchester möchte Laufschuhe umtauschen.",
+     "Im Sportgeschäft: Ein Tourist aus Manchester möchte Laufschuhe umtauschen."
+    ],
+    "steps": [
+     {
+      "npc": [
+       "Hello, I bought these trainers yesterday, but they're too small.",
+       "Hallo, ich habe gestern diese Laufschuhe gekauft, aber sie sind zu klein.",
+       "Hallo, ich habe gestern diese Laufschuhe gekauft, aber sie sind zu klein."
+      ],
+      "opts": [
+       [
+        "No problem. Do you have the receipt with you?",
+        "Kein Problem. Haben Sie den Kassenbon dabei?",
+        "Kein Problem. Haben Sie den Kassenbon dabei?",
+        1
+       ],
+       [
+        "Small shoes are good for running.",
+        "Kleine Schuhe sind gut zum Laufen.",
+        "Kleine Schuhe sind gut zum Laufen.",
+        0
+       ]
+      ],
+      "hint": [
+       "Beim Umtausch zuerst nach dem Kassenbon fragen.",
+       "Beim Umtausch zuerst nach dem Kassenbon fragen."
+      ]
+     },
+     {
+      "npc": [
+       "Yes, here it is. Do you have them one size bigger?",
+       "Ja, hier. Haben Sie sie eine Nummer größer?",
+       "Ja, hier. Haben Sie sie eine Nummer größer?"
+      ],
+      "opts": [
+       [
+        "I'm afraid they're out of stock in that size, but this model is very similar.",
+        "Die sind in der Größe leider ausverkauft, aber dieses Modell ist sehr ähnlich.",
+        "Die sind in der Größe leider ausverkauft, aber dieses Modell ist sehr ähnlich.",
+        1
+       ],
+       [
+        "No. Goodbye.",
+        "Nein. Auf Wiedersehen.",
+        "Nein. Auf Wiedersehen.",
+        0
+       ]
+      ],
+      "hint": [
+       "Eine Alternative anbieten statt nur „no“.",
+       "Eine Alternative anbieten statt nur „no“."
+      ]
+     },
+     {
+      "npc": [
+       "Hmm, they're more expensive, aren't they?",
+       "Hm, die sind teurer, oder?",
+       "Hm, die sind teurer, oder?"
+      ],
+      "opts": [
+       [
+        "Yes, a bit – but they're lighter, and this week there's a ten per cent discount.",
+        "Ja, etwas – aber sie sind leichter, und diese Woche gibt es zehn Prozent Rabatt.",
+        "Ja, etwas – aber sie sind leichter, und diese Woche gibt es zehn Prozent Rabatt.",
+        1
+       ],
+       [
+        "Expensive is better always.",
+        "Teuer ist besser immer.",
+        "Teuer ist besser immer.",
+        0
+       ]
+      ],
+      "hint": [
+       "Mit Vergleichen beraten und ein Angebot nennen.",
+       "Mit Vergleichen beraten und ein Angebot nennen."
+      ]
+     }
+    ],
+    "outro": [
+     "Der Kunde probiert die Schuhe an, läuft eine Runde durch den Laden – und nimmt sie.",
+     "Der Kunde probiert die Schuhe an, läuft eine Runde durch den Laden – und nimmt sie."
+    ]
+   },
+   "pack": 1,
+   "sch": 11,
+   "ico": "🛍️",
+   "bs": 1
+  },
+  {
+   "id": "b_log",
+   "city": "Warehouse and logistics",
+   "cityDe": "Beruf: Lager und Logistik",
+   "cityEn": "Warehouse and logistics",
+   "lon": -0.13,
+   "lat": 51.51,
+   "trail": "blue",
+   "title": [
+    "Lager und Logistik",
+    "Lager und Logistik"
+   ],
+   "can": [
+    "Ich kann Lieferungen annehmen, Lieferprobleme erklären und Termine für Transporte absprechen.",
+    "Ich kann Lieferungen annehmen, Lieferprobleme erklären und Termine für Transporte absprechen."
+   ],
+   "tip": [
+    "Prozesse im Passiv: „The goods are checked and stored.“ Verspätungen: „The delivery has been delayed because …“",
+    "Prozesse im Passiv: „The goods are checked and stored.“ Verspätungen: „The delivery has been delayed because …“"
+   ],
+   "fact": [
+    "Der Hafen von Felixstowe ist der größte Containerhafen Großbritanniens – fast die Hälfte aller Container des Landes kommt dort an.",
+    "Der Hafen von Felixstowe ist der größte Containerhafen Großbritanniens – fast die Hälfte aller Container des Landes kommt dort an."
+   ],
+   "words": [
+    [
+     "warehouse",
+     "Lager(halle)",
+     "Lager(halle)"
+    ],
+    [
+     "delivery",
+     "Lieferung",
+     "Lieferung"
+    ],
+    [
+     "goods",
+     "Waren",
+     "Waren"
+    ],
+    [
+     "to load",
+     "beladen",
+     "beladen"
+    ],
+    [
+     "to unload",
+     "entladen",
+     "entladen"
+    ],
+    [
+     "pallet",
+     "Palette",
+     "Palette"
+    ],
+    [
+     "forklift",
+     "Gabelstapler",
+     "Gabelstapler"
+    ],
+    [
+     "shipment",
+     "Sendung",
+     "Sendung"
+    ],
+    [
+     "delivery note",
+     "Lieferschein",
+     "Lieferschein"
+    ],
+    [
+     "to be delayed",
+     "sich verspäten",
+     "sich verspäten"
+    ],
+    [
+     "to store",
+     "lagern",
+     "lagern"
+    ],
+    [
+     "damaged",
+     "beschädigt",
+     "beschädigt"
+    ],
+    [
+     "container",
+     "Container",
+     "Container"
+    ],
+    [
+     "to track",
+     "verfolgen (Sendung)",
+     "verfolgen (Sendung)"
+    ],
+    [
+     "order",
+     "Bestellung",
+     "Bestellung"
+    ],
+    [
+     "stock",
+     "Lagerbestand",
+     "Lagerbestand"
+    ]
+   ],
+   "sentences": [
+    [
+     "The goods are checked and then stored on the shelves.",
+     "Die Waren werden geprüft und dann in die Regale eingelagert.",
+     "Die Waren werden geprüft und dann in die Regale eingelagert."
+    ],
+    [
+     "The delivery has been delayed because of a storm.",
+     "Die Lieferung hat sich wegen eines Sturms verspätet.",
+     "Die Lieferung hat sich wegen eines Sturms verspätet."
+    ],
+    [
+     "Two pallets were damaged during transport.",
+     "Zwei Paletten wurden beim Transport beschädigt.",
+     "Zwei Paletten wurden beim Transport beschädigt."
+    ],
+    [
+     "Please sign the delivery note here.",
+     "Bitte unterschreiben Sie hier den Lieferschein.",
+     "Bitte unterschreiben Sie hier den Lieferschein."
+    ],
+    [
+     "You can track the shipment online with this number.",
+     "Mit dieser Nummer können Sie die Sendung online verfolgen.",
+     "Mit dieser Nummer können Sie die Sendung online verfolgen."
+    ],
+    [
+     "Only trained staff are allowed to drive the forklift.",
+     "Nur geschultes Personal darf den Gabelstapler fahren.",
+     "Nur geschultes Personal darf den Gabelstapler fahren."
+    ]
+   ],
+   "scene": {
+    "intro": [
+     "Im Lager: Ein LKW-Fahrer aus Irland bringt eine Lieferung – aber es gibt ein Problem.",
+     "Im Lager: Ein LKW-Fahrer aus Irland bringt eine Lieferung – aber es gibt ein Problem."
+    ],
+    "steps": [
+     {
+      "npc": [
+       "Morning! I've got twelve pallets for you. Where shall I unload?",
+       "Morgen! Ich habe zwölf Paletten für Sie. Wo soll ich entladen?",
+       "Morgen! Ich habe zwölf Paletten für Sie. Wo soll ich entladen?"
+      ],
+      "opts": [
+       [
+        "Good morning! Please use gate three. Can I see the delivery note?",
+        "Guten Morgen! Bitte nehmen Sie Tor drei. Kann ich den Lieferschein sehen?",
+        "Guten Morgen! Bitte nehmen Sie Tor drei. Kann ich den Lieferschein sehen?",
+        1
+       ],
+       [
+        "Unload where you want.",
+        "Entladen Sie, wo Sie wollen.",
+        "Entladen Sie, wo Sie wollen.",
+        0
+       ]
+      ],
+      "hint": [
+       "Genaue Anweisung geben und nach dem Lieferschein fragen.",
+       "Genaue Anweisung geben und nach dem Lieferschein fragen."
+      ]
+     },
+     {
+      "npc": [
+       "Here you are. One pallet looks a bit damaged, I think.",
+       "Bitte schön. Eine Palette sieht etwas beschädigt aus, glaube ich.",
+       "Bitte schön. Eine Palette sieht etwas beschädigt aus, glaube ich."
+      ],
+      "opts": [
+       [
+        "Thanks for telling me. I'll take a photo and write it on the delivery note.",
+        "Danke für den Hinweis. Ich mache ein Foto und vermerke es auf dem Lieferschein.",
+        "Danke für den Hinweis. Ich mache ein Foto und vermerke es auf dem Lieferschein.",
+        1
+       ],
+       [
+        "No problem, I sign everything.",
+        "Kein Problem, ich unterschreibe alles.",
+        "Kein Problem, ich unterschreibe alles.",
+        0
+       ]
+      ],
+      "hint": [
+       "Schäden immer dokumentieren, bevor man unterschreibt.",
+       "Schäden immer dokumentieren, bevor man unterschreibt."
+      ]
+     },
+     {
+      "npc": [
+       "By the way, the second truck has been delayed. It will arrive at about four.",
+       "Übrigens hat sich der zweite LKW verspätet. Er kommt gegen vier.",
+       "Übrigens hat sich der zweite LKW verspätet. Er kommt gegen vier."
+      ],
+      "opts": [
+       [
+        "OK, I'll tell my supervisor so that someone is here to unload it.",
+        "Okay, ich sage meiner Vorgesetzten Bescheid, damit jemand zum Entladen da ist.",
+        "Okay, ich sage meiner Vorgesetzten Bescheid, damit jemand zum Entladen da ist.",
+        1
+       ],
+       [
+        "Four is too late. Go away.",
+        "Vier ist zu spät. Gehen Sie weg.",
+        "Vier ist zu spät. Gehen Sie weg.",
+        0
+       ]
+      ],
+      "hint": [
+       "Verspätung weitergeben und planen.",
+       "Verspätung weitergeben und planen."
+      ]
+     }
+    ],
+    "outro": [
+     "Die beschädigte Palette wird reklamiert, der zweite LKW pünktlich um vier entladen – Feierabend!",
+     "Die beschädigte Palette wird reklamiert, der zweite LKW pünktlich um vier entladen – Feierabend!"
+    ]
+   },
+   "pack": 1,
+   "sch": 11,
+   "ico": "📦",
+   "bs": 1
+  },
+  {
    "id": "i_game",
    "city": "Gaming and streaming",
    "cityDe": "Gaming und Streaming",
@@ -34643,11 +35333,21 @@
     "b_tech",
     "b_off",
     "b_care",
-    "b_gast"
+    "b_gast",
+    "b_it",
+    "b_sales",
+    "b_log"
    ]
   }
  ],
  "news": [
+  {
+   "v": "0.44",
+   "date": "2026-11-28",
+   "de": [
+    "Für Azubis: drei neue Berufsfelder in der beruflichen Schule – IT und Medien (Helpdesk), Handel und Verkauf (Beratung und Umtausch) sowie Lager und Logistik (Lieferung annehmen). Jedes mit Wörtern, Sätzen und einer Szene zum Durchspielen."
+   ]
+  },
   {
    "v": "0.43",
    "date": "2026-11-28",
@@ -35865,23 +36565,26 @@
    }
   },
   "plans": {
-   "sek1": "555666777888a9aaaa55689999aa88abbbccc000000000|5556666657877788899aaaaa555567888a0aabbbb",
-   "nw": "555666777788aaaaa9556879998a98abbbccc000000000|55566666676666777878898955556887789a9bbbb",
-   "nwrs": "555666777788aaaaa9556879998a98abbbccc000000000|565566665776777889899aaa55556897690aabbbb",
-   "nwg": "555666777788aaaaa0556809998a98abbbccc000000000|56557676570887aaaa00a0005555690060000bbbb",
-   "sn": "5556567888779a9aa9556779a88a98abbbccc000000000|5556666656767667787888885555577768898bbbb",
-   "mv": "555666777788999aaa556789a99a98abbbccc000000000|5556666657766777778888985555678889898bbbb",
-   "rp": "555666777888999aaa556789a9aa98abbbccc000000000|5556666657777788988989995555679889aaabbbb",
-   "he": "555657686668a899a9556779aaaa98abbbccc000000000|555656665676667878888989555567966997abbbb",
-   "by": "555556776687aa9a985568799a8a98abbbccc000000000|5555666656766777897788995555598669958bbbb",
-   "sek1e": "555666777888a9aaaa55689999aa98abbbccc000000000|5556666657877788899aaaaa555566888a9aabbbb",
-   "sek1g": "555666777888a9aaaa55680999aa88abbbccc000000000|555676765907778aaaaa00a055556799000aabbbb",
-   "e2": "666777888999aaaaaa66789aaaaaa9abbbccc000000000|6667777768888899999aaaaa666678999a9aabbbb",
-   "bs": "0000000000000000000000000000000000000bbbbbbbbb|5556666657777788888999aa555567888a89a0000",
-   "bst": "0000000000000000000000000000000000000bbbbbb000|5556666657777788888999aa555567888a89a0000",
-   "bsw": "0000000000000000000000000000000000000bbbbb0b00|5556666657777788888999aa555567888a89a0000",
-   "bsg": "0000000000000000000000000000000000000bbbbb00b0|5556666657777788888999aa555567888a89a0000",
-   "bsh": "0000000000000000000000000000000000000bbbbb000b|5556666657777788888999aa555567888a89a0000"
+   "sek1": "555666777888a9aaaa55689999aa88abbbccc000000000000|5556666657877788899aaaaa555567888a0aabbbb",
+   "nw": "555666777788aaaaa9556879998a98abbbccc000000000000|55566666676666777878898955556887789a9bbbb",
+   "nwrs": "555666777788aaaaa9556879998a98abbbccc000000000000|565566665776777889899aaa55556897690aabbbb",
+   "nwg": "555666777788aaaaa0556809998a98abbbccc000000000000|56557676570887aaaa00a0005555690060000bbbb",
+   "sn": "5556567888779a9aa9556779a88a98abbbccc000000000000|5556666656767667787888885555577768898bbbb",
+   "mv": "555666777788999aaa556789a99a98abbbccc000000000000|5556666657766777778888985555678889898bbbb",
+   "rp": "555666777888999aaa556789a9aa98abbbccc000000000000|5556666657777788988989995555679889aaabbbb",
+   "he": "555657686668a899a9556779aaaa98abbbccc000000000000|555656665676667878888989555567966997abbbb",
+   "by": "555556776687aa9a985568799a8a98abbbccc000000000000|5555666656766777897788995555598669958bbbb",
+   "sek1e": "555666777888a9aaaa55689999aa98abbbccc000000000000|5556666657877788899aaaaa555566888a9aabbbb",
+   "sek1g": "555666777888a9aaaa55680999aa88abbbccc000000000000|555676765907778aaaaa00a055556799000aabbbb",
+   "e2": "666777888999aaaaaa66789aaaaaa9abbbccc000000000000|6667777768888899999aaaaa666678999a9aabbbb",
+   "bs": "0000000000000000000000000000000000000bbbbbbbbbbbb|5556666657777788888999aa555567888a89a0000",
+   "bst": "0000000000000000000000000000000000000bbbbbb000000|5556666657777788888999aa555567888a89a0000",
+   "bsw": "0000000000000000000000000000000000000bbbbb0b00000|5556666657777788888999aa555567888a89a0000",
+   "bsg": "0000000000000000000000000000000000000bbbbb00b0000|5556666657777788888999aa555567888a89a0000",
+   "bsh": "0000000000000000000000000000000000000bbbbb000b000|5556666657777788888999aa555567888a89a0000",
+   "bsi": "0000000000000000000000000000000000000bbbbb0000b00|5556666657777788888999aa555567888a89a0000",
+   "bsv": "0000000000000000000000000000000000000bbbbb00000b0|5556666657777788888999aa555567888a89a0000",
+   "bsl": "0000000000000000000000000000000000000bbbbb000000b|5556666657777788888999aa555567888a89a0000"
   },
   "niveaus": {
    "bw-rs": [
@@ -35995,112 +36698,160 @@
     "tech",
     "wirt",
     "ges",
-    "gast"
+    "gast",
+    "it",
+    "han",
+    "log"
    ],
    "by-bs": [
     "alle",
     "tech",
     "wirt",
     "ges",
-    "gast"
+    "gast",
+    "it",
+    "han",
+    "log"
    ],
    "be-bs": [
     "alle",
     "tech",
     "wirt",
     "ges",
-    "gast"
+    "gast",
+    "it",
+    "han",
+    "log"
    ],
    "bb-bs": [
     "alle",
     "tech",
     "wirt",
     "ges",
-    "gast"
+    "gast",
+    "it",
+    "han",
+    "log"
    ],
    "hb-bs": [
     "alle",
     "tech",
     "wirt",
     "ges",
-    "gast"
+    "gast",
+    "it",
+    "han",
+    "log"
    ],
    "hh-bs": [
     "alle",
     "tech",
     "wirt",
     "ges",
-    "gast"
+    "gast",
+    "it",
+    "han",
+    "log"
    ],
    "he-bs": [
     "alle",
     "tech",
     "wirt",
     "ges",
-    "gast"
+    "gast",
+    "it",
+    "han",
+    "log"
    ],
    "mv-bs": [
     "alle",
     "tech",
     "wirt",
     "ges",
-    "gast"
+    "gast",
+    "it",
+    "han",
+    "log"
    ],
    "ni-bs": [
     "alle",
     "tech",
     "wirt",
     "ges",
-    "gast"
+    "gast",
+    "it",
+    "han",
+    "log"
    ],
    "nw-bs": [
     "alle",
     "tech",
     "wirt",
     "ges",
-    "gast"
+    "gast",
+    "it",
+    "han",
+    "log"
    ],
    "rp-bs": [
     "alle",
     "tech",
     "wirt",
     "ges",
-    "gast"
+    "gast",
+    "it",
+    "han",
+    "log"
    ],
    "sl-bs": [
     "alle",
     "tech",
     "wirt",
     "ges",
-    "gast"
+    "gast",
+    "it",
+    "han",
+    "log"
    ],
    "sn-bs": [
     "alle",
     "tech",
     "wirt",
     "ges",
-    "gast"
+    "gast",
+    "it",
+    "han",
+    "log"
    ],
    "st-bs": [
     "alle",
     "tech",
     "wirt",
     "ges",
-    "gast"
+    "gast",
+    "it",
+    "han",
+    "log"
    ],
    "sh-bs": [
     "alle",
     "tech",
     "wirt",
     "ges",
-    "gast"
+    "gast",
+    "it",
+    "han",
+    "log"
    ],
    "th-bs": [
     "alle",
     "tech",
     "wirt",
     "ges",
-    "gast"
+    "gast",
+    "it",
+    "han",
+    "log"
    ]
   },
   "nivPlan": {
@@ -36189,97 +36940,145 @@
     "tech": "bst",
     "wirt": "bsw",
     "ges": "bsg",
-    "gast": "bsh"
+    "gast": "bsh",
+    "it": "bsi",
+    "han": "bsv",
+    "log": "bsl"
    },
    "by-bs": {
     "tech": "bst",
     "wirt": "bsw",
     "ges": "bsg",
-    "gast": "bsh"
+    "gast": "bsh",
+    "it": "bsi",
+    "han": "bsv",
+    "log": "bsl"
    },
    "be-bs": {
     "tech": "bst",
     "wirt": "bsw",
     "ges": "bsg",
-    "gast": "bsh"
+    "gast": "bsh",
+    "it": "bsi",
+    "han": "bsv",
+    "log": "bsl"
    },
    "bb-bs": {
     "tech": "bst",
     "wirt": "bsw",
     "ges": "bsg",
-    "gast": "bsh"
+    "gast": "bsh",
+    "it": "bsi",
+    "han": "bsv",
+    "log": "bsl"
    },
    "hb-bs": {
     "tech": "bst",
     "wirt": "bsw",
     "ges": "bsg",
-    "gast": "bsh"
+    "gast": "bsh",
+    "it": "bsi",
+    "han": "bsv",
+    "log": "bsl"
    },
    "hh-bs": {
     "tech": "bst",
     "wirt": "bsw",
     "ges": "bsg",
-    "gast": "bsh"
+    "gast": "bsh",
+    "it": "bsi",
+    "han": "bsv",
+    "log": "bsl"
    },
    "he-bs": {
     "tech": "bst",
     "wirt": "bsw",
     "ges": "bsg",
-    "gast": "bsh"
+    "gast": "bsh",
+    "it": "bsi",
+    "han": "bsv",
+    "log": "bsl"
    },
    "mv-bs": {
     "tech": "bst",
     "wirt": "bsw",
     "ges": "bsg",
-    "gast": "bsh"
+    "gast": "bsh",
+    "it": "bsi",
+    "han": "bsv",
+    "log": "bsl"
    },
    "ni-bs": {
     "tech": "bst",
     "wirt": "bsw",
     "ges": "bsg",
-    "gast": "bsh"
+    "gast": "bsh",
+    "it": "bsi",
+    "han": "bsv",
+    "log": "bsl"
    },
    "nw-bs": {
     "tech": "bst",
     "wirt": "bsw",
     "ges": "bsg",
-    "gast": "bsh"
+    "gast": "bsh",
+    "it": "bsi",
+    "han": "bsv",
+    "log": "bsl"
    },
    "rp-bs": {
     "tech": "bst",
     "wirt": "bsw",
     "ges": "bsg",
-    "gast": "bsh"
+    "gast": "bsh",
+    "it": "bsi",
+    "han": "bsv",
+    "log": "bsl"
    },
    "sl-bs": {
     "tech": "bst",
     "wirt": "bsw",
     "ges": "bsg",
-    "gast": "bsh"
+    "gast": "bsh",
+    "it": "bsi",
+    "han": "bsv",
+    "log": "bsl"
    },
    "sn-bs": {
     "tech": "bst",
     "wirt": "bsw",
     "ges": "bsg",
-    "gast": "bsh"
+    "gast": "bsh",
+    "it": "bsi",
+    "han": "bsv",
+    "log": "bsl"
    },
    "st-bs": {
     "tech": "bst",
     "wirt": "bsw",
     "ges": "bsg",
-    "gast": "bsh"
+    "gast": "bsh",
+    "it": "bsi",
+    "han": "bsv",
+    "log": "bsl"
    },
    "sh-bs": {
     "tech": "bst",
     "wirt": "bsw",
     "ges": "bsg",
-    "gast": "bsh"
+    "gast": "bsh",
+    "it": "bsi",
+    "han": "bsv",
+    "log": "bsl"
    },
    "th-bs": {
     "tech": "bst",
     "wirt": "bsw",
     "ges": "bsg",
-    "gast": "bsh"
+    "gast": "bsh",
+    "it": "bsi",
+    "han": "bsv",
+    "log": "bsl"
    }
   },
   "pOrd": [
@@ -36328,7 +37127,10 @@
    "b_tech",
    "b_off",
    "b_care",
-   "b_gast"
+   "b_gast",
+   "b_it",
+   "b_sales",
+   "b_log"
   ]
  },
  "guide": {

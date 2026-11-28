@@ -282,6 +282,7 @@ NEWS = [
 ]
 
 NEWS_ALL = [
+  ('0.44', '2026-11-28', ['Für Azubis: drei neue Berufsfelder in der beruflichen Schule – IT und Medien (Helpdesk), Handel und Verkauf (Beratung und Umtausch) sowie Lager und Logistik (Lieferung annehmen). Jedes mit Wörtern, Sätzen und einer Szene zum Durchspielen.']),
   ('0.43', '2026-11-28', ['Für die Oberstufe: vier Abi-Lesetexte (Globalisierung, Fake News, American Dream, Klimagerechtigkeit) mit Verständnisfragen und echten Abi-Aufgaben wie „Summarise …“, „Analyse …“ und „Comment on …“. Auch die Probe-Klausur fragt jetzt nach einem dieser Texte.']),
   ('0.42', '2026-11-28', ['Die Probe-Klassenarbeit hat jetzt ein echtes Leseverstehen: Oben steht ein kurzer englischer Text, darunter die Frage. Außerdem gibt es sechs neue Lesetexte – zum Beispiel über ein Klassen-Meerschweinchen, einen verbrannten Geburtstagskuchen und KI in der Schule.']),
   ('0.41', '2026-11-28', ['Neu im Schulbereich: 📄 Lesetexte für Klasse 5 bis 10. Kurze englische Geschichten – von Mias neuer Schule über einen Hund, der auf einem fremden Sofa schläft, bis zum Auslandsjahr in Kanada. Lass sie dir vorlesen, tippe Sätze für die Übersetzung an und beantworte die Fragen.']),
