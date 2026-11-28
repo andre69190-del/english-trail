@@ -450,3 +450,7 @@ Datenmodell (geplant, `src/data.json` → `school`):
 - Toast „🪶 +1 Feder fürs Lesen!“, wenn ein Text erstmals ≥ 75 % erreicht (Schul-Lesetext und Buchkapitel). Hinweis: Buchkapitel haben 3 Fragen → Feder nur bei 3/3.
 - Eltern-Bereich (`#pa-read`) und Wochenbericht: „Gelesene Texte: n (davon g mit mindestens 75 %)“. Texte `rv_how` und Anleitung „Mein Rabe“ ergänzt.
 - Tests: Core 83 (readFeathers), UI 278 OK (Feder +1, keine zweite Feder für denselben Text, Eltern-Ansicht, Bericht). Kein neuer Datenfluss → Datenschutz unverändert.
+
+## Release 0.47 (28.11.2026) – Hörverstehen mit Lesetexten (AUTOPLAN 24, Samstagslauf abends)
+- `renderSRead`: Schalter „🎧 Nur hören (Hörverstehen)“ (`srEar`, nur Sitzung, nicht gespeichert). Text und Übersetzung verdeckt, Knopf „Text anhören“ (`speakSeq`, Zähler `srPlays` „n× gehört“), Fragen wie gewohnt. Nach der ersten Antwort kein Umschalten mehr; nach „Prüfen“ wird der Text zum Nachlesen gezeigt. Ergebnis/Federn wie beim Lesen (`S.read`).
+- Tests: UI 282 OK (Text verdeckt, Zähler, Sperre, Nachlesen). Kein neues Speicherfeld, kein neuer Datenfluss.

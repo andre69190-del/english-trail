@@ -45,7 +45,7 @@ Neue Ideen kommen unten in „Ideen-Speicher“, nicht mitten in die Liste.
 - ✅ 28.11.2026 (0.44) **21. Weitere Berufsfelder** – IT und Medien, Handel und Verkauf, Lager und Logistik (Pakete b_it, b_sales, b_log; Pläne bsi/bsv/bsl, Code-Buchstaben I/V/L).
 - ✅ 28.11.2026 (0.45) **Extra: 6 weitere Lesetexte** (jetzt 4 je Klasse 5–10).
 - ✅ 28.11.2026 (0.46) **23. Lesen belohnen** – umgesetzt: 1 Feder je Lesetext/Buchkapitel mit ≥ 75 % (zusätzlich), Hinweis-Toast, Eltern-Bereich + Wochenbericht zeigen gelesene Texte. Ursprünglich: Lesetexte zählen für den Raben (z. B. 1 Feder je neu gelesenem Text mit ≥ 75 %) und erscheinen im Eltern-Bereich („gelesene Texte“). Nur hinzufügen, bestehende Federn nicht verändern.
-- ⬜ **24. Hörverstehen mit Lesetexten** – Modus „Nur hören“: Text wird vorgelesen, ohne ihn zu zeigen, dann die Fragen (Hörverstehen wie in der Klassenarbeit).
+- ✅ 28.11.2026 (0.47) **24. Hörverstehen mit Lesetexten** – umgesetzt: Schalter „Nur hören“ im Lesetext, Text verdeckt bis zum Prüfen, Abspiel-Zähler. Später möglich: Hörverstehen auch in der Probe-Arbeit. Ursprünglich: Modus „Nur hören“: Text wird vorgelesen, ohne ihn zu zeigen, dann die Fragen (Hörverstehen wie in der Klassenarbeit).
 - ⬜ **22. Größe weiter senken (bei Bedarf)** – `culture` (26 KB) nach data-more.json, mit Warte-Schutz an allen Stellen (Quiz, Duell-Codes).
 
 ## Erledigt

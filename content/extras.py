@@ -282,6 +282,7 @@ NEWS = [
 ]
 
 NEWS_ALL = [
+  ('0.47', '2026-11-28', ['Neu bei den Lesetexten: „Nur hören“. Der Text bleibt verdeckt, du hörst ihn dir an und beantwortest die Fragen – Training fürs Hörverstehen in der Klassenarbeit. Danach kannst du alles nachlesen.']),
   ('0.46', '2026-11-28', ['Lesen lohnt sich jetzt doppelt: Für jeden Lesetext und jedes Buchkapitel mit mindestens 75 % bekommt dein Rabe eine Feder.', 'Im Eltern-Bereich und im Wochenbericht steht jetzt auch, wie viele Texte du schon gelesen hast.']),
   ('0.45', '2026-11-28', ['Sechs neue Lesetexte im Schulbereich – jetzt vier für jede Klasse von 5 bis 10. Zum Beispiel: ein Flohmarkt für das Tierheim, ein Schneetag mit Plastikkiste statt Schlitten und Rollstuhlbasketball.']),
   ('0.44', '2026-11-28', ['Für Azubis: drei neue Berufsfelder in der beruflichen Schule – IT und Medien (Helpdesk), Handel und Verkauf (Beratung und Umtausch) sowie Lager und Logistik (Lieferung annehmen). Jedes mit Wörtern, Sätzen und einer Szene zum Durchspielen.']),
