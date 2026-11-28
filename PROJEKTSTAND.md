@@ -425,3 +425,8 @@ Datenmodell (geplant, `src/data.json` → `school`):
 - Schulbereich: Karte „📄 Lesetexte“ nach der Grammatik (Texte der eigenen Klasse, frühere eingeklappt; ab Kl. 11 die Texte aus 9/10), Tab `sread` (`renderSRead`, gleiche Darstellung wie Buchkapitel: vorlesen, Übersetzung, Fragen). Ergebnis in `S.read[id]` (bestehendes Feld, wird beim Geräte-Abgleich schon zusammengeführt), XP 10 + 5 je richtig beim ersten Mal.
 - Prüfmodus `?review`: neuer Abschnitt „School reading texts“. Anleitung + Neuigkeiten ergänzt.
 - Tests: Core 81, UI 267 OK (neu: Lesetexte-Liste, Lesen/Antworten/Speichern).
+
+## Release 0.42 (28.11.2026) – Leseverstehen in der Probe-Arbeit (AUTOPLAN 19, Samstagslauf)
+- `srExamQs(g, 2)`: Probe-Klassenarbeit enthält 2 Fragen zu einem Lesetext der eigenen Klasse (ab Kl. 11: Texte aus Kl. 10); Text steht als `.passage` (scrollbar, max. 38 % Bildschirmhöhe) über der Frage (`q.passage` in drawQ). Weiter 20 Fragen (Wortschatz-Anteil 2 weniger). **Nicht** bei Hausaufgaben-Codes, damit alle in der Klasse dieselben Fragen behalten.
+- 6 neue Lesetexte l5c … l10c (jetzt 18, je Klasse 3).
+- Tests: Core 81, UI 269 OK (neu: 2 Lesetext-Fragen in der Probe-Arbeit, Text wird angezeigt).

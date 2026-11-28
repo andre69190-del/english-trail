@@ -1,1 +1,1 @@
-0.41 (28.11.2026) Lesetexte Klasse 5-10 im Schulbereich
+0.42 (28.11.2026) Leseverstehen in der Probe-Arbeit + 6 neue Lesetexte

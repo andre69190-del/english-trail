@@ -374,3 +374,7 @@ body.in-play .seo-about { display: none; }
 .pa-tab { width: 100%; border-collapse: collapse; }
 .pa-tab th, .pa-tab td { padding: 6px 4px; text-align: right; border-bottom: 1px solid var(--line); }
 .pa-tab th[scope=row], .pa-tab tr > th:first-child { text-align: left; }
+
+/* 0.42: Lesetext über einer Frage (Probe-Arbeit) */
+.passage { background: var(--surface-2); border: 1px solid var(--line); border-radius: var(--r-sm); padding: 10px 14px; max-height: 38vh; overflow-y: auto; }
+.passage p { margin: 0 0 6px; }

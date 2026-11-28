@@ -509,7 +509,7 @@ with sync_playwright() as p:
     (ok if sp.locator('[data-sg]').count() else bad)('Startcheck: Themen zum Wiederholen verlinkt')
     # 0.41: Lesetexte Klasse 7 (+ frühere Klassen eingeklappt), lesen, Fragen beantworten, Ergebnis in S.read
     nsr = sp.locator('#sc-read [data-sr]').count(); cur = sp.locator('#sc-read > .list [data-sr]').count()
-    (ok if cur == 2 and nsr >= 6 else bad)('Lesetexte: 2 für Klasse 7, %d insgesamt' % nsr)
+    (ok if cur == 3 and nsr >= 9 else bad)('Lesetexte: 3 für Klasse 7, %d insgesamt' % nsr)
     sp.click('#sc-read > .list [data-sr="l7a"]'); sp.wait_for_selector('.rd-q')
     (ok if sp.locator('.rd-line').count() >= 6 and sp.locator('.rd-q').count() == 4 and not sp.locator('#rd-check:not([disabled])').count() else bad)('Lesetext: 7 Sätze, 4 Fragen, Prüfen erst nach allen Antworten')
     for qi in range(4): sp.locator('.rd-q').nth(qi).locator('.opt').first.click()
@@ -595,6 +595,23 @@ with sync_playwright() as p:
     (ok if sp.locator('[data-xu="Unit 3"]').count() == 1 else bad)('Probe-Arbeit: eigene Unit auswählbar')
     kinds = sp.evaluate("() => { document.getElementById('sc-exam').click(); const g = window.PSApp.game(); return g ? g.qs.map(q => q.ask || '').join('|') : ''; }")
     (ok if all(k in kinds for k in ('🎧', '📖', '🔁')) else bad)('Probe-Arbeit enthält Hören, Lesen und Sprachmittlung')
+    # 0.42: Leseverstehen mit Lesetext der Klasse (Text über der Frage), 20 Fragen bleiben
+    rx = sp.evaluate("() => { const g = window.PSApp.game(); const r = g.qs.filter(q => q.passage); return { n: g.qs.length, r: r.length, lines: r.length ? r[0].passage.length : 0 }; }")
+    (ok if rx['r'] == 2 and rx['lines'] >= 6 and rx['n'] == 20 else bad)('Probe-Arbeit: 2 Fragen zu einem Lesetext (%s)' % rx)
+    sp.evaluate("() => window.PSApp.go('school')"); sp.wait_for_selector('#sc-exam'); sp.click('#sc-exam'); sp.wait_for_selector('.game')
+    seen = False
+    for _ in range(60):
+        if sp.locator('.passage p').count() >= 6: seen = True; break
+        if sp.locator('.result').count(): break
+        if sp.locator('#nx').count() and sp.locator('#nx').is_visible(): sp.click('#nx'); continue
+        if sp.locator('.opt:not([disabled])').count(): sp.locator('.opt:not([disabled])').first.click(); continue
+        if sp.locator('#ans:not([disabled])').count(): sp.fill('#ans', 'xyz'); sp.click('#tf button.primary'); continue
+        if sp.locator('[data-in]:not(.used)').count():
+            sp.locator('[data-in]:not(.used)').first.click()
+            if sp.locator('#chk:not([disabled])').count(): sp.click('#chk')
+            continue
+        sp.wait_for_timeout(100)
+    (ok if seen and sp.evaluate("() => document.querySelector('.passage').scrollWidth <= document.querySelector('.passage').clientWidth + 1") else bad)('Probe-Arbeit: Lesetext wird über der Frage angezeigt')
     sp.evaluate("() => window.PSApp.go('school')"); sp.wait_for_selector('[data-sw]')
     sp.locator('[data-sw]').first.click(); sp.wait_for_selector('#wr-txt')
     sp.fill('#wr-txt', 'I have a lot of friends. My best friend is Ben and he is funny. We often argue, but we make up fast. A good friend is someone who listens. I trust my friends because they help me.')
