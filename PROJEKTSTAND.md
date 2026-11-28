@@ -412,3 +412,9 @@ Datenmodell (geplant, `src/data.json` → `school`):
 - SEO-Seite `englisch-berufsschule.html`, Link auf der Startseite. progress_lock aktualisiert (96 Einheiten, 1669 Wörter). Tests: Core 81, UI 260 OK.
 - ⚠️ index.html jetzt 810 KB bei Budget 820 KB → vor weiteren Inhalten Schul-Pakete (Oberstufe/Beruf) in eine nachgeladene Datei auslagern (wie data-school-*.json).
 - Nachtrag: Dockerfile kopierte SEO-Seiten einzeln → neue Seiten (Oberstufe, Berufsschule) gaben 404. Jetzt `COPY … englisch-*.html` (alle SEO-Seiten automatisch).
+
+## Release 0.40 (28.11.2026) – Selten gebrauchte Teile nachladen (AUTOPLAN 17, Samstagslauf)
+- Befund: Die Schul-Pakete (auch Oberstufe/Beruf) lagen schon seit 0.13 in `data-school-*.json`; der Platz in index.html ging an app.js (~430 KB) und die eingebauten Daten. Deshalb neu: `data-more.json` (build.py) mit Oberstufen-Grammatik (alle `cases` mit k ≥ 11 – stehen hinten, Indizes davor bleiben gleich; build.py bricht ab, wenn das nicht stimmt), `grad` (Abschluss-Training), `guide` (Anleitung) und Neuigkeiten ab der 4.
+- App: `needMore()` lädt die Datei; `needS3` und `needSchool` warten vorher darauf (also schon beim Start, offline aus dem Service-Worker-Cache). Schlägt das Laden fehl, läuft die App mit dem eingebauten Teil weiter (Callback kommt immer). Anleitung, „Was ist neu“ und Abschluss-Training laden bei Bedarf nach. Duell-Code mit noch fehlender Oberstufen-Aufgabe → Ersatzaufgabe zum Eintippen statt Absturz. `RAW.casesAll` sichert, dass die Aufgaben nur vollständig angehängt werden.
+- sw.js (ASSETS), Dockerfile (COPY), safety_check (MORE_URL) ergänzt. index.html 810 → 774 KB (Budget 820 KB). Kein neuer Datenfluss (eigener Server).
+- Tests: Core 81, UI neu „data-more.json nachgeladen“ + „ältere Neuigkeiten“.

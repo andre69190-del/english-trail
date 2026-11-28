@@ -24,7 +24,7 @@ if 'new WebSocket(' in js and "SB_URL.replace(/^http/, 'ws') + '/realtime/v1/web
 for m in re.finditer(r'\bfetch\s*\(([^,)]*)', js):
     a = m.group(1).strip()
     if a.startswith('SB_URL'): continue
-    if a in ('POL_URL', 'S3_URL', 'AV_URL'):   # 3.0: Nachladen vom eigenen Server (relativer Pfad, gleiche Herkunft)
+    if a in ('POL_URL', 'S3_URL', 'AV_URL', 'MORE_URL'):   # 3.0: Nachladen vom eigenen Server (relativer Pfad, gleiche Herkunft)
         mp = re.search(a + r" = '([^']+)'", js)
         if mp and not re.match(r'^[a-z0-9_-]+(/[a-z0-9_-]+)?\.json$', mp.group(1)): fail.append('POL_URL ist kein relativer Pfad: %s' % mp.group(1))
         continue

@@ -25,7 +25,24 @@
     RAW.units = u.slice(0, k).concat(arr.filter(function (x) { return x && x.id && !have[x.id]; }), u.slice(k)); delete RAW.unitsLazy;
     loadData(); fixUnlock();
   }
+  /* 0.40: seltene Teile (Oberstufen-Grammatik hinten an cases, Abschluss-Training, Anleitung, ältere Neuigkeiten) aus data-more.json.
+     Fehlt die Datei (offline, Fehler), läuft die App mit dem eingebauten Teil weiter – cb kommt immer. */
+  var MORE_URL = 'data-more.json', moreWait = null, moreTried = false;
+  function moreOpen() { return !!RAW.moreLazy && !moreTried; }   /* einmal versucht (auch erfolglos) → nicht wieder warten */
+  function addMore(m) {
+    if (!RAW.moreLazy) return; m = m || {};
+    if (Array.isArray(m.cases) && (RAW.cases || []).length + m.cases.length === RAW.casesAll) RAW.cases = RAW.cases.concat(m.cases);
+    ['grad', 'guide'].forEach(function (k) { if (m[k] && !RAW[k]) RAW[k] = m[k]; });
+    if (Array.isArray(m.news)) RAW.news = (RAW.news || []).concat(m.news);
+    delete RAW.moreLazy; loadData();
+  }
+  function needMore(cb) {
+    if (!RAW.moreLazy) { if (cb) cb(); return; }
+    if (!moreWait) moreWait = fetch(MORE_URL).then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }).then(addMore, function (e) { moreWait = null; throw e; });
+    moreWait.then(function () { moreTried = true; if (cb) cb(); }, function () { moreTried = true; if (cb) cb(); });
+  }
   function needS3(cb) {
+    if (moreOpen()) return needMore(function () { needS3(cb); });
     if (!RAW.unitsLazy) { if (cb) cb(); return; }
     if (!s3Wait) s3Wait = fetch(S3_URL).then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }).then(addUnits, function (e) { s3Wait = null; throw e; });
     s3Wait.then(function () { if (cb) cb(); }, function () {});
@@ -41,6 +58,7 @@
     return Object.keys(S.cards || {}).some(function (k) { return ids[k.split(':')[0]]; }) || Object.keys(S.boss || {}).some(function (k) { return ids[k]; });
   }
   function needSchool(cb, quiet, key) {
+    if (moreOpen()) return needMore(function () { needSchool(cb, quiet, key); });
     key = key || schoolKey();
     if (schoolReady(key)) { if (cb) cb(); return; }
     var schUrl = RAW.schoolLazy[key];
@@ -777,6 +795,7 @@
   /* ---------- Was kann English Trail? Übersicht für Kinder und für Eltern & Lehrkräfte ---------- */
   function renderGuide(who) {
     who = who === 'adults' ? 'adults' : 'kids';
+    if (moreOpen()) return needMore(function () { if (tab === 'guide') renderGuide(who); });
     var G = D.guide || {}, list = G[who] || [];
     shell('<button class="btn ghost" id="back" style="justify-self:start;padding-left:0">← ' + esc(t('back')) + '</button><h1>❓ ' + esc(t('gd_title')) + '</h1>' +
       '<div class="seg" role="tablist"><button class="chip" role="tab" data-gw="kids" aria-pressed="' + (who === 'kids') + '">🧒 ' + esc(t('gd_kids')) + '</button><button class="chip" role="tab" data-gw="adults" aria-pressed="' + (who === 'adults') + '">👪 ' + esc(t('gd_adults')) + '</button></div>' +
@@ -793,6 +812,7 @@
       '<button class="btn ghost" id="nw-all" style="justify-self:start;padding-left:0">' + esc(t('news_all')) + ' →</button></section>';
   }
   function renderNews() {
+    if (moreOpen()) return needMore(function () { if (tab === 'news') renderNews(); });
     shell('<button class="btn ghost" id="back" style="justify-self:start;padding-left:0">← ' + esc(t('back')) + '</button><h1>' + esc(t('news')) + '</h1><section class="card stack">' + newsItems().map(newsHtml).join('<hr class="news-hr">') + '</section><button class="btn" id="nw-guide" style="justify-self:start">❓ ' + esc(t('gd_title')) + ' →</button>');
     document.getElementById('nw-guide').onclick = function () { go('guide', 'kids'); };
     document.getElementById('back').onclick = function () { go('me'); };
@@ -1286,7 +1306,7 @@
     addXp(first ? 150 : 40); markActive(); save(); toast('+' + (first ? 150 : 40) + ' XP');
   }
   /* ---------- Fehler melden (Vorschlag J): Text + Übungs-Kontext in public.ps_feedback, sonst per Mail ---------- */
-  var APP_VER = '0.39', SITE = 'https://english.arndt-software.de/', FB_MAIL = 'farndt691@gmail.com';
+  var APP_VER = '0.40', SITE = 'https://english.arndt-software.de/', FB_MAIL = 'farndt691@gmail.com';
   function reportHtml(id) {
     return '<details class="report" id="' + id + '"><summary class="small">⚑ ' + esc(t('rep')) + '</summary><div class="stack" style="margin-top:8px">' +
       '<p class="small muted">' + esc(t('rep_pick')) + '</p><div class="seg">' + ['rep_c1', 'rep_c2', 'rep_c3', 'rep_c4', 'rep_c5'].map(function (k) { return '<button type="button" class="chip" data-rc="' + k + '" aria-pressed="false">' + esc(t(k)) + '</button>'; }).join('') + '</div>' +
@@ -2302,6 +2322,7 @@
   function gradTopics(g) { var a = []; for (var i = 0; i < U.length; i++) { var k = U[i].sch ? schGrade(U[i]) : 0; if (k >= 7 && k <= g) a.push(i); } return a; }
   function rateSeg(id, max, cur) { var h = ''; for (var v = 0; v <= max; v++) h += segBtn(String(v), String(v), cur === v); return '<div class="seg" id="' + id + '">' + h + '</div>'; }
   function renderGrad() {
+    if (moreOpen() || !D.grad) return needMore(function () { if (tab !== 'grad') return; if (D.grad) renderGrad(); else go('school'); });
     var sc0 = S.school || {}, g = sc0.grade || 10, st = gradSt(), GD = D.grad, html = '<button class="btn ghost" id="back" style="justify-self:start;padding-left:0">← ' + esc(t('back')) + '</button><h1>🎓 ' + esc(t('grad')) + '</h1>';
     if (GR.tm && GR.part !== 'a') { clearInterval(GR.tm); GR.tm = null; }
     if (!GR.part && gradNrw()) {
@@ -3386,8 +3407,9 @@
       return { type: 'mc', id: id, ask: t('choose_pl'), big: meaning(w), a: w[0], say: null, sayAfter: w[0], opts: ow.map(function (x) { return x[0]; }), plOpts: true };
     }
     if (it.k === 'c') {
-      var c = D.cases[it.i], q = { id: null, ask: t('case_q') + ' (' + c.base + ')', sentence: c.s, sub: L(c.tr), a: c.a, explain: L(c.case) + ': ' + L(c.why), sayAfter: c.s.replace('___', c.a) };
-      if (it.type) q.type = 'type'; else { q.type = 'mc'; q.opts = it.opts.slice(); q.plOpts = true; }
+      var c = D.cases[it.i], cMiss = !c; if (cMiss) c = D.cases[it.i % D.cases.length];   /* 0.40: Oberstufen-Aufgabe noch nicht nachgeladen */
+      var q = { id: null, ask: t('case_q') + ' (' + c.base + ')', sentence: c.s, sub: L(c.tr), a: c.a, explain: L(c.case) + ': ' + L(c.why), sayAfter: c.s.replace('___', c.a) };
+      if (it.type || cMiss) q.type = 'type'; else { q.type = 'mc'; q.opts = it.opts.slice(); q.plOpts = true; }
       return q;
     }
     if (it.k === 't') return qTF(D.culture.tf[it.i]);

@@ -243,6 +243,10 @@ with sync_playwright() as p:
     (ok if page.locator('#nw').count() else bad)('Update-Hinweis auf der Startseite')
     page.click('#nw-all'); page.wait_for_selector('.news-ul')
     (ok if page.locator('.news-ul').count() >= 1 else bad)('Seite „Was ist neu“')
+    # 0.40: data-more.json (Oberstufen-Grammatik, Abschluss-Training, Anleitung, ältere Neuigkeiten) wird beim Start nachgeladen
+    mr = page.evaluate("() => { const R = window.PSApp.raw(), D = window.PSApp.data(); return { lazy: !!R.moreLazy, n: D.cases.length, all: R.casesAll, ob: D.cases.filter(c => c.k >= 11).length, grad: !!D.grad, guide: !!(D.guide && D.guide.kids), news: D.news.length }; }")
+    (ok if not mr['lazy'] and mr['n'] == mr['all'] and mr['ob'] >= 20 and mr['grad'] and mr['guide'] and mr['news'] > 3 else bad)('data-more.json nachgeladen: %s' % mr)
+    (ok if page.locator('.news-hr').count() >= 3 else bad)('„Was ist neu“ zeigt auch ältere Neuigkeiten')
     page.evaluate("() => window.PSApp.go('home')"); (ok if not page.locator('#nw').count() else bad)('Update-Hinweis nur einmal')
 
     # Selbst schreiben (nur Eintippen) + Schreib-Momente im Antipp-Modus
@@ -473,6 +477,14 @@ with sync_playwright() as p:
     wp.evaluate("() => window.PSApp.go('me')"); wp.wait_for_selector('#sync')
     (ok if 'bleibt beim Anmelden erhalten' in wp.inner_text('#sync') else bad)('Konto-Bereich: Fortschritt bleibt beim Anmelden erhalten')
     wx.close()
+
+    # 0.40: data-more.json fehlt (offline/Fehler) → App läuft weiter, Anleitung öffnet ohne Endlosschleife
+    mx = b.new_context(viewport={'width': 375, 'height': 812}); mp = mx.new_page(); mp.on('pageerror', lambda e: errors.append(str(e)))
+    mp.route('**/data-more.json', lambda r: r.fulfill(status=404, body=''))
+    mp.goto(URL); mp.wait_for_selector('#ob-go'); mp.wait_for_timeout(300)
+    mp.evaluate("() => { window.PSApp.state().onboarded = true; window.PSApp.go('guide'); }"); mp.wait_for_timeout(300)
+    (ok if mp.locator('[data-gw]').count() == 2 and mp.evaluate("() => window.PSApp.data().cases.length > 100 && !window.PSApp.raw().unitsLazy") else bad)('Ohne data-more.json: App und Trail laufen weiter')
+    mx.close()
 
     # ---------- English Trail: Schulmodus (BW Gymnasium) ----------
     sx = b.new_context(viewport={'width': 375, 'height': 812}); sp = sx.new_page(); sp.on('pageerror', lambda e: errors.append(str(e)))

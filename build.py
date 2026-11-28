@@ -61,6 +61,21 @@ def main():
             if key not in files and 'bw-gym' in files: files[key] = files['bw-gym']
         lazy['schoolLazy'] = files
         lazy['schoolIds'] = [u['id'] for u in sch]
+    # 0.40: selten gebrauchte Teile nachladen (data-more.json, kommt mit data-szlak.json beim Start): Oberstufen-Grammatik (k >= 11,
+    # hinten in cases – Indizes davor bleiben gleich), Abschluss-Training, Anleitung, ältere Neuigkeiten. Reihenfolge bleibt erhalten.
+    cs = lazy.get('cases') or []
+    cut = next((i for i, c in enumerate(cs) if (c.get('k') or 0) >= 11), len(cs))
+    if any((c.get('k') or 0) < 11 for c in cs[cut:]):
+        raise SystemExit('build.py: Oberstufen-Grammatik muss hinten in cases stehen (k >= 11)')
+    more = {'cases': cs[cut:]}
+    lazy['cases'] = cs[:cut]
+    for k in ('grad', 'guide'):
+        if k in lazy: more[k] = lazy.pop(k)
+    if len(lazy.get('news') or []) > 3:
+        more['news'] = lazy['news'][3:]; lazy['news'] = lazy['news'][:3]
+    lazy['moreLazy'] = 'data-more.json'; lazy['casesAll'] = len(cs)
+    with open(os.path.join(ROOT, 'data-more.json'), 'w', encoding='utf-8') as f:
+        json.dump(more, f, ensure_ascii=False, separators=(',', ':'))
     data_txt = json.dumps(lazy, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
     shell0 = read('shell.html')
     def fill(dtxt):
