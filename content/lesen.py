@@ -257,4 +257,77 @@ TEXTS = [
     ("What do they often discover?", 'Was entdecken sie oft?', ['The computer\'s text contains mistakes.', 'The computer writes better than everyone.', 'Their own text is too short.'], 0),
     ("What does their teacher think is more important than ever?", 'Was hält ihre Lehrerin für wichtiger als je zuvor?', ['thinking critically', 'typing fast', 'using more apps'], 0),
   ]),
+  # 0.43: Oberstufe (k = 11 Einführungsphase, k = 12 Abi-Jahr) – längere Sachtexte + Abi-Aufgaben mit Operatoren (task)
+  dict(id='l11a', k=11, t='Ein T-Shirt reist um die Welt', lines=[
+    ("The cotton for a cheap T-shirt may be grown in the United States, spun into yarn in China and sewn in Bangladesh.", 'Die Baumwolle für ein billiges T-Shirt wird vielleicht in den USA angebaut, in China zu Garn gesponnen und in Bangladesch genäht.'),
+    ("By the time it reaches a shop in Germany, it has often travelled more than twenty thousand kilometres.", 'Bis es in einem Laden in Deutschland ankommt, ist es oft mehr als zwanzigtausend Kilometer gereist.'),
+    ("Supporters of globalisation point out that the garment industry has created millions of jobs, many of them for women.", 'Befürworter der Globalisierung betonen, dass die Textilindustrie Millionen Arbeitsplätze geschaffen hat, viele davon für Frauen.'),
+    ("For some families, a factory wage is the first regular income they have ever had.", 'Für manche Familien ist ein Fabriklohn das erste regelmäßige Einkommen, das sie je hatten.'),
+    ("Critics, however, argue that these jobs are low-paid and that safety rules are frequently ignored.", 'Kritiker argumentieren jedoch, dass diese Jobs schlecht bezahlt sind und Sicherheitsvorschriften oft missachtet werden.'),
+    ("The collapse of the Rana Plaza building in 2013, in which more than 1,100 workers died, became a symbol of these risks.", 'Der Einsturz des Rana-Plaza-Gebäudes 2013, bei dem mehr als 1.100 Arbeiter starben, wurde zum Symbol dieser Risiken.'),
+    ("Since then, several European countries have passed laws that make companies responsible for conditions in their supply chains.", 'Seitdem haben mehrere europäische Länder Gesetze verabschiedet, die Unternehmen für die Bedingungen in ihren Lieferketten verantwortlich machen.'),
+    ("Whether such laws will really change everyday life in the factories remains to be seen.", 'Ob solche Gesetze den Alltag in den Fabriken wirklich verändern, bleibt abzuwarten.'),
+  ], q=[
+    ("Where might the T-shirt be sewn according to the text?", 'Wo wird das T-Shirt laut Text vielleicht genäht?', ['in Bangladesh', 'in the United States', 'in Germany'], 0),
+    ("Which positive effect do supporters mention?", 'Welchen positiven Effekt nennen Befürworter?', ['the creation of millions of jobs', 'lower prices for cotton farmers', 'shorter transport routes'], 0),
+    ("What did the Rana Plaza collapse become?", 'Wozu wurde der Einsturz von Rana Plaza?', ['a symbol of the risks', 'the reason for higher wages', 'the start of the cotton trade'], 0),
+    ("What do the new European laws do?", 'Was bewirken die neuen europäischen Gesetze?', ['They make companies responsible for their supply chains.', 'They ban clothes from Asia.', 'They lower the price of T-shirts.'], 0),
+  ], task=[
+    ("Summarise the arguments for and against the global garment industry as presented in the text.", 'Fasse die im Text genannten Argumente für und gegen die globale Textilindustrie zusammen.'),
+    ("Comment on the statement: 'Consumers in rich countries share responsibility for working conditions abroad.'", 'Nimm Stellung zu der Aussage: „Verbraucher in reichen Ländern tragen Mitverantwortung für die Arbeitsbedingungen im Ausland.“'),
+  ]),
+  dict(id='l11b', k=11, t='Wem kann man online glauben?', lines=[
+    ("A video showing a shark swimming along a flooded motorway is shared every time a big storm hits a city.", 'Ein Video, das einen Hai auf einer überfluteten Autobahn zeigt, wird jedes Mal geteilt, wenn ein großer Sturm eine Stadt trifft.'),
+    ("It is fake, yet thousands of people forward it within hours.", 'Es ist gefälscht, und doch leiten es Tausende innerhalb von Stunden weiter.'),
+    ("Researchers have found that false stories spread faster on social media than true ones, mainly because they are more surprising.", 'Forscher haben herausgefunden, dass falsche Geschichten sich in sozialen Medien schneller verbreiten als wahre, vor allem weil sie überraschender sind.'),
+    ("Algorithms reward content that makes users react, regardless of whether it is accurate.", 'Algorithmen belohnen Inhalte, auf die Nutzer reagieren, egal ob sie stimmen.'),
+    ("Fact-checkers recommend a simple routine: stop, check the source and look for the same story on a trusted news site.", 'Faktenprüfer empfehlen eine einfache Routine: innehalten, die Quelle prüfen und dieselbe Nachricht auf einer vertrauenswürdigen Seite suchen.'),
+    ("A reverse image search can also reveal whether a photo has been taken out of its original context.", 'Eine umgekehrte Bildersuche kann außerdem zeigen, ob ein Foto aus seinem ursprünglichen Zusammenhang gerissen wurde.'),
+    ("Some schools now teach these skills as part of a subject called media literacy.", 'Manche Schulen unterrichten diese Fähigkeiten inzwischen im Fach Medienkompetenz.'),
+    ("Experts warn, however, that no technique can replace a healthy dose of scepticism.", 'Experten warnen jedoch, dass keine Technik eine gesunde Portion Skepsis ersetzen kann.'),
+  ], q=[
+    ("Why do false stories spread faster according to researchers?", 'Warum verbreiten sich falsche Geschichten laut Forschern schneller?', ['They are more surprising.', 'They are shorter.', 'They are written by experts.'], 0),
+    ("What do algorithms reward?", 'Was belohnen Algorithmen?', ['content that makes users react', 'only accurate content', 'content from newspapers'], 0),
+    ("What can a reverse image search show?", 'Was kann eine umgekehrte Bildersuche zeigen?', ['whether a photo was taken out of context', 'who forwarded a video', 'how many people liked a post'], 0),
+    ("What can no technique replace, according to experts?", 'Was kann laut Experten keine Technik ersetzen?', ['a healthy dose of scepticism', 'a good smartphone', 'a media literacy class'], 0),
+  ], task=[
+    ("Outline the reasons why fake news spreads so quickly.", 'Stelle die Gründe dar, warum sich Falschnachrichten so schnell verbreiten.'),
+    ("Analyse how the author uses the example at the beginning of the text to catch the reader's attention.", 'Analysiere, wie der Autor das Beispiel am Textanfang nutzt, um die Aufmerksamkeit der Leser zu gewinnen.'),
+  ]),
+  dict(id='l12a', k=12, t='Der amerikanische Traum heute', lines=[
+    ("For generations, the American Dream has promised that anyone who works hard can build a better life, regardless of where they started.", 'Seit Generationen verspricht der amerikanische Traum, dass jeder, der hart arbeitet, sich ein besseres Leben aufbauen kann – egal, wo er angefangen hat.'),
+    ("In the decades after the Second World War, this promise seemed to come true for millions of families.", 'In den Jahrzehnten nach dem Zweiten Weltkrieg schien sich dieses Versprechen für Millionen Familien zu erfüllen.'),
+    ("Most children born in 1940 went on to earn more than their parents had done.", 'Die meisten Kinder des Jahrgangs 1940 verdienten später mehr als ihre Eltern.'),
+    ("For those born in the 1980s, the chance of out-earning their parents has dropped to roughly fifty per cent.", 'Für die in den 1980ern Geborenen ist die Chance, mehr zu verdienen als die Eltern, auf etwa fünfzig Prozent gesunken.'),
+    ("Rising costs for housing, healthcare and university education are often cited as reasons.", 'Steigende Kosten für Wohnen, Gesundheit und Studium werden oft als Gründe genannt.'),
+    ("Nevertheless, surveys show that a majority of Americans still believe in the dream, even if they doubt it applies to them.", 'Trotzdem zeigen Umfragen, dass eine Mehrheit der Amerikaner noch an den Traum glaubt, auch wenn sie bezweifeln, dass er für sie selbst gilt.'),
+    ("For many immigrants, the United States remains a place of opportunity compared with the countries they have left.", 'Für viele Einwanderer bleiben die USA ein Land der Möglichkeiten im Vergleich zu den Ländern, die sie verlassen haben.'),
+    ("Perhaps the dream has not died, but changed: from the promise of wealth to the hope of a fair chance.", 'Vielleicht ist der Traum nicht gestorben, sondern hat sich verändert: vom Versprechen auf Wohlstand zur Hoffnung auf eine faire Chance.'),
+  ], q=[
+    ("What has the American Dream traditionally promised?", 'Was hat der amerikanische Traum traditionell versprochen?', ['a better life through hard work', 'free university for everyone', 'a house for every family'], 0),
+    ("How have the chances changed for people born in the 1980s?", 'Wie haben sich die Chancen für die in den 1980ern Geborenen verändert?', ['They have dropped to about 50 per cent.', 'They have doubled.', 'They are the same as in 1940.'], 0),
+    ("Which reason is mentioned for this change?", 'Welcher Grund wird für diese Veränderung genannt?', ['rising costs for housing and education', 'fewer immigrants', 'lower taxes'], 0),
+    ("How does the author describe the dream at the end?", 'Wie beschreibt der Autor den Traum am Ende?', ['as changed rather than dead', 'as completely dead', 'as stronger than ever'], 0),
+  ], task=[
+    ("Summarise the development of the American Dream as described in the text.", 'Fasse die im Text beschriebene Entwicklung des amerikanischen Traums zusammen.'),
+    ("Comment on whether the idea of the American Dream can be applied to young people in Germany today.", 'Nimm Stellung, ob sich die Idee des amerikanischen Traums auf junge Menschen in Deutschland heute übertragen lässt.'),
+  ]),
+  dict(id='l12b', k=12, t='Klimaschutz: Wer soll zahlen?', lines=[
+    ("Climate change is a global problem, but its causes and consequences are not distributed equally.", 'Der Klimawandel ist ein globales Problem, aber seine Ursachen und Folgen sind nicht gleich verteilt.'),
+    ("Industrialised countries have produced the majority of historical carbon emissions since the nineteenth century.", 'Die Industrieländer haben seit dem 19. Jahrhundert den Großteil der historischen CO2-Emissionen verursacht.'),
+    ("Many of the countries that suffer most from droughts, floods and rising sea levels have contributed very little.", 'Viele der Länder, die am meisten unter Dürren, Überschwemmungen und dem steigenden Meeresspiegel leiden, haben sehr wenig dazu beigetragen.'),
+    ("At international climate conferences, these countries demand financial support to adapt and to repair damage.", 'Auf internationalen Klimakonferenzen fordern diese Länder finanzielle Unterstützung, um sich anzupassen und Schäden zu beheben.'),
+    ("Richer nations have agreed in principle, but the sums actually paid have often fallen short of what was promised.", 'Reichere Länder haben grundsätzlich zugestimmt, aber die tatsächlich gezahlten Summen blieben oft hinter dem Versprochenen zurück.'),
+    ("Meanwhile, emerging economies such as China and India now produce a large share of today's emissions.", 'Gleichzeitig verursachen Schwellenländer wie China und Indien heute einen großen Teil der Emissionen.'),
+    ("This makes the question of fairness even more complicated: should responsibility be based on the past or on the present?", 'Das macht die Frage der Gerechtigkeit noch komplizierter: Soll sich Verantwortung nach der Vergangenheit oder nach der Gegenwart richten?'),
+    ("Young activists argue that the generation that will live with the consequences should have a say in the answer.", 'Junge Aktivisten argumentieren, dass die Generation, die mit den Folgen leben wird, bei der Antwort mitreden sollte.'),
+  ], q=[
+    ("Who has produced most historical emissions?", 'Wer hat die meisten historischen Emissionen verursacht?', ['industrialised countries', 'the poorest countries', 'island states'], 0),
+    ("What do the most affected countries demand?", 'Was fordern die am stärksten betroffenen Länder?', ['financial support', 'lower sea levels', 'fewer conferences'], 0),
+    ("What has often happened with the promised money?", 'Was ist oft mit dem versprochenen Geld passiert?', ['Less was paid than promised.', 'More was paid than promised.', 'It was paid back.'], 0),
+    ("Why is the question of fairness complicated?", 'Warum ist die Frage der Gerechtigkeit kompliziert?', ['Emerging economies now produce many emissions.', 'Nobody knows the causes of climate change.', 'Only young people are affected.'], 0),
+  ], task=[
+    ("Outline the different positions on who should pay for climate protection.", 'Stelle die verschiedenen Positionen dazu dar, wer für Klimaschutz zahlen sollte.'),
+    ("Discuss whether responsibility for climate change should be based on past or present emissions.", 'Erörtere, ob sich die Verantwortung für den Klimawandel nach vergangenen oder heutigen Emissionen richten sollte.'),
+  ]),
 ]

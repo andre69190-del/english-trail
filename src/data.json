@@ -34649,6 +34649,13 @@
  ],
  "news": [
   {
+   "v": "0.43",
+   "date": "2026-11-28",
+   "de": [
+    "Für die Oberstufe: vier Abi-Lesetexte (Globalisierung, Fake News, American Dream, Klimagerechtigkeit) mit Verständnisfragen und echten Abi-Aufgaben wie „Summarise …“, „Analyse …“ und „Comment on …“. Auch die Probe-Klausur fragt jetzt nach einem dieser Texte."
+   ]
+  },
+  {
    "v": "0.42",
    "date": "2026-11-28",
    "de": [
@@ -39078,6 +39085,550 @@
       "using more apps"
      ],
      "a": 0
+    }
+   ]
+  },
+  {
+   "id": "l11a",
+   "k": 11,
+   "t": [
+    "Ein T-Shirt reist um die Welt",
+    "Ein T-Shirt reist um die Welt"
+   ],
+   "lines": [
+    {
+     "pl": "The cotton for a cheap T-shirt may be grown in the United States, spun into yarn in China and sewn in Bangladesh.",
+     "tr": [
+      "Die Baumwolle für ein billiges T-Shirt wird vielleicht in den USA angebaut, in China zu Garn gesponnen und in Bangladesch genäht.",
+      "Die Baumwolle für ein billiges T-Shirt wird vielleicht in den USA angebaut, in China zu Garn gesponnen und in Bangladesch genäht."
+     ]
+    },
+    {
+     "pl": "By the time it reaches a shop in Germany, it has often travelled more than twenty thousand kilometres.",
+     "tr": [
+      "Bis es in einem Laden in Deutschland ankommt, ist es oft mehr als zwanzigtausend Kilometer gereist.",
+      "Bis es in einem Laden in Deutschland ankommt, ist es oft mehr als zwanzigtausend Kilometer gereist."
+     ]
+    },
+    {
+     "pl": "Supporters of globalisation point out that the garment industry has created millions of jobs, many of them for women.",
+     "tr": [
+      "Befürworter der Globalisierung betonen, dass die Textilindustrie Millionen Arbeitsplätze geschaffen hat, viele davon für Frauen.",
+      "Befürworter der Globalisierung betonen, dass die Textilindustrie Millionen Arbeitsplätze geschaffen hat, viele davon für Frauen."
+     ]
+    },
+    {
+     "pl": "For some families, a factory wage is the first regular income they have ever had.",
+     "tr": [
+      "Für manche Familien ist ein Fabriklohn das erste regelmäßige Einkommen, das sie je hatten.",
+      "Für manche Familien ist ein Fabriklohn das erste regelmäßige Einkommen, das sie je hatten."
+     ]
+    },
+    {
+     "pl": "Critics, however, argue that these jobs are low-paid and that safety rules are frequently ignored.",
+     "tr": [
+      "Kritiker argumentieren jedoch, dass diese Jobs schlecht bezahlt sind und Sicherheitsvorschriften oft missachtet werden.",
+      "Kritiker argumentieren jedoch, dass diese Jobs schlecht bezahlt sind und Sicherheitsvorschriften oft missachtet werden."
+     ]
+    },
+    {
+     "pl": "The collapse of the Rana Plaza building in 2013, in which more than 1,100 workers died, became a symbol of these risks.",
+     "tr": [
+      "Der Einsturz des Rana-Plaza-Gebäudes 2013, bei dem mehr als 1.100 Arbeiter starben, wurde zum Symbol dieser Risiken.",
+      "Der Einsturz des Rana-Plaza-Gebäudes 2013, bei dem mehr als 1.100 Arbeiter starben, wurde zum Symbol dieser Risiken."
+     ]
+    },
+    {
+     "pl": "Since then, several European countries have passed laws that make companies responsible for conditions in their supply chains.",
+     "tr": [
+      "Seitdem haben mehrere europäische Länder Gesetze verabschiedet, die Unternehmen für die Bedingungen in ihren Lieferketten verantwortlich machen.",
+      "Seitdem haben mehrere europäische Länder Gesetze verabschiedet, die Unternehmen für die Bedingungen in ihren Lieferketten verantwortlich machen."
+     ]
+    },
+    {
+     "pl": "Whether such laws will really change everyday life in the factories remains to be seen.",
+     "tr": [
+      "Ob solche Gesetze den Alltag in den Fabriken wirklich verändern, bleibt abzuwarten.",
+      "Ob solche Gesetze den Alltag in den Fabriken wirklich verändern, bleibt abzuwarten."
+     ]
+    }
+   ],
+   "q": [
+    {
+     "q": "Where might the T-shirt be sewn according to the text?",
+     "tr": [
+      "Wo wird das T-Shirt laut Text vielleicht genäht?",
+      "Wo wird das T-Shirt laut Text vielleicht genäht?"
+     ],
+     "o": [
+      "in Bangladesh",
+      "in the United States",
+      "in Germany"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Which positive effect do supporters mention?",
+     "tr": [
+      "Welchen positiven Effekt nennen Befürworter?",
+      "Welchen positiven Effekt nennen Befürworter?"
+     ],
+     "o": [
+      "the creation of millions of jobs",
+      "lower prices for cotton farmers",
+      "shorter transport routes"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What did the Rana Plaza collapse become?",
+     "tr": [
+      "Wozu wurde der Einsturz von Rana Plaza?",
+      "Wozu wurde der Einsturz von Rana Plaza?"
+     ],
+     "o": [
+      "a symbol of the risks",
+      "the reason for higher wages",
+      "the start of the cotton trade"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What do the new European laws do?",
+     "tr": [
+      "Was bewirken die neuen europäischen Gesetze?",
+      "Was bewirken die neuen europäischen Gesetze?"
+     ],
+     "o": [
+      "They make companies responsible for their supply chains.",
+      "They ban clothes from Asia.",
+      "They lower the price of T-shirts."
+     ],
+     "a": 0
+    }
+   ],
+   "task": [
+    {
+     "pl": "Summarise the arguments for and against the global garment industry as presented in the text.",
+     "tr": [
+      "Fasse die im Text genannten Argumente für und gegen die globale Textilindustrie zusammen.",
+      "Fasse die im Text genannten Argumente für und gegen die globale Textilindustrie zusammen."
+     ]
+    },
+    {
+     "pl": "Comment on the statement: 'Consumers in rich countries share responsibility for working conditions abroad.'",
+     "tr": [
+      "Nimm Stellung zu der Aussage: „Verbraucher in reichen Ländern tragen Mitverantwortung für die Arbeitsbedingungen im Ausland.“",
+      "Nimm Stellung zu der Aussage: „Verbraucher in reichen Ländern tragen Mitverantwortung für die Arbeitsbedingungen im Ausland.“"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l11b",
+   "k": 11,
+   "t": [
+    "Wem kann man online glauben?",
+    "Wem kann man online glauben?"
+   ],
+   "lines": [
+    {
+     "pl": "A video showing a shark swimming along a flooded motorway is shared every time a big storm hits a city.",
+     "tr": [
+      "Ein Video, das einen Hai auf einer überfluteten Autobahn zeigt, wird jedes Mal geteilt, wenn ein großer Sturm eine Stadt trifft.",
+      "Ein Video, das einen Hai auf einer überfluteten Autobahn zeigt, wird jedes Mal geteilt, wenn ein großer Sturm eine Stadt trifft."
+     ]
+    },
+    {
+     "pl": "It is fake, yet thousands of people forward it within hours.",
+     "tr": [
+      "Es ist gefälscht, und doch leiten es Tausende innerhalb von Stunden weiter.",
+      "Es ist gefälscht, und doch leiten es Tausende innerhalb von Stunden weiter."
+     ]
+    },
+    {
+     "pl": "Researchers have found that false stories spread faster on social media than true ones, mainly because they are more surprising.",
+     "tr": [
+      "Forscher haben herausgefunden, dass falsche Geschichten sich in sozialen Medien schneller verbreiten als wahre, vor allem weil sie überraschender sind.",
+      "Forscher haben herausgefunden, dass falsche Geschichten sich in sozialen Medien schneller verbreiten als wahre, vor allem weil sie überraschender sind."
+     ]
+    },
+    {
+     "pl": "Algorithms reward content that makes users react, regardless of whether it is accurate.",
+     "tr": [
+      "Algorithmen belohnen Inhalte, auf die Nutzer reagieren, egal ob sie stimmen.",
+      "Algorithmen belohnen Inhalte, auf die Nutzer reagieren, egal ob sie stimmen."
+     ]
+    },
+    {
+     "pl": "Fact-checkers recommend a simple routine: stop, check the source and look for the same story on a trusted news site.",
+     "tr": [
+      "Faktenprüfer empfehlen eine einfache Routine: innehalten, die Quelle prüfen und dieselbe Nachricht auf einer vertrauenswürdigen Seite suchen.",
+      "Faktenprüfer empfehlen eine einfache Routine: innehalten, die Quelle prüfen und dieselbe Nachricht auf einer vertrauenswürdigen Seite suchen."
+     ]
+    },
+    {
+     "pl": "A reverse image search can also reveal whether a photo has been taken out of its original context.",
+     "tr": [
+      "Eine umgekehrte Bildersuche kann außerdem zeigen, ob ein Foto aus seinem ursprünglichen Zusammenhang gerissen wurde.",
+      "Eine umgekehrte Bildersuche kann außerdem zeigen, ob ein Foto aus seinem ursprünglichen Zusammenhang gerissen wurde."
+     ]
+    },
+    {
+     "pl": "Some schools now teach these skills as part of a subject called media literacy.",
+     "tr": [
+      "Manche Schulen unterrichten diese Fähigkeiten inzwischen im Fach Medienkompetenz.",
+      "Manche Schulen unterrichten diese Fähigkeiten inzwischen im Fach Medienkompetenz."
+     ]
+    },
+    {
+     "pl": "Experts warn, however, that no technique can replace a healthy dose of scepticism.",
+     "tr": [
+      "Experten warnen jedoch, dass keine Technik eine gesunde Portion Skepsis ersetzen kann.",
+      "Experten warnen jedoch, dass keine Technik eine gesunde Portion Skepsis ersetzen kann."
+     ]
+    }
+   ],
+   "q": [
+    {
+     "q": "Why do false stories spread faster according to researchers?",
+     "tr": [
+      "Warum verbreiten sich falsche Geschichten laut Forschern schneller?",
+      "Warum verbreiten sich falsche Geschichten laut Forschern schneller?"
+     ],
+     "o": [
+      "They are more surprising.",
+      "They are shorter.",
+      "They are written by experts."
+     ],
+     "a": 0
+    },
+    {
+     "q": "What do algorithms reward?",
+     "tr": [
+      "Was belohnen Algorithmen?",
+      "Was belohnen Algorithmen?"
+     ],
+     "o": [
+      "content that makes users react",
+      "only accurate content",
+      "content from newspapers"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What can a reverse image search show?",
+     "tr": [
+      "Was kann eine umgekehrte Bildersuche zeigen?",
+      "Was kann eine umgekehrte Bildersuche zeigen?"
+     ],
+     "o": [
+      "whether a photo was taken out of context",
+      "who forwarded a video",
+      "how many people liked a post"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What can no technique replace, according to experts?",
+     "tr": [
+      "Was kann laut Experten keine Technik ersetzen?",
+      "Was kann laut Experten keine Technik ersetzen?"
+     ],
+     "o": [
+      "a healthy dose of scepticism",
+      "a good smartphone",
+      "a media literacy class"
+     ],
+     "a": 0
+    }
+   ],
+   "task": [
+    {
+     "pl": "Outline the reasons why fake news spreads so quickly.",
+     "tr": [
+      "Stelle die Gründe dar, warum sich Falschnachrichten so schnell verbreiten.",
+      "Stelle die Gründe dar, warum sich Falschnachrichten so schnell verbreiten."
+     ]
+    },
+    {
+     "pl": "Analyse how the author uses the example at the beginning of the text to catch the reader's attention.",
+     "tr": [
+      "Analysiere, wie der Autor das Beispiel am Textanfang nutzt, um die Aufmerksamkeit der Leser zu gewinnen.",
+      "Analysiere, wie der Autor das Beispiel am Textanfang nutzt, um die Aufmerksamkeit der Leser zu gewinnen."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l12a",
+   "k": 12,
+   "t": [
+    "Der amerikanische Traum heute",
+    "Der amerikanische Traum heute"
+   ],
+   "lines": [
+    {
+     "pl": "For generations, the American Dream has promised that anyone who works hard can build a better life, regardless of where they started.",
+     "tr": [
+      "Seit Generationen verspricht der amerikanische Traum, dass jeder, der hart arbeitet, sich ein besseres Leben aufbauen kann – egal, wo er angefangen hat.",
+      "Seit Generationen verspricht der amerikanische Traum, dass jeder, der hart arbeitet, sich ein besseres Leben aufbauen kann – egal, wo er angefangen hat."
+     ]
+    },
+    {
+     "pl": "In the decades after the Second World War, this promise seemed to come true for millions of families.",
+     "tr": [
+      "In den Jahrzehnten nach dem Zweiten Weltkrieg schien sich dieses Versprechen für Millionen Familien zu erfüllen.",
+      "In den Jahrzehnten nach dem Zweiten Weltkrieg schien sich dieses Versprechen für Millionen Familien zu erfüllen."
+     ]
+    },
+    {
+     "pl": "Most children born in 1940 went on to earn more than their parents had done.",
+     "tr": [
+      "Die meisten Kinder des Jahrgangs 1940 verdienten später mehr als ihre Eltern.",
+      "Die meisten Kinder des Jahrgangs 1940 verdienten später mehr als ihre Eltern."
+     ]
+    },
+    {
+     "pl": "For those born in the 1980s, the chance of out-earning their parents has dropped to roughly fifty per cent.",
+     "tr": [
+      "Für die in den 1980ern Geborenen ist die Chance, mehr zu verdienen als die Eltern, auf etwa fünfzig Prozent gesunken.",
+      "Für die in den 1980ern Geborenen ist die Chance, mehr zu verdienen als die Eltern, auf etwa fünfzig Prozent gesunken."
+     ]
+    },
+    {
+     "pl": "Rising costs for housing, healthcare and university education are often cited as reasons.",
+     "tr": [
+      "Steigende Kosten für Wohnen, Gesundheit und Studium werden oft als Gründe genannt.",
+      "Steigende Kosten für Wohnen, Gesundheit und Studium werden oft als Gründe genannt."
+     ]
+    },
+    {
+     "pl": "Nevertheless, surveys show that a majority of Americans still believe in the dream, even if they doubt it applies to them.",
+     "tr": [
+      "Trotzdem zeigen Umfragen, dass eine Mehrheit der Amerikaner noch an den Traum glaubt, auch wenn sie bezweifeln, dass er für sie selbst gilt.",
+      "Trotzdem zeigen Umfragen, dass eine Mehrheit der Amerikaner noch an den Traum glaubt, auch wenn sie bezweifeln, dass er für sie selbst gilt."
+     ]
+    },
+    {
+     "pl": "For many immigrants, the United States remains a place of opportunity compared with the countries they have left.",
+     "tr": [
+      "Für viele Einwanderer bleiben die USA ein Land der Möglichkeiten im Vergleich zu den Ländern, die sie verlassen haben.",
+      "Für viele Einwanderer bleiben die USA ein Land der Möglichkeiten im Vergleich zu den Ländern, die sie verlassen haben."
+     ]
+    },
+    {
+     "pl": "Perhaps the dream has not died, but changed: from the promise of wealth to the hope of a fair chance.",
+     "tr": [
+      "Vielleicht ist der Traum nicht gestorben, sondern hat sich verändert: vom Versprechen auf Wohlstand zur Hoffnung auf eine faire Chance.",
+      "Vielleicht ist der Traum nicht gestorben, sondern hat sich verändert: vom Versprechen auf Wohlstand zur Hoffnung auf eine faire Chance."
+     ]
+    }
+   ],
+   "q": [
+    {
+     "q": "What has the American Dream traditionally promised?",
+     "tr": [
+      "Was hat der amerikanische Traum traditionell versprochen?",
+      "Was hat der amerikanische Traum traditionell versprochen?"
+     ],
+     "o": [
+      "a better life through hard work",
+      "free university for everyone",
+      "a house for every family"
+     ],
+     "a": 0
+    },
+    {
+     "q": "How have the chances changed for people born in the 1980s?",
+     "tr": [
+      "Wie haben sich die Chancen für die in den 1980ern Geborenen verändert?",
+      "Wie haben sich die Chancen für die in den 1980ern Geborenen verändert?"
+     ],
+     "o": [
+      "They have dropped to about 50 per cent.",
+      "They have doubled.",
+      "They are the same as in 1940."
+     ],
+     "a": 0
+    },
+    {
+     "q": "Which reason is mentioned for this change?",
+     "tr": [
+      "Welcher Grund wird für diese Veränderung genannt?",
+      "Welcher Grund wird für diese Veränderung genannt?"
+     ],
+     "o": [
+      "rising costs for housing and education",
+      "fewer immigrants",
+      "lower taxes"
+     ],
+     "a": 0
+    },
+    {
+     "q": "How does the author describe the dream at the end?",
+     "tr": [
+      "Wie beschreibt der Autor den Traum am Ende?",
+      "Wie beschreibt der Autor den Traum am Ende?"
+     ],
+     "o": [
+      "as changed rather than dead",
+      "as completely dead",
+      "as stronger than ever"
+     ],
+     "a": 0
+    }
+   ],
+   "task": [
+    {
+     "pl": "Summarise the development of the American Dream as described in the text.",
+     "tr": [
+      "Fasse die im Text beschriebene Entwicklung des amerikanischen Traums zusammen.",
+      "Fasse die im Text beschriebene Entwicklung des amerikanischen Traums zusammen."
+     ]
+    },
+    {
+     "pl": "Comment on whether the idea of the American Dream can be applied to young people in Germany today.",
+     "tr": [
+      "Nimm Stellung, ob sich die Idee des amerikanischen Traums auf junge Menschen in Deutschland heute übertragen lässt.",
+      "Nimm Stellung, ob sich die Idee des amerikanischen Traums auf junge Menschen in Deutschland heute übertragen lässt."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l12b",
+   "k": 12,
+   "t": [
+    "Klimaschutz: Wer soll zahlen?",
+    "Klimaschutz: Wer soll zahlen?"
+   ],
+   "lines": [
+    {
+     "pl": "Climate change is a global problem, but its causes and consequences are not distributed equally.",
+     "tr": [
+      "Der Klimawandel ist ein globales Problem, aber seine Ursachen und Folgen sind nicht gleich verteilt.",
+      "Der Klimawandel ist ein globales Problem, aber seine Ursachen und Folgen sind nicht gleich verteilt."
+     ]
+    },
+    {
+     "pl": "Industrialised countries have produced the majority of historical carbon emissions since the nineteenth century.",
+     "tr": [
+      "Die Industrieländer haben seit dem 19. Jahrhundert den Großteil der historischen CO2-Emissionen verursacht.",
+      "Die Industrieländer haben seit dem 19. Jahrhundert den Großteil der historischen CO2-Emissionen verursacht."
+     ]
+    },
+    {
+     "pl": "Many of the countries that suffer most from droughts, floods and rising sea levels have contributed very little.",
+     "tr": [
+      "Viele der Länder, die am meisten unter Dürren, Überschwemmungen und dem steigenden Meeresspiegel leiden, haben sehr wenig dazu beigetragen.",
+      "Viele der Länder, die am meisten unter Dürren, Überschwemmungen und dem steigenden Meeresspiegel leiden, haben sehr wenig dazu beigetragen."
+     ]
+    },
+    {
+     "pl": "At international climate conferences, these countries demand financial support to adapt and to repair damage.",
+     "tr": [
+      "Auf internationalen Klimakonferenzen fordern diese Länder finanzielle Unterstützung, um sich anzupassen und Schäden zu beheben.",
+      "Auf internationalen Klimakonferenzen fordern diese Länder finanzielle Unterstützung, um sich anzupassen und Schäden zu beheben."
+     ]
+    },
+    {
+     "pl": "Richer nations have agreed in principle, but the sums actually paid have often fallen short of what was promised.",
+     "tr": [
+      "Reichere Länder haben grundsätzlich zugestimmt, aber die tatsächlich gezahlten Summen blieben oft hinter dem Versprochenen zurück.",
+      "Reichere Länder haben grundsätzlich zugestimmt, aber die tatsächlich gezahlten Summen blieben oft hinter dem Versprochenen zurück."
+     ]
+    },
+    {
+     "pl": "Meanwhile, emerging economies such as China and India now produce a large share of today's emissions.",
+     "tr": [
+      "Gleichzeitig verursachen Schwellenländer wie China und Indien heute einen großen Teil der Emissionen.",
+      "Gleichzeitig verursachen Schwellenländer wie China und Indien heute einen großen Teil der Emissionen."
+     ]
+    },
+    {
+     "pl": "This makes the question of fairness even more complicated: should responsibility be based on the past or on the present?",
+     "tr": [
+      "Das macht die Frage der Gerechtigkeit noch komplizierter: Soll sich Verantwortung nach der Vergangenheit oder nach der Gegenwart richten?",
+      "Das macht die Frage der Gerechtigkeit noch komplizierter: Soll sich Verantwortung nach der Vergangenheit oder nach der Gegenwart richten?"
+     ]
+    },
+    {
+     "pl": "Young activists argue that the generation that will live with the consequences should have a say in the answer.",
+     "tr": [
+      "Junge Aktivisten argumentieren, dass die Generation, die mit den Folgen leben wird, bei der Antwort mitreden sollte.",
+      "Junge Aktivisten argumentieren, dass die Generation, die mit den Folgen leben wird, bei der Antwort mitreden sollte."
+     ]
+    }
+   ],
+   "q": [
+    {
+     "q": "Who has produced most historical emissions?",
+     "tr": [
+      "Wer hat die meisten historischen Emissionen verursacht?",
+      "Wer hat die meisten historischen Emissionen verursacht?"
+     ],
+     "o": [
+      "industrialised countries",
+      "the poorest countries",
+      "island states"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What do the most affected countries demand?",
+     "tr": [
+      "Was fordern die am stärksten betroffenen Länder?",
+      "Was fordern die am stärksten betroffenen Länder?"
+     ],
+     "o": [
+      "financial support",
+      "lower sea levels",
+      "fewer conferences"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What has often happened with the promised money?",
+     "tr": [
+      "Was ist oft mit dem versprochenen Geld passiert?",
+      "Was ist oft mit dem versprochenen Geld passiert?"
+     ],
+     "o": [
+      "Less was paid than promised.",
+      "More was paid than promised.",
+      "It was paid back."
+     ],
+     "a": 0
+    },
+    {
+     "q": "Why is the question of fairness complicated?",
+     "tr": [
+      "Warum ist die Frage der Gerechtigkeit kompliziert?",
+      "Warum ist die Frage der Gerechtigkeit kompliziert?"
+     ],
+     "o": [
+      "Emerging economies now produce many emissions.",
+      "Nobody knows the causes of climate change.",
+      "Only young people are affected."
+     ],
+     "a": 0
+    }
+   ],
+   "task": [
+    {
+     "pl": "Outline the different positions on who should pay for climate protection.",
+     "tr": [
+      "Stelle die verschiedenen Positionen dazu dar, wer für Klimaschutz zahlen sollte.",
+      "Stelle die verschiedenen Positionen dazu dar, wer für Klimaschutz zahlen sollte."
+     ]
+    },
+    {
+     "pl": "Discuss whether responsibility for climate change should be based on past or present emissions.",
+     "tr": [
+      "Erörtere, ob sich die Verantwortung für den Klimawandel nach vergangenen oder heutigen Emissionen richten sollte.",
+      "Erörtere, ob sich die Verantwortung für den Klimawandel nach vergangenen oder heutigen Emissionen richten sollte."
+     ]
     }
    ]
   }

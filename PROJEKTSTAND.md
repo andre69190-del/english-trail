@@ -430,3 +430,8 @@ Datenmodell (geplant, `src/data.json` → `school`):
 - `srExamQs(g, 2)`: Probe-Klassenarbeit enthält 2 Fragen zu einem Lesetext der eigenen Klasse (ab Kl. 11: Texte aus Kl. 10); Text steht als `.passage` (scrollbar, max. 38 % Bildschirmhöhe) über der Frage (`q.passage` in drawQ). Weiter 20 Fragen (Wortschatz-Anteil 2 weniger). **Nicht** bei Hausaufgaben-Codes, damit alle in der Klasse dieselben Fragen behalten.
 - 6 neue Lesetexte l5c … l10c (jetzt 18, je Klasse 3).
 - Tests: Core 81, UI 269 OK (neu: 2 Lesetext-Fragen in der Probe-Arbeit, Text wird angezeigt).
+
+## Release 0.43 (28.11.2026) – Abi-Lesetexte (AUTOPLAN 20, Samstagslauf)
+- 4 Oberstufen-Sachtexte in `content/lesen.py` (k = 11: l11a Globalisierung/Textilindustrie, l11b Fake News; k = 12: l12a American Dream, l12b Klimagerechtigkeit), je 8 Sätze, 4 Fragen und neues Feld `task` (Abi-Aufgaben mit Operatoren summarise/outline/analyse/comment/discuss) → Karte „Abi-Aufgaben zum Text“ in `renderSRead`.
+- `srMine(x, g)`: Kl. 5–10 = Texte der Klasse; Oberstufe = Abi-Texte bis min(g, 12) (13 wie 12); berufliche Schule = Texte aus 9/10. Frühere Texte (bis Kl. 10) eingeklappt. Probe-Klausur nimmt Leseverstehen aus diesen Texten.
+- Prüfmodus: Abi-Aufgaben als eigene Einträge. Tests: Core 81, UI 271 OK.
