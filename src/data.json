@@ -34649,6 +34649,13 @@
  ],
  "news": [
   {
+   "v": "0.41",
+   "date": "2026-11-28",
+   "de": [
+    "Neu im Schulbereich: 📄 Lesetexte für Klasse 5 bis 10. Kurze englische Geschichten – von Mias neuer Schule über einen Hund, der auf einem fremden Sofa schläft, bis zum Auslandsjahr in Kanada. Lass sie dir vorlesen, tippe Sätze für die Übersetzung an und beantworte die Fragen."
+   ]
+  },
+  {
    "v": "0.40",
    "date": "2026-11-28",
    "de": [
@@ -36345,6 +36352,10 @@
       "Wie fit bist du für deine Klasse? Danach weißt du, was du wiederholen solltest."
      ],
      [
+      "Lesetexte",
+      "Kurze englische Geschichten und Berichte für deine Klasse – vorlesen lassen, übersetzen, Fragen beantworten."
+     ],
+     [
       "Deine Buch-Vokabeln",
       "Trag die Wörter aus deinem Englischbuch mit Unit ein – auch als ganze Liste."
      ],
@@ -37027,5 +37038,1363 @@
     ]
    }
   ]
- }
+ },
+ "sread": [
+  {
+   "id": "l5a",
+   "k": 5,
+   "t": [
+    "Mias neue Schule",
+    "Mias neue Schule"
+   ],
+   "lines": [
+    {
+     "pl": "Hi, I'm Mia and I'm eleven years old.",
+     "tr": [
+      "Hallo, ich bin Mia und ich bin elf Jahre alt.",
+      "Hallo, ich bin Mia und ich bin elf Jahre alt."
+     ]
+    },
+    {
+     "pl": "This year I go to a new school in Stuttgart.",
+     "tr": [
+      "Dieses Jahr gehe ich auf eine neue Schule in Stuttgart.",
+      "Dieses Jahr gehe ich auf eine neue Schule in Stuttgart."
+     ]
+    },
+    {
+     "pl": "I take the bus at half past seven every morning.",
+     "tr": [
+      "Ich nehme jeden Morgen um halb acht den Bus.",
+      "Ich nehme jeden Morgen um halb acht den Bus."
+     ]
+    },
+    {
+     "pl": "My best friend Jonas sits next to me in class.",
+     "tr": [
+      "Mein bester Freund Jonas sitzt in der Klasse neben mir.",
+      "Mein bester Freund Jonas sitzt in der Klasse neben mir."
+     ]
+    },
+    {
+     "pl": "Our English teacher, Mrs Brown, comes from Manchester.",
+     "tr": [
+      "Unsere Englischlehrerin, Mrs Brown, kommt aus Manchester.",
+      "Unsere Englischlehrerin, Mrs Brown, kommt aus Manchester."
+     ]
+    },
+    {
+     "pl": "She always tells funny stories about her cat Biscuit.",
+     "tr": [
+      "Sie erzählt immer lustige Geschichten über ihre Katze Biscuit.",
+      "Sie erzählt immer lustige Geschichten über ihre Katze Biscuit."
+     ]
+    },
+    {
+     "pl": "On Wednesdays we have only five lessons, so I play basketball in the afternoon.",
+     "tr": [
+      "Mittwochs haben wir nur fünf Stunden, deshalb spiele ich nachmittags Basketball.",
+      "Mittwochs haben wir nur fünf Stunden, deshalb spiele ich nachmittags Basketball."
+     ]
+    }
+   ],
+   "q": [
+    {
+     "q": "How old is Mia?",
+     "tr": [
+      "Wie alt ist Mia?",
+      "Wie alt ist Mia?"
+     ],
+     "o": [
+      "eleven",
+      "ten",
+      "twelve"
+     ],
+     "a": 0
+    },
+    {
+     "q": "How does Mia get to school?",
+     "tr": [
+      "Wie kommt Mia zur Schule?",
+      "Wie kommt Mia zur Schule?"
+     ],
+     "o": [
+      "by bus",
+      "by bike",
+      "on foot"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Where does Mrs Brown come from?",
+     "tr": [
+      "Woher kommt Mrs Brown?",
+      "Woher kommt Mrs Brown?"
+     ],
+     "o": [
+      "Manchester",
+      "London",
+      "Stuttgart"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What does Mia do on Wednesday afternoons?",
+     "tr": [
+      "Was macht Mia mittwochnachmittags?",
+      "Was macht Mia mittwochnachmittags?"
+     ],
+     "o": [
+      "She plays basketball.",
+      "She has six lessons.",
+      "She feeds a cat."
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "l5b",
+   "k": 5,
+   "t": [
+    "Ein Samstag mit Oma",
+    "Ein Samstag mit Oma"
+   ],
+   "lines": [
+    {
+     "pl": "Every Saturday Leo visits his grandma.",
+     "tr": [
+      "Jeden Samstag besucht Leo seine Oma.",
+      "Jeden Samstag besucht Leo seine Oma."
+     ]
+    },
+    {
+     "pl": "She lives in a small house with a big garden.",
+     "tr": [
+      "Sie wohnt in einem kleinen Haus mit einem großen Garten.",
+      "Sie wohnt in einem kleinen Haus mit einem großen Garten."
+     ]
+    },
+    {
+     "pl": "In the garden there are apple trees and two rabbits.",
+     "tr": [
+      "Im Garten gibt es Apfelbäume und zwei Kaninchen.",
+      "Im Garten gibt es Apfelbäume und zwei Kaninchen."
+     ]
+    },
+    {
+     "pl": "Leo feeds the rabbits and his grandma makes pancakes.",
+     "tr": [
+      "Leo füttert die Kaninchen und seine Oma macht Pfannkuchen.",
+      "Leo füttert die Kaninchen und seine Oma macht Pfannkuchen."
+     ]
+    },
+    {
+     "pl": "Grandma doesn't like computer games, but she loves card games.",
+     "tr": [
+      "Oma mag keine Computerspiele, aber sie liebt Kartenspiele.",
+      "Oma mag keine Computerspiele, aber sie liebt Kartenspiele."
+     ]
+    },
+    {
+     "pl": "She usually wins, because she is very good at it.",
+     "tr": [
+      "Sie gewinnt meistens, weil sie sehr gut darin ist.",
+      "Sie gewinnt meistens, weil sie sehr gut darin ist."
+     ]
+    },
+    {
+     "pl": "At six o'clock Leo's dad picks him up.",
+     "tr": [
+      "Um sechs Uhr holt Leos Papa ihn ab.",
+      "Um sechs Uhr holt Leos Papa ihn ab."
+     ]
+    }
+   ],
+   "q": [
+    {
+     "q": "When does Leo visit his grandma?",
+     "tr": [
+      "Wann besucht Leo seine Oma?",
+      "Wann besucht Leo seine Oma?"
+     ],
+     "o": [
+      "on Saturdays",
+      "on Sundays",
+      "every day"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What animals are in the garden?",
+     "tr": [
+      "Welche Tiere sind im Garten?",
+      "Welche Tiere sind im Garten?"
+     ],
+     "o": [
+      "two rabbits",
+      "two cats",
+      "a dog"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What does Grandma not like?",
+     "tr": [
+      "Was mag Oma nicht?",
+      "Was mag Oma nicht?"
+     ],
+     "o": [
+      "computer games",
+      "card games",
+      "pancakes"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Who picks Leo up?",
+     "tr": [
+      "Wer holt Leo ab?",
+      "Wer holt Leo ab?"
+     ],
+     "o": [
+      "his dad",
+      "his mum",
+      "his grandma"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "l6a",
+   "k": 6,
+   "t": [
+    "Der Ausflug ans Meer",
+    "Der Ausflug ans Meer"
+   ],
+   "lines": [
+    {
+     "pl": "Last summer Ella and her family went to Cornwall.",
+     "tr": [
+      "Letzten Sommer fuhren Ella und ihre Familie nach Cornwall.",
+      "Letzten Sommer fuhren Ella und ihre Familie nach Cornwall."
+     ]
+    },
+    {
+     "pl": "The journey took nine hours, and her little brother was sick in the car.",
+     "tr": [
+      "Die Fahrt dauerte neun Stunden, und ihrem kleinen Bruder wurde im Auto schlecht.",
+      "Die Fahrt dauerte neun Stunden, und ihrem kleinen Bruder wurde im Auto schlecht."
+     ]
+    },
+    {
+     "pl": "On the first day it rained, so they visited an aquarium.",
+     "tr": [
+      "Am ersten Tag regnete es, also besuchten sie ein Aquarium.",
+      "Am ersten Tag regnete es, also besuchten sie ein Aquarium."
+     ]
+    },
+    {
+     "pl": "Ella saw a shark, but it was smaller than she expected.",
+     "tr": [
+      "Ella sah einen Hai, aber er war kleiner, als sie erwartet hatte.",
+      "Ella sah einen Hai, aber er war kleiner, als sie erwartet hatte."
+     ]
+    },
+    {
+     "pl": "The next day the sun came out and they went surfing.",
+     "tr": [
+      "Am nächsten Tag kam die Sonne heraus und sie gingen surfen.",
+      "Am nächsten Tag kam die Sonne heraus und sie gingen surfen."
+     ]
+    },
+    {
+     "pl": "Ella fell into the water about twenty times.",
+     "tr": [
+      "Ella fiel ungefähr zwanzigmal ins Wasser.",
+      "Ella fiel ungefähr zwanzigmal ins Wasser."
+     ]
+    },
+    {
+     "pl": "In the end she stood on the board for five seconds – and she was very proud.",
+     "tr": [
+      "Am Ende stand sie fünf Sekunden auf dem Brett – und sie war sehr stolz.",
+      "Am Ende stand sie fünf Sekunden auf dem Brett – und sie war sehr stolz."
+     ]
+    }
+   ],
+   "q": [
+    {
+     "q": "Where did Ella's family go?",
+     "tr": [
+      "Wohin fuhr Ellas Familie?",
+      "Wohin fuhr Ellas Familie?"
+     ],
+     "o": [
+      "to Cornwall",
+      "to Scotland",
+      "to London"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Why did they visit an aquarium?",
+     "tr": [
+      "Warum besuchten sie ein Aquarium?",
+      "Warum besuchten sie ein Aquarium?"
+     ],
+     "o": [
+      "because it rained",
+      "because it was hot",
+      "because her brother wanted to"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What was surprising about the shark?",
+     "tr": [
+      "Was war überraschend an dem Hai?",
+      "Was war überraschend an dem Hai?"
+     ],
+     "o": [
+      "It was small.",
+      "It was very big.",
+      "It was green."
+     ],
+     "a": 0
+    },
+    {
+     "q": "How long did Ella stand on the surfboard?",
+     "tr": [
+      "Wie lange stand Ella auf dem Surfbrett?",
+      "Wie lange stand Ella auf dem Surfbrett?"
+     ],
+     "o": [
+      "five seconds",
+      "twenty seconds",
+      "one minute"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "l6b",
+   "k": 6,
+   "t": [
+    "Der verlorene Hund",
+    "Der verlorene Hund"
+   ],
+   "lines": [
+    {
+     "pl": "On Monday Tom's dog Pepper ran away in the park.",
+     "tr": [
+      "Am Montag lief Toms Hund Pepper im Park weg.",
+      "Am Montag lief Toms Hund Pepper im Park weg."
+     ]
+    },
+    {
+     "pl": "Tom looked everywhere, but he couldn't find her.",
+     "tr": [
+      "Tom suchte überall, aber er konnte sie nicht finden.",
+      "Tom suchte überall, aber er konnte sie nicht finden."
+     ]
+    },
+    {
+     "pl": "He made posters with a photo and put them on trees.",
+     "tr": [
+      "Er machte Plakate mit einem Foto und hängte sie an Bäume.",
+      "Er machte Plakate mit einem Foto und hängte sie an Bäume."
+     ]
+    },
+    {
+     "pl": "On Tuesday nobody called, and Tom was very sad.",
+     "tr": [
+      "Am Dienstag rief niemand an, und Tom war sehr traurig.",
+      "Am Dienstag rief niemand an, und Tom war sehr traurig."
+     ]
+    },
+    {
+     "pl": "On Wednesday an old man phoned him.",
+     "tr": [
+      "Am Mittwoch rief ihn ein alter Mann an.",
+      "Am Mittwoch rief ihn ein alter Mann an."
+     ]
+    },
+    {
+     "pl": "Pepper was in his garage – she was sleeping on his sofa!",
+     "tr": [
+      "Pepper war in seiner Garage – sie schlief auf seinem Sofa!",
+      "Pepper war in seiner Garage – sie schlief auf seinem Sofa!"
+     ]
+    },
+    {
+     "pl": "Tom gave the man a big box of chocolates to say thank you.",
+     "tr": [
+      "Tom gab dem Mann eine große Schachtel Pralinen, um sich zu bedanken.",
+      "Tom gab dem Mann eine große Schachtel Pralinen, um sich zu bedanken."
+     ]
+    }
+   ],
+   "q": [
+    {
+     "q": "Where did Pepper run away?",
+     "tr": [
+      "Wo lief Pepper weg?",
+      "Wo lief Pepper weg?"
+     ],
+     "o": [
+      "in the park",
+      "at school",
+      "at the station"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What did Tom put on the trees?",
+     "tr": [
+      "Was hängte Tom an die Bäume?",
+      "Was hängte Tom an die Bäume?"
+     ],
+     "o": [
+      "posters",
+      "sausages",
+      "balloons"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Who found Pepper?",
+     "tr": [
+      "Wer fand Pepper?",
+      "Wer fand Pepper?"
+     ],
+     "o": [
+      "an old man",
+      "Tom's teacher",
+      "a police officer"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Where was Pepper sleeping?",
+     "tr": [
+      "Wo schlief Pepper?",
+      "Wo schlief Pepper?"
+     ],
+     "o": [
+      "on a sofa",
+      "under a tree",
+      "in a box"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "l7a",
+   "k": 7,
+   "t": [
+    "Ein Jahr ohne Plastik?",
+    "Ein Jahr ohne Plastik?"
+   ],
+   "lines": [
+    {
+     "pl": "Our class has started a project called 'Plastic-free Fridays'.",
+     "tr": [
+      "Unsere Klasse hat ein Projekt namens „Plastikfreie Freitage“ gestartet.",
+      "Unsere Klasse hat ein Projekt namens „Plastikfreie Freitage“ gestartet."
+     ]
+    },
+    {
+     "pl": "Since September we have brought our lunch in boxes and glass bottles.",
+     "tr": [
+      "Seit September bringen wir unser Essen in Dosen und Glasflaschen mit.",
+      "Seit September bringen wir unser Essen in Dosen und Glasflaschen mit."
+     ]
+    },
+    {
+     "pl": "We have already collected more than two hundred plastic bottles from the school yard.",
+     "tr": [
+      "Wir haben schon mehr als zweihundert Plastikflaschen auf dem Schulhof gesammelt.",
+      "Wir haben schon mehr als zweihundert Plastikflaschen auf dem Schulhof gesammelt."
+     ]
+    },
+    {
+     "pl": "Some students haven't joined yet, because they think it's too difficult.",
+     "tr": [
+      "Einige Schüler haben noch nicht mitgemacht, weil sie es für zu schwierig halten.",
+      "Einige Schüler haben noch nicht mitgemacht, weil sie es für zu schwierig halten."
+     ]
+    },
+    {
+     "pl": "Next month we are going to show a short film about the ocean.",
+     "tr": [
+      "Nächsten Monat werden wir einen kurzen Film über das Meer zeigen.",
+      "Nächsten Monat werden wir einen kurzen Film über das Meer zeigen."
+     ]
+    },
+    {
+     "pl": "We hope that more classes will take part after that.",
+     "tr": [
+      "Wir hoffen, dass danach mehr Klassen mitmachen.",
+      "Wir hoffen, dass danach mehr Klassen mitmachen."
+     ]
+    },
+    {
+     "pl": "Our head teacher has promised a water fountain if the whole school joins.",
+     "tr": [
+      "Unsere Schulleiterin hat einen Trinkbrunnen versprochen, wenn die ganze Schule mitmacht.",
+      "Unsere Schulleiterin hat einen Trinkbrunnen versprochen, wenn die ganze Schule mitmacht."
+     ]
+    }
+   ],
+   "q": [
+    {
+     "q": "When did the project start?",
+     "tr": [
+      "Wann hat das Projekt angefangen?",
+      "Wann hat das Projekt angefangen?"
+     ],
+     "o": [
+      "in September",
+      "last year",
+      "next month"
+     ],
+     "a": 0
+    },
+    {
+     "q": "How many bottles have they collected?",
+     "tr": [
+      "Wie viele Flaschen haben sie gesammelt?",
+      "Wie viele Flaschen haben sie gesammelt?"
+     ],
+     "o": [
+      "more than 200",
+      "about 20",
+      "exactly 100"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Why haven't some students joined?",
+     "tr": [
+      "Warum haben einige noch nicht mitgemacht?",
+      "Warum haben einige noch nicht mitgemacht?"
+     ],
+     "o": [
+      "They think it is too difficult.",
+      "They have no lunch box.",
+      "They are ill."
+     ],
+     "a": 0
+    },
+    {
+     "q": "What will the head teacher give the school?",
+     "tr": [
+      "Was wird die Schulleiterin der Schule geben?",
+      "Was wird die Schulleiterin der Schule geben?"
+     ],
+     "o": [
+      "a water fountain",
+      "a new film",
+      "free lunch"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "l7b",
+   "k": 7,
+   "t": [
+    "Mein erstes Konzert",
+    "Mein erstes Konzert"
+   ],
+   "lines": [
+    {
+     "pl": "Have you ever been to a concert? I went to my first one last Friday.",
+     "tr": [
+      "Warst du schon mal auf einem Konzert? Ich war letzten Freitag auf meinem ersten.",
+      "Warst du schon mal auf einem Konzert? Ich war letzten Freitag auf meinem ersten."
+     ]
+    },
+    {
+     "pl": "My cousin had bought two tickets for her favourite band.",
+     "tr": [
+      "Meine Cousine hatte zwei Karten für ihre Lieblingsband gekauft.",
+      "Meine Cousine hatte zwei Karten für ihre Lieblingsband gekauft."
+     ]
+    },
+    {
+     "pl": "We waited outside the hall for almost two hours.",
+     "tr": [
+      "Wir warteten fast zwei Stunden vor der Halle.",
+      "Wir warteten fast zwei Stunden vor der Halle."
+     ]
+    },
+    {
+     "pl": "When the lights went off, everybody started screaming.",
+     "tr": [
+      "Als das Licht ausging, fingen alle an zu schreien.",
+      "Als das Licht ausging, fingen alle an zu schreien."
+     ]
+    },
+    {
+     "pl": "The singer jumped into the crowd and lost one of her shoes.",
+     "tr": [
+      "Die Sängerin sprang in die Menge und verlor einen ihrer Schuhe.",
+      "Die Sängerin sprang in die Menge und verlor einen ihrer Schuhe."
+     ]
+    },
+    {
+     "pl": "I've never heard music so loud in my life – my ears were ringing for a day.",
+     "tr": [
+      "Ich habe noch nie in meinem Leben so laute Musik gehört – meine Ohren klingelten einen Tag lang.",
+      "Ich habe noch nie in meinem Leben so laute Musik gehört – meine Ohren klingelten einen Tag lang."
+     ]
+    },
+    {
+     "pl": "Next time I'm going to take earplugs with me.",
+     "tr": [
+      "Nächstes Mal werde ich Ohrstöpsel mitnehmen.",
+      "Nächstes Mal werde ich Ohrstöpsel mitnehmen."
+     ]
+    }
+   ],
+   "q": [
+    {
+     "q": "Who bought the tickets?",
+     "tr": [
+      "Wer kaufte die Karten?",
+      "Wer kaufte die Karten?"
+     ],
+     "o": [
+      "the cousin",
+      "the writer",
+      "the singer"
+     ],
+     "a": 0
+    },
+    {
+     "q": "How long did they wait outside?",
+     "tr": [
+      "Wie lange warteten sie draußen?",
+      "Wie lange warteten sie draußen?"
+     ],
+     "o": [
+      "almost two hours",
+      "ten minutes",
+      "all day"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What did the singer lose?",
+     "tr": [
+      "Was verlor die Sängerin?",
+      "Was verlor die Sängerin?"
+     ],
+     "o": [
+      "a shoe",
+      "her microphone",
+      "her voice"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What will the writer do next time?",
+     "tr": [
+      "Was macht die Person nächstes Mal?",
+      "Was macht die Person nächstes Mal?"
+     ],
+     "o": [
+      "take earplugs",
+      "buy more tickets",
+      "stay at home"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "l8a",
+   "k": 8,
+   "t": [
+    "Zu viel am Handy?",
+    "Zu viel am Handy?"
+   ],
+   "lines": [
+    {
+     "pl": "A school in Bristol asked its students to put their phones away for one week.",
+     "tr": [
+      "Eine Schule in Bristol bat ihre Schüler, eine Woche lang ihre Handys wegzulegen.",
+      "Eine Schule in Bristol bat ihre Schüler, eine Woche lang ihre Handys wegzulegen."
+     ]
+    },
+    {
+     "pl": "At first many teenagers were nervous, because they were afraid of missing messages.",
+     "tr": [
+      "Zuerst waren viele Jugendliche nervös, weil sie Angst hatten, Nachrichten zu verpassen.",
+      "Zuerst waren viele Jugendliche nervös, weil sie Angst hatten, Nachrichten zu verpassen."
+     ]
+    },
+    {
+     "pl": "After three days, however, most of them said they felt more relaxed.",
+     "tr": [
+      "Nach drei Tagen sagten jedoch die meisten, sie fühlten sich entspannter.",
+      "Nach drei Tagen sagten jedoch die meisten, sie fühlten sich entspannter."
+     ]
+    },
+    {
+     "pl": "They slept longer and talked more to their friends during the breaks.",
+     "tr": [
+      "Sie schliefen länger und redeten in den Pausen mehr mit ihren Freunden.",
+      "Sie schliefen länger und redeten in den Pausen mehr mit ihren Freunden."
+     ]
+    },
+    {
+     "pl": "One boy said: 'If I didn't have my phone, I would read a lot more.'",
+     "tr": [
+      "Ein Junge sagte: „Wenn ich mein Handy nicht hätte, würde ich viel mehr lesen.“",
+      "Ein Junge sagte: „Wenn ich mein Handy nicht hätte, würde ich viel mehr lesen.“"
+     ]
+    },
+    {
+     "pl": "Not everyone liked the idea – some found it harder to organise their free time.",
+     "tr": [
+      "Nicht allen gefiel die Idee – manche fanden es schwerer, ihre Freizeit zu organisieren.",
+      "Nicht allen gefiel die Idee – manche fanden es schwerer, ihre Freizeit zu organisieren."
+     ]
+    },
+    {
+     "pl": "Now the school is planning one phone-free day every month.",
+     "tr": [
+      "Jetzt plant die Schule einen handyfreien Tag pro Monat.",
+      "Jetzt plant die Schule einen handyfreien Tag pro Monat."
+     ]
+    }
+   ],
+   "q": [
+    {
+     "q": "How long was the experiment?",
+     "tr": [
+      "Wie lange dauerte das Experiment?",
+      "Wie lange dauerte das Experiment?"
+     ],
+     "o": [
+      "one week",
+      "one day",
+      "one month"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Why were students nervous at first?",
+     "tr": [
+      "Warum waren die Schüler zuerst nervös?",
+      "Warum waren die Schüler zuerst nervös?"
+     ],
+     "o": [
+      "They were afraid of missing messages.",
+      "They had a test.",
+      "Their phones were broken."
+     ],
+     "a": 0
+    },
+    {
+     "q": "What did most students feel after three days?",
+     "tr": [
+      "Wie fühlten sich die meisten nach drei Tagen?",
+      "Wie fühlten sich die meisten nach drei Tagen?"
+     ],
+     "o": [
+      "more relaxed",
+      "more tired",
+      "angry"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What is the school planning now?",
+     "tr": [
+      "Was plant die Schule jetzt?",
+      "Was plant die Schule jetzt?"
+     ],
+     "o": [
+      "one phone-free day a month",
+      "a ban on all phones",
+      "a new phone for everyone"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "l8b",
+   "k": 8,
+   "t": [
+    "Die Nacht im Museum",
+    "Die Nacht im Museum"
+   ],
+   "lines": [
+    {
+     "pl": "For her fourteenth birthday, Zoe was allowed to sleep in the Natural History Museum.",
+     "tr": [
+      "Zu ihrem vierzehnten Geburtstag durfte Zoe im Naturkundemuseum übernachten.",
+      "Zu ihrem vierzehnten Geburtstag durfte Zoe im Naturkundemuseum übernachten."
+     ]
+    },
+    {
+     "pl": "Forty children spent the night under the huge skeleton of a blue whale.",
+     "tr": [
+      "Vierzig Kinder verbrachten die Nacht unter dem riesigen Skelett eines Blauwals.",
+      "Vierzig Kinder verbrachten die Nacht unter dem riesigen Skelett eines Blauwals."
+     ]
+    },
+    {
+     "pl": "A guide took them on a tour with torches, which was much scarier than a normal visit.",
+     "tr": [
+      "Eine Führerin nahm sie mit Taschenlampen auf eine Tour mit, was viel gruseliger war als ein normaler Besuch.",
+      "Eine Führerin nahm sie mit Taschenlampen auf eine Tour mit, was viel gruseliger war als ein normaler Besuch."
+     ]
+    },
+    {
+     "pl": "The dinosaur room was the most exciting part of the evening.",
+     "tr": [
+      "Der Dinosaurier-Saal war der spannendste Teil des Abends.",
+      "Der Dinosaurier-Saal war der spannendste Teil des Abends."
+     ]
+    },
+    {
+     "pl": "Zoe hardly slept, because the boy next to her snored like a T. rex.",
+     "tr": [
+      "Zoe schlief kaum, weil der Junge neben ihr wie ein T. rex schnarchte.",
+      "Zoe schlief kaum, weil der Junge neben ihr wie ein T. rex schnarchte."
+     ]
+    },
+    {
+     "pl": "In the morning they had breakfast next to a giant meteorite.",
+     "tr": [
+      "Am Morgen frühstückten sie neben einem riesigen Meteoriten.",
+      "Am Morgen frühstückten sie neben einem riesigen Meteoriten."
+     ]
+    },
+    {
+     "pl": "Zoe says it was the best present she has ever had.",
+     "tr": [
+      "Zoe sagt, es war das beste Geschenk, das sie je bekommen hat.",
+      "Zoe sagt, es war das beste Geschenk, das sie je bekommen hat."
+     ]
+    }
+   ],
+   "q": [
+    {
+     "q": "Why could Zoe sleep in the museum?",
+     "tr": [
+      "Warum durfte Zoe im Museum schlafen?",
+      "Warum durfte Zoe im Museum schlafen?"
+     ],
+     "o": [
+      "It was her birthday present.",
+      "She won a competition.",
+      "Her mum works there."
+     ],
+     "a": 0
+    },
+    {
+     "q": "Where did the children sleep?",
+     "tr": [
+      "Wo schliefen die Kinder?",
+      "Wo schliefen die Kinder?"
+     ],
+     "o": [
+      "under a whale skeleton",
+      "in the dinosaur room",
+      "in a tent outside"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Why did Zoe hardly sleep?",
+     "tr": [
+      "Warum schlief Zoe kaum?",
+      "Warum schlief Zoe kaum?"
+     ],
+     "o": [
+      "A boy snored loudly.",
+      "She was hungry.",
+      "The lights were on."
+     ],
+     "a": 0
+    },
+    {
+     "q": "Which part was the most exciting?",
+     "tr": [
+      "Welcher Teil war am spannendsten?",
+      "Welcher Teil war am spannendsten?"
+     ],
+     "o": [
+      "the dinosaur room",
+      "the breakfast",
+      "the bus ride"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "l9a",
+   "k": 9,
+   "t": [
+    "Ein Praktikum im Tierheim",
+    "Ein Praktikum im Tierheim"
+   ],
+   "lines": [
+    {
+     "pl": "Last spring, Jamal did a two-week work placement at an animal shelter.",
+     "tr": [
+      "Letzten Frühling machte Jamal ein zweiwöchiges Praktikum in einem Tierheim.",
+      "Letzten Frühling machte Jamal ein zweiwöchiges Praktikum in einem Tierheim."
+     ]
+    },
+    {
+     "pl": "He was told that the job would be hard, but he didn't expect it to be that tiring.",
+     "tr": [
+      "Man hatte ihm gesagt, dass die Arbeit hart sein würde, aber er hatte nicht erwartet, dass sie so anstrengend ist.",
+      "Man hatte ihm gesagt, dass die Arbeit hart sein würde, aber er hatte nicht erwartet, dass sie so anstrengend ist."
+     ]
+    },
+    {
+     "pl": "Every morning the cages had to be cleaned before the animals were fed.",
+     "tr": [
+      "Jeden Morgen mussten die Käfige gereinigt werden, bevor die Tiere gefüttert wurden.",
+      "Jeden Morgen mussten die Käfige gereinigt werden, bevor die Tiere gefüttert wurden."
+     ]
+    },
+    {
+     "pl": "His supervisor explained that most of the dogs had been left by their owners.",
+     "tr": [
+      "Seine Betreuerin erklärte, dass die meisten Hunde von ihren Besitzern zurückgelassen worden waren.",
+      "Seine Betreuerin erklärte, dass die meisten Hunde von ihren Besitzern zurückgelassen worden waren."
+     ]
+    },
+    {
+     "pl": "Jamal became friends with an old dog called Rocky, who was afraid of men.",
+     "tr": [
+      "Jamal freundete sich mit einem alten Hund namens Rocky an, der Angst vor Männern hatte.",
+      "Jamal freundete sich mit einem alten Hund namens Rocky an, der Angst vor Männern hatte."
+     ]
+    },
+    {
+     "pl": "On his last day, Rocky was adopted by a young couple.",
+     "tr": [
+      "An seinem letzten Tag wurde Rocky von einem jungen Paar adoptiert.",
+      "An seinem letzten Tag wurde Rocky von einem jungen Paar adoptiert."
+     ]
+    },
+    {
+     "pl": "Jamal says the placement helped him decide that he wants to become a vet.",
+     "tr": [
+      "Jamal sagt, das Praktikum habe ihm geholfen zu entscheiden, dass er Tierarzt werden will.",
+      "Jamal sagt, das Praktikum habe ihm geholfen zu entscheiden, dass er Tierarzt werden will."
+     ]
+    }
+   ],
+   "q": [
+    {
+     "q": "How long was the placement?",
+     "tr": [
+      "Wie lange dauerte das Praktikum?",
+      "Wie lange dauerte das Praktikum?"
+     ],
+     "o": [
+      "two weeks",
+      "two days",
+      "two months"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What had to be done before feeding?",
+     "tr": [
+      "Was musste vor dem Füttern gemacht werden?",
+      "Was musste vor dem Füttern gemacht werden?"
+     ],
+     "o": [
+      "The cages had to be cleaned.",
+      "The dogs had to be walked.",
+      "The vet had to be called."
+     ],
+     "a": 0
+    },
+    {
+     "q": "What was Rocky afraid of?",
+     "tr": [
+      "Wovor hatte Rocky Angst?",
+      "Wovor hatte Rocky Angst?"
+     ],
+     "o": [
+      "men",
+      "cats",
+      "water"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What does Jamal want to become?",
+     "tr": [
+      "Was will Jamal werden?",
+      "Was will Jamal werden?"
+     ],
+     "o": [
+      "a vet",
+      "a teacher",
+      "a police officer"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "l9b",
+   "k": 9,
+   "t": [
+    "Die App, die Leben rettet",
+    "Die App, die Leben rettet"
+   ],
+   "lines": [
+    {
+     "pl": "In some cities, an app is used to find people who can help in an emergency.",
+     "tr": [
+      "In manchen Städten wird eine App benutzt, um Menschen zu finden, die im Notfall helfen können.",
+      "In manchen Städten wird eine App benutzt, um Menschen zu finden, die im Notfall helfen können."
+     ]
+    },
+    {
+     "pl": "When someone's heart stops, the app sends a message to trained volunteers nearby.",
+     "tr": [
+      "Wenn jemandes Herz stehen bleibt, schickt die App eine Nachricht an ausgebildete Freiwillige in der Nähe.",
+      "Wenn jemandes Herz stehen bleibt, schickt die App eine Nachricht an ausgebildete Freiwillige in der Nähe."
+     ]
+    },
+    {
+     "pl": "They can often arrive before the ambulance, because they are only a few streets away.",
+     "tr": [
+      "Sie können oft vor dem Krankenwagen da sein, weil sie nur ein paar Straßen entfernt sind.",
+      "Sie können oft vor dem Krankenwagen da sein, weil sie nur ein paar Straßen entfernt sind."
+     ]
+    },
+    {
+     "pl": "A seventeen-year-old student said she had been called three times in one year.",
+     "tr": [
+      "Eine siebzehnjährige Schülerin sagte, sie sei in einem Jahr dreimal gerufen worden.",
+      "Eine siebzehnjährige Schülerin sagte, sie sei in einem Jahr dreimal gerufen worden."
+     ]
+    },
+    {
+     "pl": "Each time she started chest compressions until the paramedics took over.",
+     "tr": [
+      "Jedes Mal begann sie mit der Herzdruckmassage, bis die Sanitäter übernahmen.",
+      "Jedes Mal begann sie mit der Herzdruckmassage, bis die Sanitäter übernahmen."
+     ]
+    },
+    {
+     "pl": "Experts say that every minute without help reduces the chance of survival.",
+     "tr": [
+      "Experten sagen, dass jede Minute ohne Hilfe die Überlebenschance verringert.",
+      "Experten sagen, dass jede Minute ohne Hilfe die Überlebenschance verringert."
+     ]
+    },
+    {
+     "pl": "That is why first aid courses are now offered at many schools.",
+     "tr": [
+      "Deshalb werden jetzt an vielen Schulen Erste-Hilfe-Kurse angeboten.",
+      "Deshalb werden jetzt an vielen Schulen Erste-Hilfe-Kurse angeboten."
+     ]
+    }
+   ],
+   "q": [
+    {
+     "q": "Who gets the message from the app?",
+     "tr": [
+      "Wer bekommt die Nachricht der App?",
+      "Wer bekommt die Nachricht der App?"
+     ],
+     "o": [
+      "trained volunteers nearby",
+      "the person's family",
+      "all students"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Why can volunteers arrive quickly?",
+     "tr": [
+      "Warum können Freiwillige schnell da sein?",
+      "Warum können Freiwillige schnell da sein?"
+     ],
+     "o": [
+      "They are only a few streets away.",
+      "They drive fast cars.",
+      "They work in hospitals."
+     ],
+     "a": 0
+    },
+    {
+     "q": "How often was the student called?",
+     "tr": [
+      "Wie oft wurde die Schülerin gerufen?",
+      "Wie oft wurde die Schülerin gerufen?"
+     ],
+     "o": [
+      "three times in one year",
+      "once a week",
+      "never"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What is offered at many schools now?",
+     "tr": [
+      "Was wird jetzt an vielen Schulen angeboten?",
+      "Was wird jetzt an vielen Schulen angeboten?"
+     ],
+     "o": [
+      "first aid courses",
+      "free phones",
+      "driving lessons"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "l10a",
+   "k": 10,
+   "t": [
+    "Wählen mit 16?",
+    "Wählen mit 16?"
+   ],
+   "lines": [
+    {
+     "pl": "In some countries, sixteen-year-olds are already allowed to vote in national elections.",
+     "tr": [
+      "In manchen Ländern dürfen Sechzehnjährige schon bei nationalen Wahlen wählen.",
+      "In manchen Ländern dürfen Sechzehnjährige schon bei nationalen Wahlen wählen."
+     ]
+    },
+    {
+     "pl": "Supporters argue that young people are affected by political decisions for the longest time.",
+     "tr": [
+      "Befürworter argumentieren, dass junge Menschen am längsten von politischen Entscheidungen betroffen sind.",
+      "Befürworter argumentieren, dass junge Menschen am längsten von politischen Entscheidungen betroffen sind."
+     ]
+    },
+    {
+     "pl": "Critics, on the other hand, claim that many teenagers are not interested in politics.",
+     "tr": [
+      "Kritiker behaupten dagegen, dass viele Jugendliche sich nicht für Politik interessieren.",
+      "Kritiker behaupten dagegen, dass viele Jugendliche sich nicht für Politik interessieren."
+     ]
+    },
+    {
+     "pl": "Studies from Austria, where the voting age was lowered in 2007, show a mixed picture.",
+     "tr": [
+      "Studien aus Österreich, wo das Wahlalter 2007 gesenkt wurde, zeigen ein gemischtes Bild.",
+      "Studien aus Österreich, wo das Wahlalter 2007 gesenkt wurde, zeigen ein gemischtes Bild."
+     ]
+    },
+    {
+     "pl": "Young first-time voters there took part more often than those who could first vote at eighteen.",
+     "tr": [
+      "Junge Erstwähler nahmen dort häufiger teil als diejenigen, die erst mit achtzehn wählen konnten.",
+      "Junge Erstwähler nahmen dort häufiger teil als diejenigen, die erst mit achtzehn wählen konnten."
+     ]
+    },
+    {
+     "pl": "If schools had prepared students better, even more of them might have voted, researchers say.",
+     "tr": [
+      "Hätten die Schulen die Schüler besser vorbereitet, hätten vielleicht noch mehr gewählt, sagen Forscher.",
+      "Hätten die Schulen die Schüler besser vorbereitet, hätten vielleicht noch mehr gewählt, sagen Forscher."
+     ]
+    },
+    {
+     "pl": "The debate is far from over – what do you think?",
+     "tr": [
+      "Die Debatte ist noch lange nicht vorbei – was meinst du?",
+      "Die Debatte ist noch lange nicht vorbei – was meinst du?"
+     ]
+    }
+   ],
+   "q": [
+    {
+     "q": "What do supporters argue?",
+     "tr": [
+      "Was argumentieren die Befürworter?",
+      "Was argumentieren die Befürworter?"
+     ],
+     "o": [
+      "Young people are affected longest by decisions.",
+      "Teenagers know more than adults.",
+      "Voting should be online."
+     ],
+     "a": 0
+    },
+    {
+     "q": "What do critics claim?",
+     "tr": [
+      "Was behaupten die Kritiker?",
+      "Was behaupten die Kritiker?"
+     ],
+     "o": [
+      "Many teenagers are not interested in politics.",
+      "Elections are too expensive.",
+      "Young people vote too often."
+     ],
+     "a": 0
+    },
+    {
+     "q": "When was the voting age lowered in Austria?",
+     "tr": [
+      "Wann wurde das Wahlalter in Österreich gesenkt?",
+      "Wann wurde das Wahlalter in Österreich gesenkt?"
+     ],
+     "o": [
+      "in 2007",
+      "in 1997",
+      "in 2017"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What could have increased the number of young voters?",
+     "tr": [
+      "Was hätte die Zahl junger Wähler erhöhen können?",
+      "Was hätte die Zahl junger Wähler erhöhen können?"
+     ],
+     "o": [
+      "better preparation at school",
+      "free concerts",
+      "shorter elections"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "l10b",
+   "k": 10,
+   "t": [
+    "Ein Auslandsjahr in Kanada",
+    "Ein Auslandsjahr in Kanada"
+   ],
+   "lines": [
+    {
+     "pl": "When Lena arrived in a small town in Ontario, it was minus twenty-five degrees.",
+     "tr": [
+      "Als Lena in einer Kleinstadt in Ontario ankam, waren es minus fünfundzwanzig Grad.",
+      "Als Lena in einer Kleinstadt in Ontario ankam, waren es minus fünfundzwanzig Grad."
+     ]
+    },
+    {
+     "pl": "Her host family welcomed her with hot chocolate and a pair of enormous boots.",
+     "tr": [
+      "Ihre Gastfamilie begrüßte sie mit heißer Schokolade und einem Paar riesiger Stiefel.",
+      "Ihre Gastfamilie begrüßte sie mit heißer Schokolade und einem Paar riesiger Stiefel."
+     ]
+    },
+    {
+     "pl": "At school she was surprised that students could choose subjects like cooking and film.",
+     "tr": [
+      "In der Schule war sie überrascht, dass die Schüler Fächer wie Kochen und Film wählen konnten.",
+      "In der Schule war sie überrascht, dass die Schüler Fächer wie Kochen und Film wählen konnten."
+     ]
+    },
+    {
+     "pl": "In the first weeks she felt homesick and hardly dared to speak in class.",
+     "tr": [
+      "In den ersten Wochen hatte sie Heimweh und traute sich kaum, im Unterricht zu sprechen.",
+      "In den ersten Wochen hatte sie Heimweh und traute sich kaum, im Unterricht zu sprechen."
+     ]
+    },
+    {
+     "pl": "Things changed when she joined the school's ice hockey team, although she had never played before.",
+     "tr": [
+      "Das änderte sich, als sie dem Eishockeyteam der Schule beitrat, obwohl sie noch nie gespielt hatte.",
+      "Das änderte sich, als sie dem Eishockeyteam der Schule beitrat, obwohl sie noch nie gespielt hatte."
+     ]
+    },
+    {
+     "pl": "By the end of the year she was dreaming in English and had friends all over the town.",
+     "tr": [
+      "Am Ende des Jahres träumte sie auf Englisch und hatte überall in der Stadt Freunde.",
+      "Am Ende des Jahres träumte sie auf Englisch und hatte überall in der Stadt Freunde."
+     ]
+    },
+    {
+     "pl": "'If I hadn't gone, I would never have found out how much I can manage on my own,' she says.",
+     "tr": [
+      "„Wäre ich nicht gegangen, hätte ich nie herausgefunden, wie viel ich allein schaffen kann“, sagt sie.",
+      "„Wäre ich nicht gegangen, hätte ich nie herausgefunden, wie viel ich allein schaffen kann“, sagt sie."
+     ]
+    }
+   ],
+   "q": [
+    {
+     "q": "What was the weather like when Lena arrived?",
+     "tr": [
+      "Wie war das Wetter, als Lena ankam?",
+      "Wie war das Wetter, als Lena ankam?"
+     ],
+     "o": [
+      "very cold",
+      "hot and sunny",
+      "rainy and warm"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What surprised Lena at school?",
+     "tr": [
+      "Was überraschte Lena in der Schule?",
+      "Was überraschte Lena in der Schule?"
+     ],
+     "o": [
+      "students could choose subjects like cooking",
+      "there were no exams",
+      "lessons started at noon"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What helped her to feel better?",
+     "tr": [
+      "Was half ihr, sich besser zu fühlen?",
+      "Was half ihr, sich besser zu fühlen?"
+     ],
+     "o": [
+      "joining the ice hockey team",
+      "calling home every day",
+      "changing schools"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What did she find out about herself?",
+     "tr": [
+      "Was fand sie über sich heraus?",
+      "Was fand sie über sich heraus?"
+     ],
+     "o": [
+      "how much she can manage on her own",
+      "that she hates winter",
+      "that she wants to be a teacher"
+     ],
+     "a": 0
+    }
+   ]
+  }
+ ]
 }

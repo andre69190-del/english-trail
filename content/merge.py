@@ -231,6 +231,11 @@ D['audio'] = {}
 D['guide'] = extras.GUIDE
 # 13.11.2026: Abschluss-Training Sek I BW (Kommunikationsprüfung + schriftliche Prüfung)
 D['grad'] = {'phr': [list(x) for x in abschluss.PHRASES], 'fq': abschluss.FOLLOWUP, 'med': abschluss.MEDIATION, 'wr': abschluss.WRITING}
+# 0.41: Lesetexte Klasse 5–10 für den Schulbereich (eigene Texte; IDs nie ändern, nur anhängen)
+import lesen
+_ids = [x['id'] for x in lesen.TEXTS]; assert len(_ids) == len(set(_ids)), 'Lesetext-IDs doppelt'
+D['sread'] = [{'id': x['id'], 'k': x['k'], 't': P(x['t']), 'lines': [{'pl': en, 'tr': P(de)} for en, de in x['lines']],
+               'q': [{'q': qen, 'tr': P(qde), 'o': list(o), 'a': a} for qen, qde, o, a in x['q']]} for x in lesen.TEXTS]
 
 json.dump(D, open(DATA, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print(f'OK  Trail 1: {len(new_r1)} Orte · Einheiten gesamt {len(D["units"])} (davon Schule {sum(1 for u in D["units"] if u.get("sch"))})')

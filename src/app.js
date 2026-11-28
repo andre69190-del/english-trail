@@ -32,7 +32,7 @@
   function addMore(m) {
     if (!RAW.moreLazy) return; m = m || {};
     if (Array.isArray(m.cases) && (RAW.cases || []).length + m.cases.length === RAW.casesAll) RAW.cases = RAW.cases.concat(m.cases);
-    ['grad', 'guide'].forEach(function (k) { if (m[k] && !RAW[k]) RAW[k] = m[k]; });
+    ['grad', 'guide', 'sread'].forEach(function (k) { if (m[k] && !RAW[k]) RAW[k] = m[k]; });
     if (Array.isArray(m.news)) RAW.news = (RAW.news || []).concat(m.news);
     delete RAW.moreLazy; loadData();
   }
@@ -233,7 +233,7 @@
       learn_first: 'Lerne zuerst ein paar neue Wörter dieser Stadt kennen.',
       inst_mac: 'Mac mit Safari: Menü Ablage → „Zum Dock hinzufügen“. Mac mit Chrome oder Edge: Installieren-Symbol rechts in der Adressleiste. Danach startet English Trail wie ein eigenes Programm.', sync_err_mail: 'Das Konto konnte gerade nicht angelegt werden: Der Server kann keine Bestätigungs-Mail senden. Bitte später noch einmal versuchen – wir kümmern uns darum.',
       bk_title: 'Dein Fortschritt ist sicher', bk_d_local: 'Die App sichert deinen Stand automatisch auf diesem Gerät (die letzten 7 Tage und vor jedem Update). Zurückholen fügt nur hinzu – es geht nie etwas verloren.', bk_d_acc: 'Dein Stand liegt auf diesem Gerät, in automatischen Sicherungen (7 Tage, vor jedem Update) und zusätzlich auf dem Server. Zurückholen fügt nur hinzu – es geht nie etwas verloren.', bk_acc_tip: 'Tipp: Mit einem kostenlosen Konto ist dein Fortschritt auch sicher, wenn das Handy verloren geht.', bk_now: 'Jetzt', bk_words: 'Wörter', bk_cities: 'Städte geschafft', bk_list: 'Automatische Sicherungen', bk_get: 'Zurückholen', bk_get_d: 'Zurückholen führt die Sicherung mit deinem jetzigen Stand zusammen: Es kommt nur dazu, was fehlt.', bk_file: 'Als Datei speichern', bk_load: 'Datei laden', bk_w_auto: 'automatisch', bk_w_update: 'vor Update', bk_w_reset: 'vor Neustart', bk_w_restore: 'vor Zurückholen', bk_w_sync: 'vor erstem Abgleich', save_full: 'Der Speicher des Browsers ist voll. Bitte „Als Datei speichern“ nutzen oder ein Konto anlegen.', rescue_repaired: 'Dein Spielstand war beschädigt und wurde repariert.', rescue_backup: 'Dein Spielstand fehlte oder war beschädigt – die letzte Sicherung wurde geladen.', rescue_lost: 'Dein Spielstand war beschädigt. Das Original ist aufbewahrt – bitte melde dich über „Problem melden“.',
-      beta_d: 'Neu – wird gerade von einer Muttersprachlerin geprüft.', rd_tile: 'Kapitel lesen', rd_tile_d: 'Ein Kapitel aus Emmas Buch, mit Fragen', rd_new: 'Neues Kapitel', rd_card_d: '{n} von {t} Kapiteln gelesen. Jede Stadt auf Trail 3 schaltet ein neues Kapitel frei.', rd_open: 'Kapitel {n} lesen', rd_chapter: 'Kapitel', rd_listen: 'Ganzes Kapitel vorlesen', rd_tr: 'Übersetzung zeigen', rd_hint: 'Tipp: Tippe auf einen Satz – er wird vorgelesen und übersetzt.', rd_q: 'Hast du alles verstanden?', rd_perfect: 'Alles verstanden – super!', rd_ok: 'Gut! Lies die Stelle noch einmal nach.', rd_talk: 'Über das Kapitel sprechen',
+      beta_d: 'Neu – wird gerade von einer Muttersprachlerin geprüft.', rd_tile: 'Kapitel lesen', rd_tile_d: 'Ein Kapitel aus Emmas Buch, mit Fragen', rd_new: 'Neues Kapitel', rd_card_d: '{n} von {t} Kapiteln gelesen. Jede Stadt auf Trail 3 schaltet ein neues Kapitel frei.', rd_open: 'Kapitel {n} lesen', rd_chapter: 'Kapitel', rd_listen: 'Ganzes Kapitel vorlesen', rd_tr: 'Übersetzung zeigen', rd_hint: 'Tipp: Tippe auf einen Satz – er wird vorgelesen und übersetzt.', rd_q: 'Hast du alles verstanden?', rd_perfect: 'Alles verstanden – super!', rd_ok: 'Gut! Lies die Stelle noch einmal nach.', rd_talk: 'Über das Kapitel sprechen', sr_title: 'Lesetexte', sr_d: 'Kurze englische Texte passend zu deiner Klasse. Lies oder hör zu und beantworte die Fragen – wie das Leseverstehen in der Klassenarbeit.', sr_old: 'Texte aus früheren Klassen', sr_new: 'neu', sr_none: 'Die Lesetexte werden gerade geladen. Versuch es gleich noch einmal.', sr_listen: 'Ganzen Text vorlesen', sr_back_sch: 'Schule',
       ex_title: 'Prüfungstraining Cambridge', ex_tile_d: 'A2 Key oder B1 Preliminary üben – fünf Teile, ohne Stress', ex_start_btn: 'Zum Prüfungstraining', ex_intro: 'Trainiere für die Cambridge-Prüfungen, die viele Schulen anbieten: Hören, Grammatik, Lesen, Schreiben, Sprechen – kürzer als echt, ohne Zeitdruck und mit Rückmeldung sofort. Jedes Mal andere Aufgaben.', ex_p_listen: 'Hören', ex_p_gram: 'Grammatik', ex_p_read: 'Lesen', ex_p_write: 'Schreiben', ex_p_speak: 'Sprechen', ex_pd_listen: '5 Sätze hören und verstehen', ex_pd_gram: '6 Lücken mit der richtigen Form', ex_pd_read: 'ein kurzer Text mit Fragen', ex_pd_write: 'eine kurze Nachricht oder E-Mail', ex_pd_speak: 'eine Minute frei sprechen', ex_note: 'Bestanden: im Schnitt mindestens 60 % und jeder Teil mindestens 50 %. Dauer etwa 15 Minuten.', ex_passed_once: 'schon bestanden', ex_tries: 'Versuche', ex_go: 'Los geht’s', ex_l_ask: 'Hör zu: Was bedeutet der Satz?', ex_g_ask: 'Welche Form passt in die Lücke?', ex_words: 'Wörter',
       ex_w_len: 'mindestens 30 Wörter', ex_w_hi: 'Anrede oder Einstieg (z. B. Hi Sam, Dear …)', ex_w_ask: 'alle Punkte der Aufgabe: Frage, Vorschlag oder Meinung', ex_w_bye: 'Schluss (z. B. Best wishes, See you soon)', ex_w_gram: 'Verbindungswörter (because, but, so …) und Vergangenheit', ex_ai_fix: 'Text von der KI korrigieren lassen', ex_ai_login: 'Mit Konto kann die KI deinen Text korrigieren.', ex_ai_sc: 'Bitte korrigiere meinen Text Satz für Satz und erkläre kurz die Fehler.', ex_ai_open: 'Paste your text and I will correct it.', ex_s_how: 'Sprich laut etwa eine Minute (5–8 Sätze) – allein, mit jemandem oder im KI-Gespräch. Danach schätzt du dich ehrlich ein.', ex_s_ai: 'Mit der KI sprechen', ex_s_rate: 'Wie ist es gelaufen?', ex_s_r1: 'Ich habe eine Minute gesprochen, fast ohne Pausen', ex_s_r2: 'Es ging, mit ein paar Pausen und Lücken', ex_s_r3: 'Schwierig – nur einzelne Sätze',
       ex_result: 'Ergebnis', ex_pass: 'Geschafft!', ex_fail: 'Noch nicht ganz – aber du bist auf dem Weg!', ex_pass_d: 'Super! Das ist ein Training der App, kein offizielles Ergebnis – aber ein richtig gutes Zeichen. Probier es ruhig noch einmal mit neuen Aufgaben.', ex_tip_listen: 'Tipp: Hören übst du am besten mit den Szenen und dem Radio-Link der Städte – und mit „Langsam sprechen“ aus.', ex_tip_gram: 'Tipp: Die Grammatik-Lücken kommen aus der Zeiten-Werkstatt und dem Schulbereich. Ein paar Runden helfen sofort.', ex_tip_read: 'Tipp: Lies Emmas Postkarten und die Kapitel aus „The Raven’s Key“ erst ohne Übersetzung.', ex_tip_write: 'Tipp: Beantworte alle Punkte der Aufgabe, nutze Verbindungswörter (because, but, so) und achte auf die Wortzahl.', ex_tip_speak: 'Tipp: Erledige die Sprech-Missionen der Orte – am besten mit echten Menschen.', ex_disclaimer: 'Hinweis: Die echten Cambridge-Prüfungen (cambridgeenglish.org) sind länger und werden anders bewertet. Alle Aufgaben hier sind eigene Übungen der App.',
@@ -546,6 +546,7 @@
     if (tab === 'face') return renderFaceSetup();
     if (tab === 'letter') return renderLetter(arg);
     if (tab === 'read') return renderRead(arg);
+    if (tab === 'sread') return renderSRead(arg);
     if (tab === 'exam') { if (EX && EX.finished) EX = null; return renderExam(); }
     if (tab === 'themes') return renderThemes(arg);
     if (tab === 'chat') return renderChat(arg);
@@ -1050,6 +1051,52 @@
       (n === r3.length ? '<p class="small">' + esc(L(D.book.finale)) + '</p>' + (EXAM_ON ? '<button class="btn primary" id="exam-open" style="justify-self:start">🎓 ' + esc(t('ex_start_btn')) + ' →</button>' : '') : '') + '</section>';
   }
   var rdShow = false, rdAns = null;
+  /* 0.41: Lesetexte für den Schulbereich (D.sread aus data-more.json, je Klasse k 5–10). Bestes Ergebnis in S.read[id] (wie Buchkapitel). */
+  function srTexts() { return D.sread || []; }
+  function srById(id) { return srTexts().filter(function (x) { return x.id === id; })[0] || null; }
+  function srCard(g) {
+    var all = srTexts(), top = Math.min(g, 10), cur = all.filter(function (x) { return g <= 10 ? x.k === g : x.k >= 9; }), old = all.filter(function (x) { return x.k < top && cur.indexOf(x) < 0; }).reverse();
+    if (!all.length) return '';
+    var btn = function (x) { var b = S.read && S.read[x.id]; return '<button class="li linkish" data-sr="' + esc(x.id) + '" style="width:100%;justify-content:space-between"><span><b>' + esc(L(x.t)) + '</b> <span class="small muted">· ' + esc(t('sch_grade').replace('{g}', x.k)) + '</span></span>' + (b != null ? '<span class="badge num">' + b + ' %</span>' : '<span class="badge next">' + esc(t('sr_new')) + '</span>') + '</button>'; };
+    return '<section class="card stack" id="sc-read"><h2>📄 ' + esc(t('sr_title')) + '</h2><p class="small muted">' + esc(t('sr_d')) + '</p><div class="list">' + cur.map(btn).join('') + '</div>' +
+      (old.length ? '<details><summary class="small"><b>' + esc(t('sr_old')) + '</b> (' + old.length + ')</summary><div class="list">' + old.map(btn).join('') + '</div></details>' : '') + '</section>';
+  }
+  function renderSRead(id) {
+    if (moreOpen()) return needMore(function () { if (tab === 'sread') renderSRead(id); });
+    var x = srById(id); if (!x) { toast(t('sr_none')); return go('school'); }
+    var key = 'sr:' + x.id, best = S.read && S.read[x.id];
+    if (!rdAns || rdAns.ui !== key) rdAns = { ui: key, pick: {}, done: false, order: x.q.map(function (q) { return C.shuffle(q.o.map(function (o, k) { return k; }), R); }) };
+    var html = '<button class="btn ghost" id="back" style="justify-self:start;padding-left:0">← ' + esc(t('sr_back_sch')) + '</button>' +
+      '<span class="eyebrow">📄 ' + esc(t('sr_title')) + ' · ' + esc(t('sch_grade').replace('{g}', x.k)) + '</span><h1>' + esc(L(x.t)) + '</h1>' +
+      '<div class="row"><button class="btn" id="rd-all">' + I.spk + esc(t('sr_listen')) + '</button><label class="row small"><input type="checkbox" id="rd-tr"' + (rdShow ? ' checked' : '') + '> ' + esc(t('rd_tr')) + '</label></div>' +
+      '<article class="card stack book" lang="en">' + x.lines.map(function (l, i) {
+        return '<div class="rd-line"><p><button class="rd-pl" data-i="' + i + '">' + esc(l.pl) + '</button></p><p class="small muted rd-trl" lang="' + S.base + '"' + (rdShow ? '' : ' hidden') + '>' + esc(L(l.tr)) + '</p></div>';
+      }).join('') + '</article><p class="small muted">' + esc(t('rd_hint')) + '</p>' +
+      '<section class="card stack"><h2>' + esc(t('rd_q')) + '</h2>' + x.q.map(function (q, qi) {
+        var pk = rdAns.pick[qi];
+        return '<fieldset class="rd-q stack"><legend><b lang="en">' + esc(q.q) + '</b> <span class="small muted">(' + esc(L(q.tr)) + ')</span></legend>' + rdAns.order[qi].map(function (k) {
+          var cls = rdAns.done ? (k === q.a ? ' right' : pk === k ? ' wrong' : '') : (pk === k ? ' sel' : '');
+          return '<button class="opt' + cls + '" data-q="' + qi + '" data-k="' + k + '" lang="en"' + (rdAns.done ? ' disabled' : '') + '>' + esc(q.o[k]) + '</button>';
+        }).join('') + '</fieldset>';
+      }).join('') +
+      (rdAns.done ? '<div class="banner pop" id="sr-res"><strong class="num">' + rdAns.score + ' %</strong> · ' + esc(rdAns.score === 100 ? t('rd_perfect') : t('rd_ok')) + '</div><div class="row"><button class="btn" id="rd-again">' + esc(t('again')) + '</button><button class="btn primary" id="sr-done">' + esc(t('sr_back_sch')) + ' →</button></div>'
+        : '<button class="btn primary" id="rd-check" style="justify-self:start"' + (Object.keys(rdAns.pick).length < x.q.length ? ' disabled' : '') + '>' + esc(t('check')) + '</button>') +
+      (best != null ? '<p class="small muted num">' + esc(t('best')) + ': ' + best + ' %</p>' : '') + '</section>';
+    shell(html);
+    var back = function () { rdAns = null; go('school'); setTimeout(function () { var c = document.getElementById('sc-read'); if (c && c.scrollIntoView) c.scrollIntoView(); }, 0); };
+    document.getElementById('back').onclick = back;
+    document.getElementById('rd-all').onclick = function () { speakSeq(x.lines.map(function (l) { return l.pl; })); };
+    document.getElementById('rd-tr').onchange = function (e) { rdShow = e.target.checked; document.querySelectorAll('.rd-trl').forEach(function (y) { y.hidden = !rdShow; }); };
+    document.querySelectorAll('.rd-pl').forEach(function (b) { b.onclick = function () { var i = +b.getAttribute('data-i'); speak(x.lines[i].pl); var tr = b.parentNode.nextSibling; if (tr) tr.hidden = false; }; });
+    document.querySelectorAll('.rd-q .opt').forEach(function (b) { b.onclick = function () { rdAns.pick[+b.getAttribute('data-q')] = +b.getAttribute('data-k'); renderSRead(id); }; });
+    var ck = document.getElementById('rd-check'); if (ck) ck.onclick = function () {
+      var ok = x.q.filter(function (q, qi) { return rdAns.pick[qi] === q.a; }).length, sc = Math.round(ok / x.q.length * 100), first = !(S.read && S.read[x.id] != null), xp = first ? 10 + ok * 5 : ok * 2;
+      rdAns.done = true; rdAns.score = sc; S.read = S.read || {}; S.read[x.id] = Math.max(S.read[x.id] || 0, sc);
+      addXp(xp); markActive(); save(); renderSRead(id); toast('+' + xp + ' XP');
+    };
+    var ag = document.getElementById('rd-again'); if (ag) ag.onclick = function () { rdAns = null; renderSRead(id); };
+    var dn = document.getElementById('sr-done'); if (dn) dn.onclick = back;
+  }
   function renderRead(ui) {
     var u = U[ui]; if (!u || !u.read) return go('home');
     var rd = u.read, r3 = szlakUnits(3), no = r3.indexOf(ui) + 1, best = S.read && S.read[u.id];
@@ -1306,7 +1353,7 @@
     addXp(first ? 150 : 40); markActive(); save(); toast('+' + (first ? 150 : 40) + ' XP');
   }
   /* ---------- Fehler melden (Vorschlag J): Text + Übungs-Kontext in public.ps_feedback, sonst per Mail ---------- */
-  var APP_VER = '0.40', SITE = 'https://english.arndt-software.de/', FB_MAIL = 'farndt691@gmail.com';
+  var APP_VER = '0.41', SITE = 'https://english.arndt-software.de/', FB_MAIL = 'farndt691@gmail.com';
   function reportHtml(id) {
     return '<details class="report" id="' + id + '"><summary class="small">⚑ ' + esc(t('rep')) + '</summary><div class="stack" style="margin-top:8px">' +
       '<p class="small muted">' + esc(t('rep_pick')) + '</p><div class="seg">' + ['rep_c1', 'rep_c2', 'rep_c3', 'rep_c4', 'rep_c5'].map(function (k) { return '<button type="button" class="chip" data-rc="' + k + '" aria-pressed="false">' + esc(t(k)) + '</button>'; }).join('') + '</div>' +
@@ -2178,6 +2225,7 @@
       '<section class="card stack"><h2>' + esc(t('sch_gram')) + '</h2><p class="small muted">' + esc(t('sch_gram_d').replace('{a}/{b}', schRange(g))) + '</p><div class="list">' + tNew.map(topicBtn).join('') + '</div>' +
       (tNew.length ? '<button class="btn" id="sc-gall" style="justify-self:start">' + esc(t('sch_gram_all')) + '</button>' : '') +
       (tOld.length ? '<details><summary class="small"><b>' + esc(t('sch_repeat')) + '</b> (' + tOld.length + ')</summary><div class="list">' + tOld.map(topicBtn).join('') + '</div></details>' : '') + '</section>' +
+      srCard(g) +
       '<section class="card stack"><h2>🏆 ' + esc(t('sch_week')) + '</h2><p class="small">' + esc(t('sch_week_d')) + '</p><p class="small muted">Code: <b class="num">' + esc(C.weekChallengeCode(today(), g, schPlan())) + '</b></p><div class="row" style="flex-wrap:wrap"><button class="btn primary" id="sc-week">' + esc(t('sch_week_go')) + '</button><button class="btn" id="sc-face">' + esc(t('face')) + '</button><button class="btn" id="sc-duel">' + esc(t('sch_duel')) + '</button><button class="btn" id="sc-board">' + esc(t('cb_open')) + '</button><button class="btn" id="sc-live">⚡ ' + esc(t('live')) + '</button></div></section>' +
       '<section class="card stack"><h2>📮 ' + esc(t('hw')) + '</h2><p class="small">' + esc(t('hw_d')) + '</p><div class="row" style="flex-wrap:nowrap"><input id="hw-in" class="num" autocapitalize="characters" autocomplete="off" placeholder="HA7-P3-T5" aria-label="' + esc(t('hw')) + '" style="flex:1;min-width:0"><button class="btn primary" id="hw-go">' + esc(t('hw_go')) + '</button></div>' + (S.hwDone && Object.keys(S.hwDone).length ? '<p class="small muted">' + esc(t('hw_done')) + ' ' + Object.keys(S.hwDone).slice(-3).map(function (k) { return k + ' (' + S.hwDone[k] + ' %)'; }).join(' · ') + '</p>' : '') + '</section>' +
       '<section class="card stack"><h2>📝 ' + esc(t(schBs() ? 'sch_exam_bs' : g >= 11 ? 'sch_exam_ob' : 'sch_exam')) + '</h2><p class="small muted">' + esc(t('sch_exam_d')) + '</p>' +
@@ -2216,6 +2264,7 @@
     bindLikes();
     document.querySelectorAll('[data-sp]').forEach(function (b) { b.onclick = function () { go('city', +b.getAttribute('data-sp')); }; });
     document.querySelectorAll('[data-sg]').forEach(function (b) { b.onclick = function () { SCH.topics = [b.getAttribute('data-sg')]; startMode('sgram'); }; });
+    document.querySelectorAll('[data-sr]').forEach(function (b) { b.onclick = function () { go('sread', b.getAttribute('data-sr')); }; });
     var ga = document.getElementById('sc-gall'); if (ga) ga.onclick = function () { SCH.topics = tNew.slice(); startMode('sgram'); };
     document.getElementById('sc-exam').onclick = function () {
       SCH.exam = { g: g, topics: [], packs: [], units: [] };
@@ -3799,7 +3848,7 @@
   var REVIEW = /[?&]review\b/.test(location.search), RVK = 'english_trail_review', RV = null, rvSec = 'new', rvCur = null, rvBad = false;
   /* 0.33 (AUTOPLAN 12): Prüfmodus für englische Muttersprachler – Oberfläche Englisch, alle englischen Inhalte inkl. Schul-Pakete */
   var RVX = { title: 'Content check', intro: 'Thank you for helping! Please check whether each English text is correct and sounds natural (British English, for German pupils aged 10–16). The German line is only there for context. Forms in {…|…} are shown as a male and a female version.', name: 'Your name (optional)', all: 'Everything', newer: 'Start here: Trail 2, 3 and topic/school packs', ok: '✓ Correct', bad: '✗ Needs a fix', skip: 'Skip', how: 'What should it say? What is wrong?', send: 'Send note', done: 'Done! Everything in this part has been checked.', prog: 'checked', sent: 'Sent', pend: 'waiting to be sent', flush: 'Send now', export: 'Results as text (backup)', copy: 'Copy', fail: 'No connection – your results are saved and will be sent later.', back: 'Back to the app', listen: 'Listen', undo: 'Undo last', wrong: '(wrong option on purpose – must be correct English, but must not fit the situation)', gap: 'answer',
-    secs: { rd: 'Book (Trail 3)', w: 'Words', s: 'Sentences', sc: 'Scenes', l: 'Letter and diary', m: 'Missions', c: 'Grammar exercises', a: 'Tense choice', v: 'Irregular verbs', t: 'Tongue twisters', k: 'Ravens' } };
+    secs: { rd: 'Book (Trail 3)', sr: 'School reading texts', w: 'Words', s: 'Sentences', sc: 'Scenes', l: 'Letter and diary', m: 'Missions', c: 'Grammar exercises', a: 'Tense choice', v: 'Irregular verbs', t: 'Tongue twisters', k: 'Ravens' } };
   function rvLoad() { try { RV = JSON.parse(localStorage.getItem(RVK) || 'null'); } catch (e) {} if (!RV || typeof RV !== 'object') RV = { name: '', res: {}, pend: [], hist: [] }; RV.res = RV.res || {}; RV.pend = RV.pend || []; RV.hist = RV.hist || []; }
   function rvSave() { try { localStorage.setItem(RVK, JSON.stringify(RV)); } catch (e) {} }
   function rvShow(s) { return C.hasG(s) ? C.gform(s, 'm') + '  ·  ' + C.gform(s, 'f') : String(s); }
@@ -3822,6 +3871,10 @@
     rvR = 1;
     [['l', R0.letter], ['d', R0.diary]].forEach(function (x) { rvR = x[0] === 'd' ? 2 : 1; if (x[1]) x[1].lines.forEach(function (l, i) { add(x[0] + ':' + i, 'l', l.pl, l.tr[0], l.tr[1]); }); });
     rvR = 2;
+    (R0.sread || []).forEach(function (x) {   /* 0.41: Lesetexte Schule */
+      x.lines.forEach(function (l, i) { add('sr:' + x.id + ':' + i, 'sr', l.pl, l.tr[0], l.tr[1], 'Year ' + x.k + ' · ' + L(x.t)); });
+      x.q.forEach(function (q, i) { add('srq:' + x.id + ':' + i, 'sr', q.q + '  →  ' + q.o.join(' / '), q.tr[0], q.tr[1], 'Year ' + x.k + ' · ✓ ' + q.o[q.a]); });
+    });
     Object.keys(R0.missions || {}).forEach(function (k) { add('m:' + k, 'm', R0.missions[k].pl, R0.missions[k].d[0], R0.missions[k].d[1]); });
     rvR = 1;
     (R0.cases || []).forEach(function (c, i) { add('c:' + i, 'c', c.s.replace('___', c.a), c.tr[0], c.tr[1], c.base + ' → ' + c.a + ' · ' + c.case[1] + ' · ✗ ' + c.opts.filter(function (o) { return o !== c.a; }).join(' / ')); });

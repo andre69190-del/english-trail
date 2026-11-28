@@ -418,3 +418,10 @@ Datenmodell (geplant, `src/data.json` → `school`):
 - App: `needMore()` lädt die Datei; `needS3` und `needSchool` warten vorher darauf (also schon beim Start, offline aus dem Service-Worker-Cache). Schlägt das Laden fehl, läuft die App mit dem eingebauten Teil weiter (Callback kommt immer). Anleitung, „Was ist neu“ und Abschluss-Training laden bei Bedarf nach. Duell-Code mit noch fehlender Oberstufen-Aufgabe → Ersatzaufgabe zum Eintippen statt Absturz. `RAW.casesAll` sichert, dass die Aufgaben nur vollständig angehängt werden.
 - sw.js (ASSETS), Dockerfile (COPY), safety_check (MORE_URL) ergänzt. index.html 810 → 774 KB (Budget 820 KB). Kein neuer Datenfluss (eigener Server).
 - Tests: Core 81, UI neu „data-more.json nachgeladen“ + „ältere Neuigkeiten“.
+
+## Release 0.41 (28.11.2026) – Lesetexte Klasse 5–10 (AUTOPLAN 18, Samstagslauf)
+- `content/lesen.py`: 12 eigene Lesetexte (je 2 für Kl. 5–10, IDs l5a … l10b, nur hinten anhängen), je 7 Sätze mit deutscher Übersetzung und 4 Fragen (3 Optionen, werden gemischt). Grammatik passend zur Klasse (Kl. 6 past simple, 7 present perfect/going to, 8 if I/Vergleiche, 9 Passiv/indirekte Rede, 10 if III/Argumentation).
+- merge.py → `D.sread`; build.py legt es in `data-more.json` (nicht in index.html).
+- Schulbereich: Karte „📄 Lesetexte“ nach der Grammatik (Texte der eigenen Klasse, frühere eingeklappt; ab Kl. 11 die Texte aus 9/10), Tab `sread` (`renderSRead`, gleiche Darstellung wie Buchkapitel: vorlesen, Übersetzung, Fragen). Ergebnis in `S.read[id]` (bestehendes Feld, wird beim Geräte-Abgleich schon zusammengeführt), XP 10 + 5 je richtig beim ersten Mal.
+- Prüfmodus `?review`: neuer Abschnitt „School reading texts“. Anleitung + Neuigkeiten ergänzt.
+- Tests: Core 81, UI 267 OK (neu: Lesetexte-Liste, Lesen/Antworten/Speichern).

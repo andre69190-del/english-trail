@@ -69,7 +69,7 @@ def main():
         raise SystemExit('build.py: Oberstufen-Grammatik muss hinten in cases stehen (k >= 11)')
     more = {'cases': cs[cut:]}
     lazy['cases'] = cs[:cut]
-    for k in ('grad', 'guide'):
+    for k in ('grad', 'guide', 'sread'):
         if k in lazy: more[k] = lazy.pop(k)
     if len(lazy.get('news') or []) > 3:
         more['news'] = lazy['news'][3:]; lazy['news'] = lazy['news'][:3]

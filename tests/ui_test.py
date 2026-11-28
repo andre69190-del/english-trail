@@ -507,6 +507,17 @@ with sync_playwright() as p:
     (ok if chk and 'pct' in chk and nq >= 15 else bad)('Startcheck: %d Aufgaben, Ergebnis gespeichert (%s)' % (nq, chk and chk.get('pct')))
     sp.evaluate("() => window.PSApp.go('school')"); sp.wait_for_selector('#sc-edit')
     (ok if sp.locator('[data-sg]').count() else bad)('Startcheck: Themen zum Wiederholen verlinkt')
+    # 0.41: Lesetexte Klasse 7 (+ frühere Klassen eingeklappt), lesen, Fragen beantworten, Ergebnis in S.read
+    nsr = sp.locator('#sc-read [data-sr]').count(); cur = sp.locator('#sc-read > .list [data-sr]').count()
+    (ok if cur == 2 and nsr >= 6 else bad)('Lesetexte: 2 für Klasse 7, %d insgesamt' % nsr)
+    sp.click('#sc-read > .list [data-sr="l7a"]'); sp.wait_for_selector('.rd-q')
+    (ok if sp.locator('.rd-line').count() >= 6 and sp.locator('.rd-q').count() == 4 and not sp.locator('#rd-check:not([disabled])').count() else bad)('Lesetext: 7 Sätze, 4 Fragen, Prüfen erst nach allen Antworten')
+    for qi in range(4): sp.locator('.rd-q').nth(qi).locator('.opt').first.click()
+    sp.click('#rd-check'); sp.wait_for_selector('#sr-res')
+    srv = sp.evaluate("() => (window.PSApp.state().read || {}).l7a")
+    (ok if isinstance(srv, int) and 0 <= srv <= 100 else bad)('Lesetext: Ergebnis gespeichert (%s %%)' % srv)
+    sp.click('#sr-done'); sp.wait_for_selector('#sc-read')
+    (ok if sp.locator('#sc-read [data-sr="l7a"] .badge.num').count() == 1 else bad)('Lesetext: Ergebnis in der Liste')
     # Wechsel mit Warnung und Bestätigung
     sp.click('#sc-edit'); sp.click('#sc-g [data-v="8"]'); sp.click('#sc-save'); sp.wait_for_selector('#sc-conf')
     sp.click('#sc-conf-no'); sp.wait_for_timeout(150)

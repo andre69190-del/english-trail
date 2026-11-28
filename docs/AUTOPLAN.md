@@ -39,6 +39,11 @@ Neue Ideen kommen unten in „Ideen-Speicher“, nicht mitten in die Liste.
 - ✅ 14.11.2026 (0.28) **13. Aufräumen** – ungenutzter englischer TX-Block (voller Polnisch-Reste) entfernt, TX.en = TX.de; Polnisch-Bereich „Dla Polaków“, polnischer Rechtschreib-Modus, PLX und tote Schlüssel (pol_*, rule_*, g_*, cls_*) entfernt; sichtbare Polnisch-Sätze ersetzt (Stimmen-Test, Start des freien KI-Chats). Neue Prüfung in content_check.py: keine polnischen Buchstaben in Daten (inkl. data-*.json) und app.js (außer Prüfmodus RVX → Punkt 12); i18n_check prüft TX.de. index.html 830 → 774 KB. Alte Duell-Codes mit P-Stufe bleiben lesbar.
 
 - ✅ 28.11.2026 (0.40) **17. Größe** – Schul-Pakete waren schon ausgelagert; stattdessen `data-more.json` (Oberstufen-Grammatik, Abschluss-Training, Anleitung, ältere Neuigkeiten) beim Start nachgeladen: index.html 810 → 774 KB. Nächster Hebel, falls nötig: `culture` (26 KB) oder Teile von app.js. Ursprünglich: – index.html 810 KB bei Budget 820 KB. Oberstufen- und Berufs-Pakete (und ggf. alle Schulpakete) in eine nachgeladene Datei verschieben (wie data-school-*.json), damit neue Inhalte Platz haben.
+- ✅ 28.11.2026 (0.41) **18. Lesetexte Klasse 5–10** – 12 eigene Texte (2 je Klasse) mit Fragen im Schulbereich, nachgeladen über data-more.json, im Prüfmodus enthalten. Später: mehr Texte je Klasse, Lesetexte auch in der Probe-Klassenarbeit.
+- ⬜ **19. Lesetexte in der Probe-Arbeit + Hausaufgaben-Code** – Leseverstehen-Teil der Probe-Klassenarbeit zieht Fragen aus den Lesetexten der Klasse (Text kurz anzeigen); weitere 12 Texte (je Klasse 2 mehr).
+- ⬜ **20. Abi-Lesetexte (Kl. 11–13)** – längere Sachtexte mit Fragen zu Abi-Themen (Globalisierung, Medien, Klima, USA) + Operatoren (summarise, analyse, comment) als Schreibauftrag.
+- ⬜ **21. Weitere Berufsfelder** – IT, Handel, Logistik als Pakete (je 16 Wörter, 6 Sätze, Szene), Plan-Buchstaben ergänzen.
+- ⬜ **22. Größe weiter senken (bei Bedarf)** – `culture` (26 KB) nach data-more.json, mit Warte-Schutz an allen Stellen (Quiz, Duell-Codes).
 
 ## Erledigt
 - ✅ 06.11.2026 (0.12): Schul-Einrichtung vereinfacht (BW/Gymnasium eingeklappt), Startcheck „Wie fit bin ich?“, Buch/Klasse wechseln mit Warnung + Bestätigung, Unit-Auswahl als Knöpfe (Welcome, Unit 1–6, Extra).

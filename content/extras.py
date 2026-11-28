@@ -282,6 +282,7 @@ NEWS = [
 ]
 
 NEWS_ALL = [
+  ('0.41', '2026-11-28', ['Neu im Schulbereich: 📄 Lesetexte für Klasse 5 bis 10. Kurze englische Geschichten – von Mias neuer Schule über einen Hund, der auf einem fremden Sofa schläft, bis zum Auslandsjahr in Kanada. Lass sie dir vorlesen, tippe Sätze für die Übersetzung an und beantworte die Fragen.']),
   ('0.40', '2026-11-28', ['English Trail startet jetzt etwas schneller: Teile, die du nur selten brauchst (Oberstufen-Grammatik, Abschluss-Training, Anleitung, ältere Neuigkeiten), lädt die App im Hintergrund nach. Dein Lernstand bleibt natürlich genau so, wie er ist.']),
   ('0.39', '2026-11-14', ['Neu für Azubis: Im Schulbereich gibt es jetzt „Berufliche Schule“. Du übst Bewerbung, Telefonieren, E-Mails, Kundengespräche und Arbeitssicherheit – dazu dein Berufsfeld: Technik, Wirtschaft, Gesundheit oder Gastronomie. Die Probe-Prüfung ist wie beim KMK-Fremdsprachenzertifikat aufgebaut.']),
   ('0.38', '2026-11-14', ['Jetzt auch für die Oberstufe: Wähle im Schulbereich Klasse 11, 12 oder 13. Es gibt sechs Abi-Themen (Globalisierung, Medien, Klima, American Dream, Literatur und Film, Analyse und Kommentar), neue Grammatik wie Inversion und gemischte If-Sätze und eine Probe-Klausur.']),
@@ -335,6 +336,7 @@ GUIDE = {
   {'ico': '🎒', 't': 'Schule (BW: Gymnasium, Realschule, Gemeinschaftsschule, Werkrealschule · NRW, Rheinland-Pfalz, Berlin, Brandenburg: alle Schularten · Bayern, Niedersachsen, Hessen, Sachsen: Gymnasium – Klasse 5–10)', 'go': 'school', 'items': [
     ['Stoff deiner Klasse', 'Wortschatz-Pakete und Grammatik passend zum Bildungsplan.'],
     ['Startcheck', 'Wie fit bist du für deine Klasse? Danach weißt du, was du wiederholen solltest.'],
+    ['Lesetexte', 'Kurze englische Geschichten und Berichte für deine Klasse – vorlesen lassen, übersetzen, Fragen beantworten.'],
     ['Deine Buch-Vokabeln', 'Trag die Wörter aus deinem Englischbuch mit Unit ein – auch als ganze Liste.'],
     ['Vokabeln per Foto', 'Vokabelseite fotografieren, Wörter prüfen, fertig – kein Abtippen mehr.'],
     ['Probe-Klassenarbeit', 'Grammatik, Vokabeln, Hören, Lesen, Sprachmittlung – mit Note.'],

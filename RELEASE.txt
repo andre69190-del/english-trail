@@ -1,1 +1,1 @@
-0.40 (28.11.2026) Selten gebrauchte Teile nachladen (data-more.json)
+0.41 (28.11.2026) Lesetexte Klasse 5-10 im Schulbereich
