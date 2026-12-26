@@ -454,3 +454,8 @@ Datenmodell (geplant, `src/data.json` → `school`):
 ## Release 0.47 (28.11.2026) – Hörverstehen mit Lesetexten (AUTOPLAN 24, Samstagslauf abends)
 - `renderSRead`: Schalter „🎧 Nur hören (Hörverstehen)“ (`srEar`, nur Sitzung, nicht gespeichert). Text und Übersetzung verdeckt, Knopf „Text anhören“ (`speakSeq`, Zähler `srPlays` „n× gehört“), Fragen wie gewohnt. Nach der ersten Antwort kein Umschalten mehr; nach „Prüfen“ wird der Text zum Nachlesen gezeigt. Ergebnis/Federn wie beim Lesen (`S.read`).
 - Tests: UI 282 OK (Text verdeckt, Zähler, Sperre, Nachlesen). Kein neues Speicherfeld, kein neuer Datenfluss.
+
+## Release 0.48 (26.12.2026) – „Land und Leute“ nachladen (AUTOPLAN 22, Samstagslauf)
+- build.py: `culture` (Personen, Wahr/Falsch, Zeitleiste, Orte, Höher/Tiefer, Fakten) kommt nach `data-more.json`; addMore übernimmt es. index.html 778 → 753 KB (Budget 820 KB).
+- app.js: `needCulture(cb, back)` wartet auf data-more.json; fehlt die Datei: Hinweis `lazy_fail` und zurück zur Startseite statt Absturz. Geschützt: Tabs `land`, `duel`, `face`, `live` (in `render`), Spielmodi daily/whoami/tf/timeline/pin/hl/memo_p/memo_y (in `startMode`), Knopf Wochen-Challenge (`sc-week`). Duell-Pläne (`C.duelPlan`) bleiben unverändert → gleiche Fragen auf allen Handys.
+- Tests: Core 83, UI 287 OK (neu: culture nicht mehr in index.html, langsames Nachladen → Land und Leute + „Wer bin ich?“ öffnen; ohne Datei → Hinweis, Quiz/Duell starten nicht). Kein neuer Datenfluss.

@@ -35342,6 +35342,13 @@
  ],
  "news": [
   {
+   "v": "0.48",
+   "date": "2026-12-26",
+   "de": [
+    "Die App ist wieder ein Stück kleiner und startet schneller: „Land und Leute“ wird jetzt im Hintergrund nachgeladen. Du merkst davon nichts – alles funktioniert wie vorher, auch offline."
+   ]
+  },
+  {
    "v": "0.47",
    "date": "2026-11-28",
    "de": [

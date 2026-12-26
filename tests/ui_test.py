@@ -485,7 +485,23 @@ with sync_playwright() as p:
     mp.goto(URL); mp.wait_for_selector('#ob-go'); mp.wait_for_timeout(300)
     mp.evaluate("() => { window.PSApp.state().onboarded = true; window.PSApp.go('guide'); }"); mp.wait_for_timeout(300)
     (ok if mp.locator('[data-gw]').count() == 2 and mp.evaluate("() => window.PSApp.data().cases.length > 100 && !window.PSApp.raw().unitsLazy") else bad)('Ohne data-more.json: App und Trail laufen weiter')
+    # 0.48: „Land und Leute“ (culture) kommt aus data-more.json – ohne Datei: Hinweis + Startseite statt Absturz
+    mp.evaluate("() => window.PSApp.go('land')"); mp.wait_for_timeout(200)
+    (ok if mp.locator('[data-mode="whoami"]').count() == 0 and mp.locator('.toast:not([hidden])').count() == 1 else bad)('Ohne data-more.json: „Land und Leute“ zeigt Hinweis statt Absturz')
+    mp.evaluate("() => { window.PSApp.startMode('tf'); window.PSApp.startMode('daily'); window.PSApp.go('duel'); }"); mp.wait_for_timeout(200)
+    (ok if not mp.evaluate("() => !!window.PSApp.game()") else bad)('Ohne data-more.json: Wahr/Falsch, Tagesrätsel und Duell starten nicht (kein Absturz)')
     mx.close()
+    # 0.48: data-more.json kommt langsam → „Land und Leute“, Quiz und Duell warten darauf
+    lx = b.new_context(viewport={'width': 375, 'height': 812}); lp = lx.new_page(); lp.on('pageerror', lambda e: errors.append(str(e)))
+    lp.add_init_script("(() => { const f = window.fetch; window.fetch = function (u) { const a = arguments; if (String(u).indexOf('data-more.json') >= 0) return new Promise(r => setTimeout(() => r(f.apply(window, a)), 2500)); return f.apply(window, a); }; })()")
+    lp.goto(URL); lp.wait_for_selector('#ob-go')
+    (ok if not lp.evaluate("() => !!window.PSApp.raw().culture") and '"culture":' not in (ROOT / 'index.html').read_text(encoding='utf-8') else bad)('„Land und Leute“ nicht mehr in index.html, wird nachgeladen')
+    lp.evaluate("() => { window.PSApp.state().onboarded = true; window.PSApp.go('land'); }")
+    lp.wait_for_selector('[data-mode="whoami"]', timeout=5000)
+    (ok if lp.evaluate("() => window.PSApp.data().culture.people.length >= 20") else bad)('„Land und Leute“ öffnet nach dem Nachladen')
+    lp.click('[data-mode="whoami"]'); lp.wait_for_selector('.game')
+    (ok if lp.evaluate("() => !!window.PSApp.game()") else bad)('„Wer bin ich?“ startet nach dem Nachladen')
+    lx.close()
 
     # ---------- English Trail: Schulmodus (BW Gymnasium) ----------
     sx = b.new_context(viewport={'width': 375, 'height': 812}); sp = sx.new_page(); sp.on('pageerror', lambda e: errors.append(str(e)))

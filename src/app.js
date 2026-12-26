@@ -32,7 +32,7 @@
   function addMore(m) {
     if (!RAW.moreLazy) return; m = m || {};
     if (Array.isArray(m.cases) && (RAW.cases || []).length + m.cases.length === RAW.casesAll) RAW.cases = RAW.cases.concat(m.cases);
-    ['grad', 'guide', 'sread'].forEach(function (k) { if (m[k] && !RAW[k]) RAW[k] = m[k]; });
+    ['grad', 'guide', 'sread', 'culture'].forEach(function (k) { if (m[k] && !RAW[k]) RAW[k] = m[k]; });
     if (Array.isArray(m.news)) RAW.news = (RAW.news || []).concat(m.news);
     delete RAW.moreLazy; loadData();
   }
@@ -41,6 +41,14 @@
     if (!moreWait) moreWait = fetch(MORE_URL).then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }).then(addMore, function (e) { moreWait = null; throw e; });
     moreWait.then(function () { moreTried = true; if (cb) cb(); }, function () { moreTried = true; if (cb) cb(); });
   }
+  /* 0.48: „Land und Leute“ (culture: Personen, Wahr/Falsch, Zeitleiste, Orte, Höher/Tiefer) kommt aus data-more.json.
+     Alles, was es braucht (Quiz, Duell, Live-Duell, Gesichter-Duell, Memo, Tagesrätsel), wartet hier; fehlt es nach dem Laden, Hinweis + zurück. */
+  function needCulture(cb, back) {
+    if (RAW.culture) return cb();
+    if (moreOpen()) return needMore(function () { needCulture(cb, back); });
+    toast(t('lazy_fail')); if (back && tab !== back) go(back);
+  }
+  var CULT_TABS = { land: 1, duel: 1, face: 1, live: 1 }, CULT_MODES = { daily: 1, whoami: 1, tf: 1, timeline: 1, pin: 1, hl: 1, memo_p: 1, memo_y: 1 };
   function needS3(cb) {
     if (moreOpen()) return needMore(function () { needS3(cb); });
     if (!RAW.unitsLazy) { if (cb) cb(); return; }
@@ -531,6 +539,7 @@
     applyTheme();
     var jw = C.weekKey(today()); if (S.jokerWeek !== jw) { S.jokers = { five0: 3, freeze: 3, hint: 3 }; S.jokerWeek = jw; save(); }
     if (!S.onboarded && !(tab === 'wimport' && WS_IN)) return renderOnboarding();
+    if (CULT_TABS[tab] && !RAW.culture) { var ct = tab; return needCulture(function () { if (tab === ct) render(arg); }, 'home'); }
     if (tab === 'home') return renderHome();
     if (tab === 'city') return renderCity(arg);
     if (tab === 'practice') return renderPractice();
@@ -1378,7 +1387,7 @@
     addXp(first ? 150 : 40); markActive(); save(); toast('+' + (first ? 150 : 40) + ' XP');
   }
   /* ---------- Fehler melden (Vorschlag J): Text + Übungs-Kontext in public.ps_feedback, sonst per Mail ---------- */
-  var APP_VER = '0.47', SITE = 'https://english.arndt-software.de/', FB_MAIL = 'farndt691@gmail.com';
+  var APP_VER = '0.48', SITE = 'https://english.arndt-software.de/', FB_MAIL = 'farndt691@gmail.com';
   function reportHtml(id) {
     return '<details class="report" id="' + id + '"><summary class="small">⚑ ' + esc(t('rep')) + '</summary><div class="stack" style="margin-top:8px">' +
       '<p class="small muted">' + esc(t('rep_pick')) + '</p><div class="seg">' + ['rep_c1', 'rep_c2', 'rep_c3', 'rep_c4', 'rep_c5'].map(function (k) { return '<button type="button" class="chip" data-rc="' + k + '" aria-pressed="false">' + esc(t(k)) + '</button>'; }).join('') + '</div>' +
@@ -2314,7 +2323,7 @@
       if (!h) return toast(t('hw_bad'));
       SCH.hw = h; startMode('shw');
     };
-    document.getElementById('sc-week').onclick = function () { var pl = C.duelPlan(RAW, C.weekChallengeCode(today(), g, schPlan())); if (!pl) return toast(t('d2_bad')); duelCodeDraft = pl.code; duelGrade = g; duelSek = schPlan(); tab = 'duel'; renderDuelReady(pl); };
+    document.getElementById('sc-week').onclick = function () { if (!RAW.culture) return needCulture(function () { document.getElementById('sc-week') && document.getElementById('sc-week').click(); }); var pl = C.duelPlan(RAW, C.weekChallengeCode(today(), g, schPlan())); if (!pl) return toast(t('d2_bad')); duelCodeDraft = pl.code; duelGrade = g; duelSek = schPlan(); tab = 'duel'; renderDuelReady(pl); };
     document.getElementById('sc-face').onclick = function () { faceSrc = 'school'; go('face'); };
     document.getElementById('sc-board').onclick = function () { renderBoard(C.weekChallengeCode(today(), g, schPlan()), function () { go('school'); }); };
     document.getElementById('sc-live').onclick = function () { S.liveSrc = 'school'; go('live'); };
@@ -2687,6 +2696,7 @@
 
   var lastMode = null;
   function startMode(mode, ui) {
+    if (CULT_MODES[mode] && !RAW.culture) return needCulture(function () { startMode(mode, ui); });
     lastMode = { m: mode, ui: ui };
     var n = S.len, u = ui != null ? U[ui] : null, list = ui != null ? wordsOf(ui) : null, pool = poolOpen(), qs;
     if (pool.length < 8) pool = pool.concat(wordsOf(Math.min(1, U.length - 1)));

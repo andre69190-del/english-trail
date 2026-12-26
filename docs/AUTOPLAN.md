@@ -46,7 +46,10 @@ Neue Ideen kommen unten in „Ideen-Speicher“, nicht mitten in die Liste.
 - ✅ 28.11.2026 (0.45) **Extra: 6 weitere Lesetexte** (jetzt 4 je Klasse 5–10).
 - ✅ 28.11.2026 (0.46) **23. Lesen belohnen** – umgesetzt: 1 Feder je Lesetext/Buchkapitel mit ≥ 75 % (zusätzlich), Hinweis-Toast, Eltern-Bereich + Wochenbericht zeigen gelesene Texte. Ursprünglich: Lesetexte zählen für den Raben (z. B. 1 Feder je neu gelesenem Text mit ≥ 75 %) und erscheinen im Eltern-Bereich („gelesene Texte“). Nur hinzufügen, bestehende Federn nicht verändern.
 - ✅ 28.11.2026 (0.47) **24. Hörverstehen mit Lesetexten** – umgesetzt: Schalter „Nur hören“ im Lesetext, Text verdeckt bis zum Prüfen, Abspiel-Zähler. Später möglich: Hörverstehen auch in der Probe-Arbeit. Ursprünglich: Modus „Nur hören“: Text wird vorgelesen, ohne ihn zu zeigen, dann die Fragen (Hörverstehen wie in der Klassenarbeit).
-- ⬜ **22. Größe weiter senken (bei Bedarf)** – `culture` (26 KB) nach data-more.json, mit Warte-Schutz an allen Stellen (Quiz, Duell-Codes).
+- ✅ 26.12.2026 (0.48) **22. Größe weiter senken** – `culture` (26 KB) liegt jetzt in data-more.json; `needCulture` wartet in Land und Leute, Duell, Live-Duell, Gesichter-Duell, Quiz (Wer bin ich, Wahr/Falsch, Zeitleiste, Karte, Höher/Tiefer, Memo, Tagesrätsel) und Wochen-Challenge. index.html 778 → 753 KB.
+- ⬜ **25. Hörverstehen in der Probe-Arbeit** – 1–2 Fragen zu einem vorgelesenen Lesetext (Text verdeckt, Knopf „Anhören“, max. 3×), nicht bei Hausaufgaben-Codes. Wie in der echten Klassenarbeit.
+- ⬜ **26. Mediation Deutsch → Englisch (Kl. 7–10 + Oberstufe)** – eigene kurze deutsche Texte (Flyer, Schild, Zeitungsnotiz) mit Situation („Erkläre deiner Gastschwester …“), Musterlösung + Checkliste (Adressat, nur Wichtiges, eigene Worte). Im Schulbereich als Karte, nachgeladen über data-more.json.
+- ⬜ **27. Mehr Abi-Lesetexte** – 4 weitere eigene Sachtexte/Auszüge für Kl. 12–13 (z. B. Digitalisierung, Großbritannien nach dem Brexit, Indien, Utopie/Dystopie) mit Fragen und Operator-Aufgaben.
 
 ## Erledigt
 - ✅ 06.11.2026 (0.12): Schul-Einrichtung vereinfacht (BW/Gymnasium eingeklappt), Startcheck „Wie fit bin ich?“, Buch/Klasse wechseln mit Warnung + Bestätigung, Unit-Auswahl als Knöpfe (Welcome, Unit 1–6, Extra).
