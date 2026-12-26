@@ -282,6 +282,8 @@ NEWS = [
 ]
 
 NEWS_ALL = [
+  ('0.50', '2026-12-26', ['Neu im Schulbereich ab Klasse 7: Sprachmittlung! Du bekommst einen deutschen Text – ein Schild, einen Flyer, eine Nachricht – und erklärst ihn auf Englisch jemandem, der kein Deutsch kann. Danach vergleichst du mit einer Musterlösung und hakst ab, was du schon drin hattest.']),
+  ('0.49', '2026-12-26', ['Die Probe-Klassenarbeit hat jetzt auch ein Hörverstehen: Ein kurzer englischer Text wird vorgelesen, du siehst ihn nicht und darfst ihn höchstens zweimal anhören – genau wie in der echten Klassenarbeit. Dazu gibt es zwei Fragen.']),
   ('0.48', '2026-12-26', ['Die App ist wieder ein Stück kleiner und startet schneller: „Land und Leute“ wird jetzt im Hintergrund nachgeladen. Du merkst davon nichts – alles funktioniert wie vorher, auch offline.']),
   ('0.47', '2026-11-28', ['Neu bei den Lesetexten: „Nur hören“. Der Text bleibt verdeckt, du hörst ihn dir an und beantwortest die Fragen – Training fürs Hörverstehen in der Klassenarbeit. Danach kannst du alles nachlesen.']),
   ('0.46', '2026-11-28', ['Lesen lohnt sich jetzt doppelt: Für jeden Lesetext und jedes Buchkapitel mit mindestens 75 % bekommt dein Rabe eine Feder.', 'Im Eltern-Bereich und im Wochenbericht steht jetzt auch, wie viele Texte du schon gelesen hast.']),
@@ -344,6 +346,7 @@ GUIDE = {
     ['Stoff deiner Klasse', 'Wortschatz-Pakete und Grammatik passend zum Bildungsplan.'],
     ['Startcheck', 'Wie fit bist du für deine Klasse? Danach weißt du, was du wiederholen solltest.'],
     ['Lesetexte', 'Kurze englische Geschichten und Berichte für deine Klasse – vorlesen lassen, übersetzen, Fragen beantworten.'],
+    ['Sprachmittlung (ab Klasse 7)', 'Einen deutschen Text auf Englisch weitergeben – erst selbst schreiben, dann mit der Musterlösung vergleichen und abhaken.'],
     ['Deine Buch-Vokabeln', 'Trag die Wörter aus deinem Englischbuch mit Unit ein – auch als ganze Liste.'],
     ['Vokabeln per Foto', 'Vokabelseite fotografieren, Wörter prüfen, fertig – kein Abtippen mehr.'],
     ['Probe-Klassenarbeit', 'Grammatik, Vokabeln, Hören, Lesen, Sprachmittlung – mit Note.'],

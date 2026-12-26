@@ -535,6 +535,21 @@ with sync_playwright() as p:
     (ok if isinstance(srv, int) and 0 <= srv <= 100 else bad)('Lesetext: Ergebnis gespeichert (%s %%)' % srv)
     sp.click('#sr-done'); sp.wait_for_selector('#sc-read')
     (ok if sp.locator('#sc-read [data-sr="l7a"] .badge.num').count() == 1 else bad)('Lesetext: Ergebnis in der Liste')
+    # 0.50: Sprachmittlung Deutsch → Englisch (Kl. 7: m7a, m7b), Musterlösung erst auf Knopfdruck, Selbstkontrolle → S.med
+    mdc = sp.eval_on_selector_all('#sc-med > .list [data-md]', 'b => b.map(x => x.getAttribute("data-md"))')
+    (ok if set(mdc) == {'m7a', 'm7b'} and sp.locator('#sc-med details').count() == 0 else bad)('Sprachmittlung: 2 Aufgaben für Klasse 7 (%s)' % mdc)
+    sp.click('#sc-med [data-md="m7a"]'); sp.wait_for_selector('#md-txt')
+    (ok if sp.locator('#md-src p').count() >= 4 and sp.locator('#md-model').count() == 0 else bad)('Sprachmittlung: deutscher Text sichtbar, Musterlösung noch verdeckt')
+    sp.fill('#md-txt', 'The diving pool is closed until Friday. The slide is only open at the weekend. You need a swimming cap.')
+    (ok if '20 Wörter' in sp.inner_text('#md-nw') else bad)('Sprachmittlung: Wörter werden gezählt (%s)' % sp.inner_text('#md-nw'))
+    sp.click('#md-show'); sp.wait_for_selector('#md-model')
+    (ok if 'diving pool' in sp.inner_text('#md-model') and sp.locator('[data-mk]').count() == 4 and 'swimming cap' in sp.input_value('#md-txt') else bad)('Sprachmittlung: Musterlösung + 4 Inhaltspunkte, eigener Text bleibt')
+    for i in (0, 1, 3): sp.check('[data-mk="%d"]' % i)
+    sp.click('#md-rate'); sp.wait_for_selector('#md-res')
+    (ok if sp.evaluate("() => (window.PSApp.state().med || {}).m7a") == 75 else bad)('Sprachmittlung: Ergebnis 75 %% gespeichert (%s)' % sp.evaluate("() => (window.PSApp.state().med || {}).m7a"))
+    sp.click('#md-done'); sp.wait_for_selector('#sc-med')
+    (ok if sp.locator('#sc-med [data-md="m7a"] .badge.num').count() == 1 else bad)('Sprachmittlung: Ergebnis in der Liste')
+    (ok if sp.evaluate("() => window.PSApp.raw().smed && !document.documentElement.outerHTML.includes('Sprungbecken bis Freitag')") else bad)('Sprachmittlung: Aufgaben aus data-more.json (nicht in index.html)')
     # 0.46: Lesen belohnen – Text mit allen richtigen Antworten bringt 1 Feder, Eltern-Bereich zeigt gelesene Texte
     rvf = lambda: int(re.search(r'🪶\s*(-?\d+)', sp.inner_text('main')).group(1)) - sp.evaluate("() => Math.floor((window.PSApp.state().xp || 0) / 50)")   # ohne XP-Federn
     sp.evaluate("() => window.PSApp.go('album')"); sp.wait_for_selector('[data-rvopen]'); f_before = rvf()
@@ -645,6 +660,9 @@ with sync_playwright() as p:
     # 0.42: Leseverstehen mit Lesetext der Klasse (Text über der Frage), 20 Fragen bleiben
     rx = sp.evaluate("() => { const g = window.PSApp.game(); const r = g.qs.filter(q => q.passage); return { n: g.qs.length, r: r.length, lines: r.length ? r[0].passage.length : 0 }; }")
     (ok if rx['r'] == 2 and rx['lines'] >= 6 and rx['n'] == 20 else bad)('Probe-Arbeit: 2 Fragen zu einem Lesetext (%s)' % rx)
+    # 0.49: Hörverstehen – 2 Fragen zu einem anderen, verdeckten Text; gemeinsamer Zähler, höchstens 2× anhören
+    ex = sp.evaluate("() => { const g = window.PSApp.game(); const e = g.qs.filter(q => q.ear), r = g.qs.filter(q => q.passage); return { e: e.length, same: e.length === 2 && e[0].ear === e[1].ear, other: !!(e.length && r.length && e[0].srId !== r[0].srId), noText: e.every(q => !q.passage) }; }")
+    (ok if ex['e'] == 2 and ex['same'] and ex['other'] and ex['noText'] else bad)('Probe-Arbeit: 2 Hörverstehen-Fragen zu einem anderen Text, Text verdeckt (%s)' % ex)
     sp.evaluate("() => window.PSApp.go('school')"); sp.wait_for_selector('#sc-exam'); sp.click('#sc-exam'); sp.wait_for_selector('.game')
     seen = False
     for _ in range(250):
@@ -659,6 +677,25 @@ with sync_playwright() as p:
             continue
         sp.wait_for_timeout(100)
     (ok if seen and sp.evaluate("() => document.querySelector('.passage').scrollWidth <= document.querySelector('.passage').clientWidth + 1") else bad)('Probe-Arbeit: Lesetext wird über der Frage angezeigt')
+    sp.evaluate("() => window.PSApp.go('school')"); sp.wait_for_selector('#sc-exam'); sp.click('#sc-exam'); sp.wait_for_selector('.game')
+    seen = False
+    for _ in range(250):
+        if sp.locator('#ear-play').count(): seen = True; break
+        if sp.locator('.result').count(): break
+        if sp.locator('#nx').count() and sp.locator('#nx').is_visible(): sp.click('#nx'); continue
+        if sp.locator('.opt:not([disabled])').count(): sp.locator('.opt:not([disabled])').first.click(); continue
+        if sp.locator('#ans:not([disabled])').count(): sp.fill('#ans', 'xyz'); sp.click('#tf button.primary'); continue
+        if sp.locator('[data-in]:not(.used)').count():
+            sp.locator('[data-in]:not(.used)').first.click()
+            if sp.locator('#chk:not([disabled])').count(): sp.click('#chk')
+            continue
+        sp.wait_for_timeout(100)
+    ear_ok = seen and sp.locator('.passage').count() == 0
+    if seen:
+        for _ in range(3):
+            if sp.locator('#ear-play:not([disabled])').count(): sp.click('#ear-play')
+        ear_ok = ear_ok and sp.locator('#ear-play[disabled]').count() == 1 and '2 von 2' in sp.inner_text('#ear-n')
+    (ok if ear_ok else bad)('Probe-Arbeit: Hörverstehen ohne Text, Anhören höchstens 2×')
     sp.evaluate("() => window.PSApp.go('school')"); sp.wait_for_selector('[data-sw]')
     sp.locator('[data-sw]').first.click(); sp.wait_for_selector('#wr-txt')
     sp.fill('#wr-txt', 'I have a lot of friends. My best friend is Ben and he is funny. We often argue, but we make up fast. A good friend is someone who listens. I trust my friends because they help me.')
@@ -721,6 +758,8 @@ with sync_playwright() as p:
     # 0.43: Abi-Lesetexte (Kl. 11 + 12) mit Abi-Aufgaben (Operatoren)
     cur = op.eval_on_selector_all('#sc-read > .list [data-sr]', 'b => b.map(x => x.getAttribute("data-sr"))')
     (ok if set(cur) == {'l11a', 'l11b', 'l12a', 'l12b'} else bad)('Oberstufe: 4 Abi-Lesetexte (%s)' % cur)
+    mdc = op.eval_on_selector_all('#sc-med > .list [data-md]', 'b => b.map(x => x.getAttribute("data-md"))')
+    (ok if set(mdc) == {'m10a', 'm10b', 'm11a', 'm12a'} and op.locator('#sc-med details [data-md]').count() == 6 else bad)('Oberstufe: Sprachmittlung Kl. 10–12, frühere eingeklappt (%s)' % mdc)
     op.click('#sc-read [data-sr="l12a"]'); op.wait_for_selector('#sr-task')
     (ok if 'Summarise' in op.inner_text('#sr-task') and op.locator('.rd-q').count() == 4 else bad)('Abi-Lesetext: Fragen + Abi-Aufgaben mit Operatoren')
     op.evaluate("() => window.PSApp.go('school')"); op.wait_for_selector('#sc-week')

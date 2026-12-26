@@ -442,6 +442,15 @@ test('3.3 Zusammenführen: Buchkapitel und B1-Probeprüfung gehen nicht verloren
   assert.equal(m.exam.n, 3); assert.equal(m.exam.best, 72); assert.equal(m.exam.passed, '2026-10-20'); assert.equal(m.exam.last.tot, 55);
 });
 
+test('0.50 Zusammenführen: Sprachmittlung (med) – bestes Ergebnis je Aufgabe bleibt', () => {
+  const a = { app: 'english-trail', xp: 1, cards: {}, ts: 2, med: { m7a: 50 } };
+  const b = { app: 'english-trail', xp: 1, cards: {}, ts: 1, med: { m7a: 75, m8a: 40 } };
+  const m = C.mergeSave(a, b);
+  assert.equal(m.med.m7a, 75); assert.equal(m.med.m8a, 40);
+  const c = C.mergeSave({ app: 'english-trail', xp: 1, cards: {}, ts: 3 }, b);
+  assert.equal(c.med.m7a, 75);
+});
+
 test('Schulmodus: Notentendenz der Probe-Klassenarbeit', () => {
   assert.equal(C.schoolMark(100), 'Tendenz Note 1');
   assert.equal(C.schoolMark(81), 'Tendenz Note 2');

@@ -35342,6 +35342,20 @@
  ],
  "news": [
   {
+   "v": "0.50",
+   "date": "2026-12-26",
+   "de": [
+    "Neu im Schulbereich ab Klasse 7: Sprachmittlung! Du bekommst einen deutschen Text – ein Schild, einen Flyer, eine Nachricht – und erklärst ihn auf Englisch jemandem, der kein Deutsch kann. Danach vergleichst du mit einer Musterlösung und hakst ab, was du schon drin hattest."
+   ]
+  },
+  {
+   "v": "0.49",
+   "date": "2026-12-26",
+   "de": [
+    "Die Probe-Klassenarbeit hat jetzt auch ein Hörverstehen: Ein kurzer englischer Text wird vorgelesen, du siehst ihn nicht und darfst ihn höchstens zweimal anhören – genau wie in der echten Klassenarbeit. Dazu gibt es zwei Fragen."
+   ]
+  },
+  {
    "v": "0.48",
    "date": "2026-12-26",
    "de": [
@@ -37199,6 +37213,10 @@
      [
       "Lesetexte",
       "Kurze englische Geschichten und Berichte für deine Klasse – vorlesen lassen, übersetzen, Fragen beantworten."
+     ],
+     [
+      "Sprachmittlung (ab Klasse 7)",
+      "Einen deutschen Text auf Englisch weitergeben – erst selbst schreiben, dann mit der Musterlösung vergleichen und abhaken."
      ],
      [
       "Deine Buch-Vokabeln",
@@ -41141,5 +41159,334 @@
     }
    ]
   }
- ]
+ ],
+ "smed": {
+  "tasks": [
+   {
+    "id": "m7a",
+    "k": 7,
+    "t": [
+     "Das Schwimmbad-Schild",
+     "Das Schwimmbad-Schild"
+    ],
+    "sit": [
+     "Deine Austauschpartnerin Chloe aus Bristol will mit dir ins Hallenbad. Am Eingang hängt ein Schild.",
+     "Deine Austauschpartnerin Chloe aus Bristol will mit dir ins Hallenbad. Am Eingang hängt ein Schild."
+    ],
+    "src": [
+     "Liebe Badegäste!",
+     "Wegen Reparaturarbeiten bleibt das Sprungbecken bis Freitag geschlossen.",
+     "Die Rutsche ist nur am Wochenende geöffnet.",
+     "Kinder unter 10 Jahren dürfen nur mit einem Erwachsenen ins Bad.",
+     "Bitte vergesst eure Badekappe nicht – ohne Kappe kein Eintritt!"
+    ],
+    "task": [
+     "Erkläre Chloe in einer kurzen Nachricht auf Englisch, was auf dem Schild steht.",
+     "Erkläre Chloe in einer kurzen Nachricht auf Englisch, was auf dem Schild steht."
+    ],
+    "model": "The diving pool is closed until Friday because they are repairing it. The slide is only open at the weekend. Children under ten can only come in with an adult. And we need a swimming cap – without a cap we can’t go in!",
+    "keys": [
+     "diving pool closed until Friday",
+     "slide only at the weekend",
+     "children under 10 only with an adult",
+     "swimming cap needed"
+    ]
+   },
+   {
+    "id": "m7b",
+    "k": 7,
+    "t": [
+     "Die Ansage im Bus",
+     "Die Ansage im Bus"
+    ],
+    "sit": [
+     "Du sitzt mit deinem Gast Noah aus Toronto im Bus. Der Fahrer macht eine Durchsage auf Deutsch.",
+     "Du sitzt mit deinem Gast Noah aus Toronto im Bus. Der Fahrer macht eine Durchsage auf Deutsch."
+    ],
+    "src": [
+     "„Achtung, liebe Fahrgäste: Wegen einer Baustelle fahren wir heute nicht über den Marktplatz.",
+     "Fahrgäste zum Bahnhof steigen bitte an der nächsten Haltestelle aus und nehmen die Linie 5.",
+     "Die Fahrt dauert dadurch etwa zehn Minuten länger. Wir bitten um Entschuldigung.“"
+    ],
+    "task": [
+     "Erkläre Noah auf Englisch, was der Fahrer gesagt hat und was ihr jetzt tun müsst – ihr wollt zum Bahnhof.",
+     "Erkläre Noah auf Englisch, was der Fahrer gesagt hat und was ihr jetzt tun müsst – ihr wollt zum Bahnhof."
+    ],
+    "model": "Because of roadworks the bus doesn’t go past the market square today. We want to go to the station, so we have to get off at the next stop and take bus number 5. It will take about ten minutes longer.",
+    "keys": [
+     "roadworks – bus doesn’t go via market square",
+     "get off at the next stop",
+     "take line / bus 5",
+     "about 10 minutes longer"
+    ]
+   },
+   {
+    "id": "m8a",
+    "k": 8,
+    "t": [
+     "Der Flyer vom Jugendhaus",
+     "Der Flyer vom Jugendhaus"
+    ],
+    "sit": [
+     "Eure Gastschülerin Ava aus Edinburgh sucht etwas für den Nachmittag. Du findest einen Flyer.",
+     "Eure Gastschülerin Ava aus Edinburgh sucht etwas für den Nachmittag. Du findest einen Flyer."
+    ],
+    "src": [
+     "Ferienprogramm im Jugendhaus „Insel“",
+     "Montag bis Donnerstag, 14–18 Uhr: Graffiti-Workshop mit einem echten Künstler.",
+     "Mitmachen können alle zwischen 12 und 17 Jahren, Material ist kostenlos.",
+     "Bitte alte Kleidung mitbringen – die Farbe geht nicht mehr raus!",
+     "Anmeldung bis Samstag per E-Mail; nur 15 Plätze."
+    ],
+    "task": [
+     "Schreib Ava eine kurze Nachricht auf Englisch mit den wichtigsten Infos. Sie ist 14.",
+     "Schreib Ava eine kurze Nachricht auf Englisch mit den wichtigsten Infos. Sie ist 14."
+    ],
+    "model": "Hi Ava, there’s a graffiti workshop with a real artist at the youth centre – Monday to Thursday from 2 to 6 pm. It’s for people aged 12 to 17, so you can join, and the materials are free. Wear old clothes, because the paint doesn’t come out! You have to sign up by email before Saturday – there are only 15 places.",
+    "keys": [
+     "graffiti workshop with an artist",
+     "Mon–Thu, 2–6 pm",
+     "ages 12–17, free materials",
+     "wear old clothes",
+     "sign up by email by Saturday, only 15 places"
+    ]
+   },
+   {
+    "id": "m8b",
+    "k": 8,
+    "t": [
+     "Die Nachricht vom Trainer",
+     "Die Nachricht vom Trainer"
+    ],
+    "sit": [
+     "Dein Freund Ethan aus Dublin trainiert diese Woche bei deinem Fußballverein mit. Der Trainer schickt eine Nachricht in die Gruppe.",
+     "Dein Freund Ethan aus Dublin trainiert diese Woche bei deinem Fußballverein mit. Der Trainer schickt eine Nachricht in die Gruppe."
+    ],
+    "src": [
+     "Hallo zusammen! Das Training am Mittwoch fällt aus, weil der Platz unter Wasser steht.",
+     "Stattdessen treffen wir uns am Donnerstag um 17:30 Uhr in der Sporthalle der Realschule.",
+     "Bringt Hallenschuhe mit – mit Stollenschuhen dürft ihr nicht rein.",
+     "Am Samstag ist das Spiel gegen Weilheim. Treffpunkt 9 Uhr am Vereinsheim, wer kann fahren?"
+    ],
+    "task": [
+     "Erkläre Ethan auf Englisch, was in der Nachricht steht. Du musst nicht jedes Wort übersetzen.",
+     "Erkläre Ethan auf Englisch, was in der Nachricht steht. Du musst nicht jedes Wort übersetzen."
+    ],
+    "model": "Wednesday’s training is cancelled because the pitch is flooded. Instead we’re meeting on Thursday at 5.30 in the sports hall of the Realschule – you need indoor shoes, football boots aren’t allowed. On Saturday we’re playing against Weilheim; we meet at the clubhouse at 9. The coach is asking who can drive.",
+    "keys": [
+     "Wednesday cancelled – pitch flooded",
+     "Thursday 5.30 pm, sports hall",
+     "indoor shoes, no football boots",
+     "Saturday match, meet 9 am at the clubhouse",
+     "coach asks who can drive"
+    ]
+   },
+   {
+    "id": "m9a",
+    "k": 9,
+    "t": [
+     "Die Hausordnung in der Jugendherberge",
+     "Die Hausordnung in der Jugendherberge"
+    ],
+    "sit": [
+     "Deine Klasse ist mit einer Partnerklasse aus Cardiff in einer Jugendherberge. Die Hausordnung gibt es nur auf Deutsch.",
+     "Deine Klasse ist mit einer Partnerklasse aus Cardiff in einer Jugendherberge. Die Hausordnung gibt es nur auf Deutsch."
+    ],
+    "src": [
+     "Nachtruhe ist von 22 Uhr bis 7 Uhr. Bitte nehmt Rücksicht auf andere Gäste.",
+     "Frühstück gibt es von 7:30 bis 9 Uhr im Speisesaal; Lunchpakete müssen am Vortag bestellt werden.",
+     "In den Zimmern darf nicht gegessen werden.",
+     "Bettwäsche bitte am Abreisetag selbst abziehen und an der Rezeption abgeben.",
+     "Bei Feueralarm: Zimmer sofort verlassen und zum Sammelplatz am Parkplatz gehen."
+    ],
+    "task": [
+     "Fasse für die walisischen Schülerinnen und Schüler die Regeln auf Englisch zusammen (als Liste oder kurze Mail).",
+     "Fasse für die walisischen Schülerinnen und Schüler die Regeln auf Englisch zusammen (als Liste oder kurze Mail)."
+    ],
+    "model": "Here are the most important rules: Quiet time is from 10 pm to 7 am, so please don’t be loud. Breakfast is from 7.30 to 9 in the dining room. If you want a packed lunch, you have to order it the day before. You aren’t allowed to eat in the rooms. On the last day you have to take off your bed sheets yourself and bring them to reception. If there is a fire alarm, leave your room immediately and go to the meeting point in the car park.",
+    "keys": [
+     "quiet time 10 pm – 7 am",
+     "breakfast 7.30–9, packed lunch order the day before",
+     "no eating in the rooms",
+     "strip beds on the last day, sheets to reception",
+     "fire alarm: leave at once, meeting point car park"
+    ]
+   },
+   {
+    "id": "m9b",
+    "k": 9,
+    "t": [
+     "Der Zeitungsartikel über das Handyverbot",
+     "Der Zeitungsartikel über das Handyverbot"
+    ],
+    "sit": [
+     "Deine Brieffreundin Maya aus Leeds fragt, wie Schulen in Deutschland mit Handys umgehen. In der Lokalzeitung steht ein Artikel.",
+     "Deine Brieffreundin Maya aus Leeds fragt, wie Schulen in Deutschland mit Handys umgehen. In der Lokalzeitung steht ein Artikel."
+    ],
+    "src": [
+     "Ab dem neuen Schuljahr gilt am Hölderlin-Gymnasium ein Handyverbot in den Pausen.",
+     "Die Schülerinnen und Schüler müssen ihre Handys morgens in Fächer im Klassenzimmer legen.",
+     "Im Unterricht dürfen sie die Geräte nur benutzen, wenn die Lehrkraft es erlaubt.",
+     "Die Schulleiterin sagt, die Kinder sollen sich in den Pausen wieder mehr bewegen und miteinander reden.",
+     "Viele Eltern finden die Regel gut, einige Schüler meinen aber, sie seien alt genug, selbst zu entscheiden."
+    ],
+    "task": [
+     "Erkläre Maya in einer E-Mail auf Englisch, was die neue Regel ist, warum es sie gibt und wie die Leute sie finden.",
+     "Erkläre Maya in einer E-Mail auf Englisch, was die neue Regel ist, warum es sie gibt und wie die Leute sie finden."
+    ],
+    "model": "At one grammar school near us, students aren’t allowed to use their phones during breaks from next school year. In the morning they have to put their phones into boxes in the classroom, and in lessons they can only use them if the teacher says so. The head teacher wants the kids to move more and talk to each other in the breaks. Lots of parents like the rule, but some students think they are old enough to decide for themselves.",
+    "keys": [
+     "no phones in breaks (new school year)",
+     "phones in boxes/compartments in the morning",
+     "in class only with the teacher’s permission",
+     "reason: more exercise and talking",
+     "parents like it, some students disagree"
+    ]
+   },
+   {
+    "id": "m10a",
+    "k": 10,
+    "t": [
+     "Das Praktikum im Krankenhaus",
+     "Das Praktikum im Krankenhaus"
+    ],
+    "sit": [
+     "Du machst ein Praktikum im Krankenhaus. Ein englischer Vater wartet mit seinem Sohn in der Notaufnahme und versteht den Aushang nicht.",
+     "Du machst ein Praktikum im Krankenhaus. Ein englischer Vater wartet mit seinem Sohn in der Notaufnahme und versteht den Aushang nicht."
+    ],
+    "src": [
+     "Hinweis für Patientinnen und Patienten der Notaufnahme:",
+     "Wir behandeln nicht in der Reihenfolge der Ankunft, sondern nach Dringlichkeit.",
+     "Die Wartezeit kann daher mehrere Stunden betragen.",
+     "Bitte informieren Sie sofort das Personal, wenn sich der Zustand verschlechtert.",
+     "Bei leichten Beschwerden außerhalb der Sprechzeiten erreichen Sie den ärztlichen Bereitschaftsdienst unter 116 117."
+    ],
+    "task": [
+     "Erkläre dem Vater höflich auf Englisch das Wichtigste aus dem Aushang.",
+     "Erkläre dem Vater höflich auf Englisch das Wichtigste aus dem Aushang."
+    ],
+    "model": "Excuse me, I can explain the notice for you. Patients here aren’t treated in the order they arrive, but by how urgent their problem is. So unfortunately the waiting time can be several hours. If your son feels worse, please tell the staff immediately. For minor problems outside normal surgery hours you can also call the on-call doctors’ service on 116 117.",
+    "keys": [
+     "polite opening",
+     "treated by urgency, not arrival",
+     "waiting time can be several hours",
+     "tell staff at once if he gets worse",
+     "minor problems: call 116 117"
+    ]
+   },
+   {
+    "id": "m10b",
+    "k": 10,
+    "t": [
+     "Die Umfrage zum Klimaschutz",
+     "Die Umfrage zum Klimaschutz"
+    ],
+    "sit": [
+     "Deine Schule nimmt an einem europäischen Projekt teil. Die Partnerschule in Malta möchte wissen, was eure Umfrage ergeben hat.",
+     "Deine Schule nimmt an einem europäischen Projekt teil. Die Partnerschule in Malta möchte wissen, was eure Umfrage ergeben hat."
+    ],
+    "src": [
+     "An unserer Umfrage haben 420 Schülerinnen und Schüler teilgenommen.",
+     "Drei Viertel finden Klimaschutz wichtig, aber nur ein Drittel kommt mit dem Fahrrad oder zu Fuß zur Schule.",
+     "Als größtes Hindernis nennen viele den fehlenden Radweg an der Bundesstraße.",
+     "Fast alle wünschen sich mehr vegetarische Gerichte in der Mensa.",
+     "Die SMV will die Ergebnisse jetzt dem Gemeinderat vorstellen."
+    ],
+    "task": [
+     "Fasse die Ergebnisse für die Partnerschule in einem kurzen Bericht auf Englisch zusammen. Erkläre „SMV“ und „Gemeinderat“.",
+     "Fasse die Ergebnisse für die Partnerschule in einem kurzen Bericht auf Englisch zusammen. Erkläre „SMV“ und „Gemeinderat“."
+    ],
+    "model": "420 students took part in our survey. Three quarters think climate protection is important, but only one third cycle or walk to school. Many say the biggest problem is that there is no cycle path along the main road. Almost everyone would like more vegetarian meals in the canteen. Our student council (the elected student representatives) now wants to present the results to the town council, which makes decisions for our town.",
+    "keys": [
+     "420 students",
+     "3/4 think it’s important, only 1/3 cycle or walk",
+     "main obstacle: no cycle path on the main road",
+     "more vegetarian food wanted",
+     "student council → town council (both explained)"
+    ]
+   },
+   {
+    "id": "m11a",
+    "k": 11,
+    "t": [
+     "Kommentar: Pflicht-Dienstjahr",
+     "Kommentar: Pflicht-Dienstjahr"
+    ],
+    "sit": [
+     "In einem internationalen Online-Forum diskutieren Jugendliche über Freiwilligendienste. Du willst eine deutsche Position vorstellen.",
+     "In einem internationalen Online-Forum diskutieren Jugendliche über Freiwilligendienste. Du willst eine deutsche Position vorstellen."
+    ],
+    "src": [
+     "In Deutschland wird erneut über ein verpflichtendes Gesellschaftsjahr für alle Schulabgänger diskutiert.",
+     "Befürworter argumentieren, junge Menschen lernten so Verantwortung und kämen mit Menschen aus anderen Milieus in Kontakt.",
+     "Zudem könnten Pflegeheime und Rettungsdienste dringend benötigte Unterstützung erhalten.",
+     "Kritiker halten dagegen, ein Pflichtdienst greife zu stark in die Lebensplanung ein und sei mit Zwangsarbeit vergleichbar.",
+     "Außerdem dürfe der Personalmangel in sozialen Berufen nicht auf Kosten junger Menschen gelöst werden."
+    ],
+    "task": [
+     "Stell die Debatte für das Forum auf Englisch dar (ca. 120 Wörter). Gib beide Seiten neutral wieder.",
+     "Stell die Debatte für das Forum auf Englisch dar (ca. 120 Wörter). Gib beide Seiten neutral wieder."
+    ],
+    "model": "In Germany there is a renewed debate about a compulsory year of community service for all school leavers. Supporters argue that young people would learn to take responsibility and meet people from different social backgrounds. In addition, care homes and emergency services would get the support they urgently need. Critics, however, say that compulsory service would interfere too much with young people’s plans for their lives and could even be compared to forced labour. They also argue that the shortage of staff in social professions should not be solved at the expense of the younger generation.",
+    "keys": [
+     "debate: compulsory community year for school leavers",
+     "pro: responsibility, meeting other social groups",
+     "pro: help for care homes / emergency services",
+     "contra: interferes with life plans, like forced labour",
+     "contra: staff shortage not young people’s job",
+     "neutral tone, linking words (however, in addition)"
+    ]
+   },
+   {
+    "id": "m12a",
+    "k": 12,
+    "t": [
+     "Bericht: Kohleausstieg in der Lausitz",
+     "Bericht: Kohleausstieg in der Lausitz"
+    ],
+    "sit": [
+     "Für ein Schulprojekt mit einer Partnerschule in Wales (ehemalige Kohleregion) sollst du einen deutschen Bericht vermitteln.",
+     "Für ein Schulprojekt mit einer Partnerschule in Wales (ehemalige Kohleregion) sollst du einen deutschen Bericht vermitteln."
+    ],
+    "src": [
+     "Die Lausitz steht vor einem tiefen Strukturwandel: Bis spätestens 2038 sollen dort alle Kohlekraftwerke abgeschaltet werden.",
+     "Rund 8.000 Menschen arbeiten noch direkt in der Braunkohle, viele weitere Arbeitsplätze hängen indirekt davon ab.",
+     "Der Bund stellt Milliarden für neue Forschungsinstitute, Bahnstrecken und Firmenansiedlungen bereit.",
+     "Viele Einheimische sind dennoch skeptisch, weil sie nach der Wende schon einmal erlebt haben, wie ganze Industrien verschwanden.",
+     "Junge Leute ziehen weiterhin in die Großstädte, obwohl die Region mit günstigen Mieten und viel Natur wirbt."
+    ],
+    "task": [
+     "Erkläre den walisischen Schülerinnen und Schülern auf Englisch die Lage in der Lausitz (ca. 120–150 Wörter). Erkläre „nach der Wende“ und ziehe einen Vergleich zu Wales.",
+     "Erkläre den walisischen Schülerinnen und Schülern auf Englisch die Lage in der Lausitz (ca. 120–150 Wörter). Erkläre „nach der Wende“ und ziehe einen Vergleich zu Wales."
+    ],
+    "model": "The Lusatia region in eastern Germany is facing major structural change, because all its coal-fired power stations are to be shut down by 2038 at the latest. About 8,000 people still work directly in lignite mining, and many more jobs depend on it indirectly. The federal government is providing billions of euros for new research institutes, railway lines and companies. However, many locals are sceptical, as they have already seen whole industries disappear after German reunification in 1990. Young people are still moving to the big cities, even though the region advertises cheap rents and beautiful nature. This may sound familiar to you – the South Wales Valleys went through a similar change when the coal mines closed in the 1980s.",
+    "keys": [
+     "all coal plants closed by 2038 – structural change",
+     "≈ 8,000 direct jobs, more indirect",
+     "billions for research, railways, companies",
+     "locals sceptical – reunification (“Wende”) explained",
+     "young people leave despite cheap rents/nature",
+     "comparison with Wales"
+    ]
+   }
+  ],
+  "check": [
+   [
+    "Ich habe die Person direkt angesprochen (z. B. „Hi Chloe“, „Excuse me“).",
+    "Ich habe die Person direkt angesprochen (z. B. „Hi Chloe“, „Excuse me“)."
+   ],
+   [
+    "Ich habe nur das Wichtige weitergegeben – nicht Wort für Wort übersetzt.",
+    "Ich habe nur das Wichtige weitergegeben – nicht Wort für Wort übersetzt."
+   ],
+   [
+    "Ich habe deutsche Begriffe erklärt, die die Person nicht kennt.",
+    "Ich habe deutsche Begriffe erklärt, die die Person nicht kennt."
+   ],
+   [
+    "Ich habe eigene, einfache Worte benutzt, wenn mir ein Wort gefehlt hat.",
+    "Ich habe eigene, einfache Worte benutzt, wenn mir ein Wort gefehlt hat."
+   ]
+  ]
+ }
 }

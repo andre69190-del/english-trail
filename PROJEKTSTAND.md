@@ -459,3 +459,15 @@ Datenmodell (geplant, `src/data.json` → `school`):
 - build.py: `culture` (Personen, Wahr/Falsch, Zeitleiste, Orte, Höher/Tiefer, Fakten) kommt nach `data-more.json`; addMore übernimmt es. index.html 778 → 753 KB (Budget 820 KB).
 - app.js: `needCulture(cb, back)` wartet auf data-more.json; fehlt die Datei: Hinweis `lazy_fail` und zurück zur Startseite statt Absturz. Geschützt: Tabs `land`, `duel`, `face`, `live` (in `render`), Spielmodi daily/whoami/tf/timeline/pin/hl/memo_p/memo_y (in `startMode`), Knopf Wochen-Challenge (`sc-week`). Duell-Pläne (`C.duelPlan`) bleiben unverändert → gleiche Fragen auf allen Handys.
 - Tests: Core 83, UI 287 OK (neu: culture nicht mehr in index.html, langsames Nachladen → Land und Leute + „Wer bin ich?“ öffnen; ohne Datei → Hinweis, Quiz/Duell starten nicht). Kein neuer Datenfluss.
+
+## Release 0.49 (26.12.2026) – Hörverstehen in der Probe-Arbeit (AUTOPLAN 25, Samstagslauf)
+- `srExamQs(g, n, ear, not)`: mit `ear` entsteht eine Frage ohne `passage`, dafür `q.ear = { lines, n }` (ein Objekt für alle Fragen zum selben Text → gemeinsamer Zähler); `not` schließt den Lesetext aus. `startSchoolExam`: 2 Lese- + 2 Hörfragen (nicht bei Hausaufgaben-Codes), Wortschatz-Anteil passt sich an, weiter 20 Fragen.
+- drawQ: Karte `#ear-box` mit „Text anhören“ (`speakSeq`), höchstens `EAR_MAX = 2`×, danach Knopf gesperrt; Zähler „n von 2× gehört“. TX sr_ex_ear, sr_ex_ear_d, sr_ex_ear_n.
+- Tests: Core 83, UI neu: 2 Hörfragen zu anderem Text ohne Text, Knopf nach 2× gesperrt. Kein neues Speicherfeld, kein neuer Datenfluss.
+
+## Release 0.50 (26.12.2026) – Sprachmittlung Deutsch → Englisch (AUTOPLAN 26, Samstagslauf; enthält 0.49)
+- Hinweis: 0.49 wurde nicht einzeln hochgeladen, sondern zusammen mit 0.50 (der Upload von 0.48 lief noch).
+- `content/mittlung.py`: 10 eigene Aufgaben (IDs m7a, m7b, m8a, m8b, m9a, m9b, m10a, m10b, m11a, m12a – nur hinten anhängen) mit Situation, deutschem Text (Schild, Durchsage, Flyer, Trainer-Nachricht, Hausordnung, Zeitungsartikel, Aushang Notaufnahme, Umfrage, Kommentar Pflichtjahr, Bericht Lausitz), Auftrag, Musterlösung und Inhaltspunkten (`keys`); allgemeine Checkliste `CHECK`. merge.py → `D.smed`, build.py → data-more.json.
+- app.js: `mdCard(g)` im Schulbereich ab Kl. 7 (Kl. 5–10: Aufgaben der Klasse und der Klasse davor; Oberstufe: k 10–12; berufliche Schule: 9/10; frühere eingeklappt). Tab `smed` (`renderSMed`): Text + Situation, eigenes Feld mit Wortzähler (nur Sitzung, wird nicht gespeichert), „Musterlösung zeigen“, Punkte abhaken → „Auswerten“: `S.med[id]` = bestes Ergebnis in %, XP 10 + 3 je Punkt beim ersten Mal. Neues Speicherfeld `med: {}` (Standardwert), core `mergeSave` nimmt das Maximum. Prüfmodus: Abschnitt „Mediation (model answers)“. Anleitung + Neuigkeiten ergänzt.
+- Kein neuer Datenfluss: Der eingetippte Text bleibt nur im Browser-Fenster; gespeichert wird nur die Prozentzahl (wie bei Lesetexten).
+- Tests: Core 84 (neu: med zusammenführen), UI neu: Klasse 7 (2 Aufgaben, Musterlösung verdeckt, Wortzähler, 75 % gespeichert, Badge, nicht in index.html), Oberstufe (Kl. 10–12 + 6 frühere).
