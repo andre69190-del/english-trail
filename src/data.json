@@ -35342,6 +35342,13 @@
  ],
  "news": [
   {
+   "v": "0.51",
+   "date": "2026-12-27",
+   "de": [
+    "Neu für die Oberstufe: vier weitere Abi-Lesetexte – „Immer erreichbar?“ (Digitalisierung), Großbritannien nach dem Brexit, Indien und seine Sprachen sowie Utopie und Dystopie (Thomas More, Orwell, Huxley). Jeder Text hat Verständnisfragen und zwei Abi-Aufgaben wie „Outline …“, „Discuss …“ oder „Assess …“."
+   ]
+  },
+  {
    "v": "0.50",
    "date": "2026-12-26",
    "de": [
@@ -41156,6 +41163,550 @@
       "closing all apps"
      ],
      "a": 0
+    }
+   ]
+  },
+  {
+   "id": "l12c",
+   "k": 12,
+   "t": [
+    "Immer erreichbar?",
+    "Immer erreichbar?"
+   ],
+   "lines": [
+    {
+     "pl": "Twenty years ago, most people left their work behind when they went home in the evening.",
+     "tr": [
+      "Vor zwanzig Jahren ließen die meisten Menschen ihre Arbeit hinter sich, wenn sie abends nach Hause gingen.",
+      "Vor zwanzig Jahren ließen die meisten Menschen ihre Arbeit hinter sich, wenn sie abends nach Hause gingen."
+     ]
+    },
+    {
+     "pl": "Today, the smartphone in their pocket means that emails, messages and requests can reach them at any time.",
+     "tr": [
+      "Heute bedeutet das Smartphone in ihrer Tasche, dass E-Mails, Nachrichten und Anfragen sie jederzeit erreichen können.",
+      "Heute bedeutet das Smartphone in ihrer Tasche, dass E-Mails, Nachrichten und Anfragen sie jederzeit erreichen können."
+     ]
+    },
+    {
+     "pl": "Digital tools have made work more flexible: many employees can now work from home and organise their own hours.",
+     "tr": [
+      "Digitale Werkzeuge haben die Arbeit flexibler gemacht: Viele Beschäftigte können jetzt von zu Hause arbeiten und ihre Zeit selbst einteilen.",
+      "Digitale Werkzeuge haben die Arbeit flexibler gemacht: Viele Beschäftigte können jetzt von zu Hause arbeiten und ihre Zeit selbst einteilen."
+     ]
+    },
+    {
+     "pl": "At the same time, the line between working time and free time has become blurred.",
+     "tr": [
+      "Gleichzeitig ist die Grenze zwischen Arbeitszeit und Freizeit verschwommen.",
+      "Gleichzeitig ist die Grenze zwischen Arbeitszeit und Freizeit verschwommen."
+     ]
+    },
+    {
+     "pl": "Studies link constant availability to stress, poor sleep and a feeling of never being really off duty.",
+     "tr": [
+      "Studien bringen ständige Erreichbarkeit mit Stress, schlechtem Schlaf und dem Gefühl in Verbindung, nie wirklich frei zu haben.",
+      "Studien bringen ständige Erreichbarkeit mit Stress, schlechtem Schlaf und dem Gefühl in Verbindung, nie wirklich frei zu haben."
+     ]
+    },
+    {
+     "pl": "In 2017 France introduced a 'right to disconnect', which requires larger companies to agree rules on emails outside working hours.",
+     "tr": [
+      "Frankreich führte 2017 ein „Recht auf Nichterreichbarkeit“ ein, das größere Unternehmen verpflichtet, Regeln für E-Mails außerhalb der Arbeitszeit zu vereinbaren.",
+      "Frankreich führte 2017 ein „Recht auf Nichterreichbarkeit“ ein, das größere Unternehmen verpflichtet, Regeln für E-Mails außerhalb der Arbeitszeit zu vereinbaren."
+     ]
+    },
+    {
+     "pl": "Some firms go further and switch off their email servers at night, while others trust their staff to set their own limits.",
+     "tr": [
+      "Manche Firmen gehen weiter und schalten ihre E-Mail-Server nachts ab, andere vertrauen darauf, dass ihre Mitarbeiter sich selbst Grenzen setzen.",
+      "Manche Firmen gehen weiter und schalten ihre E-Mail-Server nachts ab, andere vertrauen darauf, dass ihre Mitarbeiter sich selbst Grenzen setzen."
+     ]
+    },
+    {
+     "pl": "For school students, the question is just as relevant: should the class chat be silent after eight o'clock?",
+     "tr": [
+      "Für Schülerinnen und Schüler ist die Frage genauso aktuell: Sollte der Klassenchat nach acht Uhr abends stumm sein?",
+      "Für Schülerinnen und Schüler ist die Frage genauso aktuell: Sollte der Klassenchat nach acht Uhr abends stumm sein?"
+     ]
+    }
+   ],
+   "q": [
+    {
+     "q": "What has changed compared with twenty years ago?",
+     "tr": [
+      "Was hat sich im Vergleich zu vor zwanzig Jahren verändert?",
+      "Was hat sich im Vergleich zu vor zwanzig Jahren verändert?"
+     ],
+     "o": [
+      "People can be reached at any time.",
+      "People work fewer hours.",
+      "People no longer use email."
+     ],
+     "a": 0
+    },
+    {
+     "q": "Which advantage of digital tools is mentioned?",
+     "tr": [
+      "Welcher Vorteil digitaler Werkzeuge wird genannt?",
+      "Welcher Vorteil digitaler Werkzeuge wird genannt?"
+     ],
+     "o": [
+      "more flexible work",
+      "higher wages",
+      "fewer meetings"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What do studies link constant availability to?",
+     "tr": [
+      "Womit bringen Studien ständige Erreichbarkeit in Verbindung?",
+      "Womit bringen Studien ständige Erreichbarkeit in Verbindung?"
+     ],
+     "o": [
+      "stress and poor sleep",
+      "better marks at school",
+      "more free time"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What does the French 'right to disconnect' require?",
+     "tr": [
+      "Was verlangt das französische „Recht auf Nichterreichbarkeit“?",
+      "Was verlangt das französische „Recht auf Nichterreichbarkeit“?"
+     ],
+     "o": [
+      "Larger companies must agree rules on emails after work.",
+      "Nobody may send emails at weekends.",
+      "Smartphones are banned at work."
+     ],
+     "a": 0
+    }
+   ],
+   "task": [
+    {
+     "pl": "Outline the advantages and disadvantages of constant digital availability mentioned in the text.",
+     "tr": [
+      "Stelle die im Text genannten Vor- und Nachteile ständiger digitaler Erreichbarkeit dar.",
+      "Stelle die im Text genannten Vor- und Nachteile ständiger digitaler Erreichbarkeit dar."
+     ]
+    },
+    {
+     "pl": "Discuss whether there should be a 'right to disconnect' for students as well as for employees.",
+     "tr": [
+      "Erörtere, ob es ein „Recht auf Nichterreichbarkeit“ auch für Schülerinnen und Schüler geben sollte.",
+      "Erörtere, ob es ein „Recht auf Nichterreichbarkeit“ auch für Schülerinnen und Schüler geben sollte."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l12d",
+   "k": 12,
+   "t": [
+    "Großbritannien nach dem Brexit",
+    "Großbritannien nach dem Brexit"
+   ],
+   "lines": [
+    {
+     "pl": "In June 2016, 52 per cent of voters in the United Kingdom decided that their country should leave the European Union.",
+     "tr": [
+      "Im Juni 2016 entschieden 52 Prozent der Wählerinnen und Wähler im Vereinigten Königreich, dass ihr Land die Europäische Union verlassen soll.",
+      "Im Juni 2016 entschieden 52 Prozent der Wählerinnen und Wähler im Vereinigten Königreich, dass ihr Land die Europäische Union verlassen soll."
+     ]
+    },
+    {
+     "pl": "After years of difficult negotiations, Britain officially left the EU at the end of January 2020.",
+     "tr": [
+      "Nach jahrelangen schwierigen Verhandlungen trat Großbritannien Ende Januar 2020 offiziell aus der EU aus.",
+      "Nach jahrelangen schwierigen Verhandlungen trat Großbritannien Ende Januar 2020 offiziell aus der EU aus."
+     ]
+    },
+    {
+     "pl": "Supporters of Brexit had promised that the country would 'take back control' of its laws, borders and money.",
+     "tr": [
+      "Befürworter des Brexits hatten versprochen, dass das Land die „Kontrolle zurückgewinnen“ würde – über seine Gesetze, Grenzen und sein Geld.",
+      "Befürworter des Brexits hatten versprochen, dass das Land die „Kontrolle zurückgewinnen“ würde – über seine Gesetze, Grenzen und sein Geld."
+     ]
+    },
+    {
+     "pl": "Critics pointed to new paperwork for businesses, longer queues at ports and fewer workers from Europe in some industries.",
+     "tr": [
+      "Kritiker verwiesen auf neuen Papierkram für Unternehmen, längere Schlangen in den Häfen und weniger Arbeitskräfte aus Europa in manchen Branchen.",
+      "Kritiker verwiesen auf neuen Papierkram für Unternehmen, längere Schlangen in den Häfen und weniger Arbeitskräfte aus Europa in manchen Branchen."
+     ]
+    },
+    {
+     "pl": "The vote also revealed deep divisions: Scotland and Northern Ireland voted to remain, while England and Wales voted to leave.",
+     "tr": [
+      "Die Abstimmung zeigte auch tiefe Gräben: Schottland und Nordirland stimmten für den Verbleib, England und Wales für den Austritt.",
+      "Die Abstimmung zeigte auch tiefe Gräben: Schottland und Nordirland stimmten für den Verbleib, England und Wales für den Austritt."
+     ]
+    },
+    {
+     "pl": "The border between Northern Ireland and the Republic of Ireland became one of the most sensitive questions of the negotiations.",
+     "tr": [
+      "Die Grenze zwischen Nordirland und der Republik Irland wurde zu einer der heikelsten Fragen der Verhandlungen.",
+      "Die Grenze zwischen Nordirland und der Republik Irland wurde zu einer der heikelsten Fragen der Verhandlungen."
+     ]
+    },
+    {
+     "pl": "For young people, one visible change was that British universities left the Erasmus exchange programme.",
+     "tr": [
+      "Für junge Menschen war eine sichtbare Veränderung, dass britische Universitäten das Erasmus-Austauschprogramm verließen.",
+      "Für junge Menschen war eine sichtbare Veränderung, dass britische Universitäten das Erasmus-Austauschprogramm verließen."
+     ]
+    },
+    {
+     "pl": "Whether Brexit will be judged a success or a mistake may depend on which generation is asked, and when.",
+     "tr": [
+      "Ob der Brexit als Erfolg oder als Fehler beurteilt wird, hängt vielleicht davon ab, welche Generation man fragt – und wann.",
+      "Ob der Brexit als Erfolg oder als Fehler beurteilt wird, hängt vielleicht davon ab, welche Generation man fragt – und wann."
+     ]
+    }
+   ],
+   "q": [
+    {
+     "q": "When did Britain officially leave the EU?",
+     "tr": [
+      "Wann trat Großbritannien offiziell aus der EU aus?",
+      "Wann trat Großbritannien offiziell aus der EU aus?"
+     ],
+     "o": [
+      "at the end of January 2020",
+      "in June 2016",
+      "in 2013"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What had supporters of Brexit promised?",
+     "tr": [
+      "Was hatten Befürworter des Brexits versprochen?",
+      "Was hatten Befürworter des Brexits versprochen?"
+     ],
+     "o": [
+      "to 'take back control'",
+      "to join the euro",
+      "to open all borders"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Which parts of the UK voted to remain?",
+     "tr": [
+      "Welche Teile des Vereinigten Königreichs stimmten für den Verbleib?",
+      "Welche Teile des Vereinigten Königreichs stimmten für den Verbleib?"
+     ],
+     "o": [
+      "Scotland and Northern Ireland",
+      "England and Wales",
+      "all four nations"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Which change for young people does the text mention?",
+     "tr": [
+      "Welche Veränderung für junge Menschen nennt der Text?",
+      "Welche Veränderung für junge Menschen nennt der Text?"
+     ],
+     "o": [
+      "British universities left Erasmus.",
+      "School fees were abolished.",
+      "The voting age was lowered."
+     ],
+     "a": 0
+    }
+   ],
+   "task": [
+    {
+     "pl": "Summarise the main arguments and consequences of Brexit as presented in the text.",
+     "tr": [
+      "Fasse die im Text dargestellten wichtigsten Argumente und Folgen des Brexits zusammen.",
+      "Fasse die im Text dargestellten wichtigsten Argumente und Folgen des Brexits zusammen."
+     ]
+    },
+    {
+     "pl": "Comment on the idea that important national decisions should be made by referendum.",
+     "tr": [
+      "Nimm Stellung zu der Idee, dass wichtige nationale Entscheidungen per Volksabstimmung getroffen werden sollten.",
+      "Nimm Stellung zu der Idee, dass wichtige nationale Entscheidungen per Volksabstimmung getroffen werden sollten."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l12e",
+   "k": 12,
+   "t": [
+    "Indien – ein Land, viele Sprachen",
+    "Indien – ein Land, viele Sprachen"
+   ],
+   "lines": [
+    {
+     "pl": "With more than 1.4 billion inhabitants, India is now the country with the largest population in the world.",
+     "tr": [
+      "Mit mehr als 1,4 Milliarden Einwohnern ist Indien heute das bevölkerungsreichste Land der Welt.",
+      "Mit mehr als 1,4 Milliarden Einwohnern ist Indien heute das bevölkerungsreichste Land der Welt."
+     ]
+    },
+    {
+     "pl": "It is also one of the youngest: around half of all Indians are under thirty years old.",
+     "tr": [
+      "Es ist auch eines der jüngsten: Etwa die Hälfte aller Inder ist unter dreißig Jahre alt.",
+      "Es ist auch eines der jüngsten: Etwa die Hälfte aller Inder ist unter dreißig Jahre alt."
+     ]
+    },
+    {
+     "pl": "Hundreds of languages are spoken across the country, and the constitution recognises twenty-two of them officially.",
+     "tr": [
+      "Im ganzen Land werden Hunderte Sprachen gesprochen, und die Verfassung erkennt zweiundzwanzig davon offiziell an.",
+      "Im ganzen Land werden Hunderte Sprachen gesprochen, und die Verfassung erkennt zweiundzwanzig davon offiziell an."
+     ]
+    },
+    {
+     "pl": "English, a legacy of almost two hundred years of British rule, is still used in parliament, courts and many universities.",
+     "tr": [
+      "Englisch, ein Erbe von fast zweihundert Jahren britischer Herrschaft, wird noch immer im Parlament, an Gerichten und an vielen Universitäten verwendet.",
+      "Englisch, ein Erbe von fast zweihundert Jahren britischer Herrschaft, wird noch immer im Parlament, an Gerichten und an vielen Universitäten verwendet."
+     ]
+    },
+    {
+     "pl": "For many young Indians, good English is seen as a key to a well-paid job, for example in the IT industry around Bengaluru.",
+     "tr": [
+      "Für viele junge Inder gilt gutes Englisch als Schlüssel zu einem gut bezahlten Job, zum Beispiel in der IT-Branche rund um Bengaluru.",
+      "Für viele junge Inder gilt gutes Englisch als Schlüssel zu einem gut bezahlten Job, zum Beispiel in der IT-Branche rund um Bengaluru."
+     ]
+    },
+    {
+     "pl": "Others worry that regional languages and the cultures connected to them could lose their importance.",
+     "tr": [
+      "Andere befürchten, dass Regionalsprachen und die damit verbundenen Kulturen an Bedeutung verlieren könnten.",
+      "Andere befürchten, dass Regionalsprachen und die damit verbundenen Kulturen an Bedeutung verlieren könnten."
+     ]
+    },
+    {
+     "pl": "Indian writers have shaped English literature for decades, often mixing English with words and rhythms from their own languages.",
+     "tr": [
+      "Indische Autorinnen und Autoren prägen seit Jahrzehnten die englischsprachige Literatur und mischen das Englische oft mit Wörtern und Rhythmen aus ihren eigenen Sprachen.",
+      "Indische Autorinnen und Autoren prägen seit Jahrzehnten die englischsprachige Literatur und mischen das Englische oft mit Wörtern und Rhythmen aus ihren eigenen Sprachen."
+     ]
+    },
+    {
+     "pl": "In this way, English in India is not simply a foreign language but has become an Indian language of its own.",
+     "tr": [
+      "So ist Englisch in Indien nicht einfach eine Fremdsprache, sondern zu einer eigenen indischen Sprache geworden.",
+      "So ist Englisch in Indien nicht einfach eine Fremdsprache, sondern zu einer eigenen indischen Sprache geworden."
+     ]
+    }
+   ],
+   "q": [
+    {
+     "q": "What is special about India's population?",
+     "tr": [
+      "Was ist besonders an Indiens Bevölkerung?",
+      "Was ist besonders an Indiens Bevölkerung?"
+     ],
+     "o": [
+      "It is the largest in the world and very young.",
+      "It is shrinking quickly.",
+      "Most people are over sixty."
+     ],
+     "a": 0
+    },
+    {
+     "q": "How many languages does the constitution recognise officially?",
+     "tr": [
+      "Wie viele Sprachen erkennt die Verfassung offiziell an?",
+      "Wie viele Sprachen erkennt die Verfassung offiziell an?"
+     ],
+     "o": [
+      "twenty-two",
+      "two",
+      "hundreds"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Why do many young Indians want to speak good English?",
+     "tr": [
+      "Warum wollen viele junge Inder gut Englisch sprechen?",
+      "Warum wollen viele junge Inder gut Englisch sprechen?"
+     ],
+     "o": [
+      "to get a well-paid job",
+      "to move to Britain",
+      "to avoid regional languages"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What does the author conclude about English in India?",
+     "tr": [
+      "Zu welchem Schluss kommt der Autor über Englisch in Indien?",
+      "Zu welchem Schluss kommt der Autor über Englisch in Indien?"
+     ],
+     "o": [
+      "It has become an Indian language of its own.",
+      "It will soon disappear.",
+      "It is only spoken by tourists."
+     ],
+     "a": 0
+    }
+   ],
+   "task": [
+    {
+     "pl": "Describe the role of English in India as presented in the text.",
+     "tr": [
+      "Beschreibe die Rolle des Englischen in Indien, wie sie im Text dargestellt wird.",
+      "Beschreibe die Rolle des Englischen in Indien, wie sie im Text dargestellt wird."
+     ]
+    },
+    {
+     "pl": "Assess the chances and risks of English as a global language for smaller languages and cultures.",
+     "tr": [
+      "Beurteile Chancen und Risiken des Englischen als Weltsprache für kleinere Sprachen und Kulturen.",
+      "Beurteile Chancen und Risiken des Englischen als Weltsprache für kleinere Sprachen und Kulturen."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l12f",
+   "k": 12,
+   "t": [
+    "Utopie oder Dystopie?",
+    "Utopie oder Dystopie?"
+   ],
+   "lines": [
+    {
+     "pl": "In 1516 the English writer Thomas More invented an island called Utopia, where people lived in a perfectly organised society.",
+     "tr": [
+      "Im Jahr 1516 erfand der englische Schriftsteller Thomas More eine Insel namens Utopia, auf der die Menschen in einer perfekt geordneten Gesellschaft lebten.",
+      "Im Jahr 1516 erfand der englische Schriftsteller Thomas More eine Insel namens Utopia, auf der die Menschen in einer perfekt geordneten Gesellschaft lebten."
+     ]
+    },
+    {
+     "pl": "The name is a joke: in Greek it can mean both 'good place' and 'no place'.",
+     "tr": [
+      "Der Name ist ein Wortspiel: Auf Griechisch kann er sowohl „guter Ort“ als auch „kein Ort“ bedeuten.",
+      "Der Name ist ein Wortspiel: Auf Griechisch kann er sowohl „guter Ort“ als auch „kein Ort“ bedeuten."
+     ]
+    },
+    {
+     "pl": "In the twentieth century, writers increasingly imagined the opposite: dystopias, societies in which a dream of order has turned into a nightmare.",
+     "tr": [
+      "Im 20. Jahrhundert stellten sich Schriftsteller zunehmend das Gegenteil vor: Dystopien, Gesellschaften, in denen ein Traum von Ordnung zum Albtraum geworden ist.",
+      "Im 20. Jahrhundert stellten sich Schriftsteller zunehmend das Gegenteil vor: Dystopien, Gesellschaften, in denen ein Traum von Ordnung zum Albtraum geworden ist."
+     ]
+    },
+    {
+     "pl": "In George Orwell's novel Nineteen Eighty-Four, published in 1949, the state watches its citizens all the time and even controls their language.",
+     "tr": [
+      "In George Orwells Roman „1984“, erschienen 1949, überwacht der Staat seine Bürger ständig und kontrolliert sogar ihre Sprache.",
+      "In George Orwells Roman „1984“, erschienen 1949, überwacht der Staat seine Bürger ständig und kontrolliert sogar ihre Sprache."
+     ]
+    },
+    {
+     "pl": "Aldous Huxley's Brave New World shows a different danger: people are kept happy with entertainment and pills, so they never question the system.",
+     "tr": [
+      "Aldous Huxleys „Schöne neue Welt“ zeigt eine andere Gefahr: Die Menschen werden mit Unterhaltung und Pillen zufrieden gehalten, damit sie das System nie infrage stellen.",
+      "Aldous Huxleys „Schöne neue Welt“ zeigt eine andere Gefahr: Die Menschen werden mit Unterhaltung und Pillen zufrieden gehalten, damit sie das System nie infrage stellen."
+     ]
+    },
+    {
+     "pl": "Today, dystopian stories are popular with young readers, from novels to films and TV series.",
+     "tr": [
+      "Heute sind dystopische Geschichten bei jungen Leserinnen und Lesern beliebt – von Romanen bis zu Filmen und Serien.",
+      "Heute sind dystopische Geschichten bei jungen Leserinnen und Lesern beliebt – von Romanen bis zu Filmen und Serien."
+     ]
+    },
+    {
+     "pl": "Many of them take current fears, such as surveillance, climate change or artificial intelligence, and push them to an extreme.",
+     "tr": [
+      "Viele greifen aktuelle Ängste wie Überwachung, Klimawandel oder künstliche Intelligenz auf und treiben sie auf die Spitze.",
+      "Viele greifen aktuelle Ängste wie Überwachung, Klimawandel oder künstliche Intelligenz auf und treiben sie auf die Spitze."
+     ]
+    },
+    {
+     "pl": "In this sense, a dystopia is less a prediction of the future than a warning about the present.",
+     "tr": [
+      "In diesem Sinne ist eine Dystopie weniger eine Vorhersage der Zukunft als eine Warnung vor der Gegenwart.",
+      "In diesem Sinne ist eine Dystopie weniger eine Vorhersage der Zukunft als eine Warnung vor der Gegenwart."
+     ]
+    }
+   ],
+   "q": [
+    {
+     "q": "What can the name 'Utopia' mean in Greek?",
+     "tr": [
+      "Was kann der Name „Utopia“ auf Griechisch bedeuten?",
+      "Was kann der Name „Utopia“ auf Griechisch bedeuten?"
+     ],
+     "o": [
+      "both 'good place' and 'no place'",
+      "'perfect island'",
+      "'future world'"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What is a dystopia according to the text?",
+     "tr": [
+      "Was ist laut Text eine Dystopie?",
+      "Was ist laut Text eine Dystopie?"
+     ],
+     "o": [
+      "a society in which a dream of order has become a nightmare",
+      "a perfect island society",
+      "a true story about the past"
+     ],
+     "a": 0
+    },
+    {
+     "q": "How are people controlled in Brave New World?",
+     "tr": [
+      "Wie werden die Menschen in „Schöne neue Welt“ kontrolliert?",
+      "Wie werden die Menschen in „Schöne neue Welt“ kontrolliert?"
+     ],
+     "o": [
+      "with entertainment and pills",
+      "with cameras in every room",
+      "with hard physical work"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What is a dystopia, in the author's view, above all?",
+     "tr": [
+      "Was ist eine Dystopie nach Ansicht des Autors vor allem?",
+      "Was ist eine Dystopie nach Ansicht des Autors vor allem?"
+     ],
+     "o": [
+      "a warning about the present",
+      "an exact prediction of the future",
+      "a story only for children"
+     ],
+     "a": 0
+    }
+   ],
+   "task": [
+    {
+     "pl": "Explain the difference between a utopia and a dystopia, using the examples from the text.",
+     "tr": [
+      "Erkläre den Unterschied zwischen Utopie und Dystopie anhand der Beispiele aus dem Text.",
+      "Erkläre den Unterschied zwischen Utopie und Dystopie anhand der Beispiele aus dem Text."
+     ]
+    },
+    {
+     "pl": "Discuss which of the dangers described by Orwell and Huxley you consider more relevant today.",
+     "tr": [
+      "Erörtere, welche der von Orwell und Huxley beschriebenen Gefahren du heute für aktueller hältst.",
+      "Erörtere, welche der von Orwell und Huxley beschriebenen Gefahren du heute für aktueller hältst."
+     ]
     }
    ]
   }

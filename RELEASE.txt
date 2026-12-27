@@ -1,1 +1,1 @@
-0.50 (26.12.2026) Sprachmittlung Deutsch-Englisch und Hörverstehen in der Probe-Arbeit
+0.51 (27.12.2026) Vier weitere Abi-Lesetexte (Digitalisierung, Brexit, Indien, Utopie/Dystopie)

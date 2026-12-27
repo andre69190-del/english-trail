@@ -49,7 +49,8 @@ Neue Ideen kommen unten in „Ideen-Speicher“, nicht mitten in die Liste.
 - ✅ 26.12.2026 (0.48) **22. Größe weiter senken** – `culture` (26 KB) liegt jetzt in data-more.json; `needCulture` wartet in Land und Leute, Duell, Live-Duell, Gesichter-Duell, Quiz (Wer bin ich, Wahr/Falsch, Zeitleiste, Karte, Höher/Tiefer, Memo, Tagesrätsel) und Wochen-Challenge. index.html 778 → 753 KB.
 - ✅ 26.12.2026 (0.49) **25. Hörverstehen in der Probe-Arbeit** – 2 Fragen zu einem anderen, verdeckten Lesetext, Knopf „Text anhören“ höchstens 2× (Zähler gilt für beide Fragen), nicht bei Hausaufgaben-Codes; weiterhin 20 Fragen.
 - ✅ 26.12.2026 (0.50) **26. Sprachmittlung Deutsch → Englisch** – 10 eigene Aufgaben (m7a … m12a, je 2 für Kl. 7–10, je 1 für 11/12), Karte „🔁 Sprachmittlung“ im Schulbereich, eigener Text + Wortzähler, Musterlösung auf Knopfdruck, Inhaltspunkte abhaken → `S.med[id]`, XP; im Prüfmodus. Später: mehr Aufgaben, Richtung Englisch → Deutsch, Mediation in der Probe-Arbeit.
-- ⬜ **27. Mehr Abi-Lesetexte** – 4 weitere eigene Sachtexte/Auszüge für Kl. 12–13 (z. B. Digitalisierung, Großbritannien nach dem Brexit, Indien, Utopie/Dystopie) mit Fragen und Operator-Aufgaben.
+- ✅ 27.12.2026 (0.51) **27. Mehr Abi-Lesetexte** – 4 eigene Sachtexte für Kl. 12–13 (l12c Immer erreichbar?/Recht auf Nichterreichbarkeit, l12d Großbritannien nach dem Brexit, l12e Indien – ein Land, viele Sprachen, l12f Utopie oder Dystopie? mit More/Orwell/Huxley), je 4 Fragen + 2 Operator-Aufgaben (Outline/Discuss/Summarise/Comment/Describe/Assess/Explain); jetzt 8 Abi-Texte, auch in der Probe-Klausur. Später möglich: Literatur-Auszüge (eigene), Mediation Englisch → Deutsch, Mediation in der Probe-Arbeit.
+> 🔎 27.12.2026 Samstagslauf (abends): Arbeitsliste hat danach keine offenen ⬜-Punkte mehr. Vorschläge für Andre siehe Ideen-Speicher (Mediation EN → DE, Mediation in der Probe-Arbeit, mehr Sprachmittlungs-Aufgaben, Literatur-Auszüge).
 
 ## Erledigt
 - ✅ 06.11.2026 (0.12): Schul-Einrichtung vereinfacht (BW/Gymnasium eingeklappt), Startcheck „Wie fit bin ich?“, Buch/Klasse wechseln mit Warnung + Bestätigung, Unit-Auswahl als Knöpfe (Welcome, Unit 1–6, Extra).
@@ -64,3 +65,4 @@ Neue Ideen kommen unten in „Ideen-Speicher“, nicht mitten in die Liste.
 - ✅ 0.30: Sprechprüfung mit Aufnahme + Checkliste (Präsentation, Sprachmittlung), optionale Mitschrift mit Wörtern/Minute und Redemitteln.
 - ✅ 0.35: Eltern-Bereich mit PIN (Lernzeit 14 Tage + 4 Wochen, Wörter, knifflige Wörter, Schule, Wochenziel, KI-Chat erlauben, PIN-Reset sichtbar vermerkt).
 - ✅ 0.37: Klassen-Rangliste über Codes (Punkt 14).
+- 💡 27.12.2026 Vorschläge (noch nicht eingeplant, Andre entscheidet): (a) Sprachmittlung Englisch → Deutsch, (b) eine Mediationsaufgabe in der Probe-Arbeit/Probe-Klausur (Selbstbewertung mit Inhaltspunkten), (c) je Klasse 7–10 zwei weitere Sprachmittlungs-Aufgaben, (d) eigene kurze Literatur-Auszüge (Kurzgeschichte, Gedicht) mit Analyse-Aufgaben für die Oberstufe.

@@ -282,6 +282,7 @@ NEWS = [
 ]
 
 NEWS_ALL = [
+  ('0.51', '2026-12-27', ['Neu für die Oberstufe: vier weitere Abi-Lesetexte – „Immer erreichbar?“ (Digitalisierung), Großbritannien nach dem Brexit, Indien und seine Sprachen sowie Utopie und Dystopie (Thomas More, Orwell, Huxley). Jeder Text hat Verständnisfragen und zwei Abi-Aufgaben wie „Outline …“, „Discuss …“ oder „Assess …“.']),
   ('0.50', '2026-12-26', ['Neu im Schulbereich ab Klasse 7: Sprachmittlung! Du bekommst einen deutschen Text – ein Schild, einen Flyer, eine Nachricht – und erklärst ihn auf Englisch jemandem, der kein Deutsch kann. Danach vergleichst du mit einer Musterlösung und hakst ab, was du schon drin hattest.']),
   ('0.49', '2026-12-26', ['Die Probe-Klassenarbeit hat jetzt auch ein Hörverstehen: Ein kurzer englischer Text wird vorgelesen, du siehst ihn nicht und darfst ihn höchstens zweimal anhören – genau wie in der echten Klassenarbeit. Dazu gibt es zwei Fragen.']),
   ('0.48', '2026-12-26', ['Die App ist wieder ein Stück kleiner und startet schneller: „Land und Leute“ wird jetzt im Hintergrund nachgeladen. Du merkst davon nichts – alles funktioniert wie vorher, auch offline.']),

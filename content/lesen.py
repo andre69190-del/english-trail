@@ -415,4 +415,77 @@ TEXTS = [
     ("Why do opponents doubt that age checks would work?", 'Warum bezweifeln Gegner, dass Alterskontrollen funktionieren?', ['Many users give a false date of birth.', 'Computers are too slow.', 'Parents do not want them.'], 0),
     ("What do some experts suggest instead?", 'Was schlagen manche Experten stattdessen vor?', ['making platforms safer', 'banning phones at home', 'closing all apps'], 0),
   ]),
+  # 0.51: 4 weitere Abi-Texte (k = 12, gelten auch für Kl. 13) – Digitalisierung, Brexit, Indien, Utopie/Dystopie
+  dict(id='l12c', k=12, t='Immer erreichbar?', lines=[
+    ("Twenty years ago, most people left their work behind when they went home in the evening.", 'Vor zwanzig Jahren ließen die meisten Menschen ihre Arbeit hinter sich, wenn sie abends nach Hause gingen.'),
+    ("Today, the smartphone in their pocket means that emails, messages and requests can reach them at any time.", 'Heute bedeutet das Smartphone in ihrer Tasche, dass E-Mails, Nachrichten und Anfragen sie jederzeit erreichen können.'),
+    ("Digital tools have made work more flexible: many employees can now work from home and organise their own hours.", 'Digitale Werkzeuge haben die Arbeit flexibler gemacht: Viele Beschäftigte können jetzt von zu Hause arbeiten und ihre Zeit selbst einteilen.'),
+    ("At the same time, the line between working time and free time has become blurred.", 'Gleichzeitig ist die Grenze zwischen Arbeitszeit und Freizeit verschwommen.'),
+    ("Studies link constant availability to stress, poor sleep and a feeling of never being really off duty.", 'Studien bringen ständige Erreichbarkeit mit Stress, schlechtem Schlaf und dem Gefühl in Verbindung, nie wirklich frei zu haben.'),
+    ("In 2017 France introduced a 'right to disconnect', which requires larger companies to agree rules on emails outside working hours.", 'Frankreich führte 2017 ein „Recht auf Nichterreichbarkeit“ ein, das größere Unternehmen verpflichtet, Regeln für E-Mails außerhalb der Arbeitszeit zu vereinbaren.'),
+    ("Some firms go further and switch off their email servers at night, while others trust their staff to set their own limits.", 'Manche Firmen gehen weiter und schalten ihre E-Mail-Server nachts ab, andere vertrauen darauf, dass ihre Mitarbeiter sich selbst Grenzen setzen.'),
+    ("For school students, the question is just as relevant: should the class chat be silent after eight o'clock?", 'Für Schülerinnen und Schüler ist die Frage genauso aktuell: Sollte der Klassenchat nach acht Uhr abends stumm sein?'),
+  ], q=[
+    ("What has changed compared with twenty years ago?", 'Was hat sich im Vergleich zu vor zwanzig Jahren verändert?', ['People can be reached at any time.', 'People work fewer hours.', 'People no longer use email.'], 0),
+    ("Which advantage of digital tools is mentioned?", 'Welcher Vorteil digitaler Werkzeuge wird genannt?', ['more flexible work', 'higher wages', 'fewer meetings'], 0),
+    ("What do studies link constant availability to?", 'Womit bringen Studien ständige Erreichbarkeit in Verbindung?', ['stress and poor sleep', 'better marks at school', 'more free time'], 0),
+    ("What does the French 'right to disconnect' require?", 'Was verlangt das französische „Recht auf Nichterreichbarkeit“?', ['Larger companies must agree rules on emails after work.', 'Nobody may send emails at weekends.', 'Smartphones are banned at work.'], 0),
+  ], task=[
+    ("Outline the advantages and disadvantages of constant digital availability mentioned in the text.", 'Stelle die im Text genannten Vor- und Nachteile ständiger digitaler Erreichbarkeit dar.'),
+    ("Discuss whether there should be a 'right to disconnect' for students as well as for employees.", 'Erörtere, ob es ein „Recht auf Nichterreichbarkeit“ auch für Schülerinnen und Schüler geben sollte.'),
+  ]),
+  dict(id='l12d', k=12, t='Großbritannien nach dem Brexit', lines=[
+    ("In June 2016, 52 per cent of voters in the United Kingdom decided that their country should leave the European Union.", 'Im Juni 2016 entschieden 52 Prozent der Wählerinnen und Wähler im Vereinigten Königreich, dass ihr Land die Europäische Union verlassen soll.'),
+    ("After years of difficult negotiations, Britain officially left the EU at the end of January 2020.", 'Nach jahrelangen schwierigen Verhandlungen trat Großbritannien Ende Januar 2020 offiziell aus der EU aus.'),
+    ("Supporters of Brexit had promised that the country would 'take back control' of its laws, borders and money.", 'Befürworter des Brexits hatten versprochen, dass das Land die „Kontrolle zurückgewinnen“ würde – über seine Gesetze, Grenzen und sein Geld.'),
+    ("Critics pointed to new paperwork for businesses, longer queues at ports and fewer workers from Europe in some industries.", 'Kritiker verwiesen auf neuen Papierkram für Unternehmen, längere Schlangen in den Häfen und weniger Arbeitskräfte aus Europa in manchen Branchen.'),
+    ("The vote also revealed deep divisions: Scotland and Northern Ireland voted to remain, while England and Wales voted to leave.", 'Die Abstimmung zeigte auch tiefe Gräben: Schottland und Nordirland stimmten für den Verbleib, England und Wales für den Austritt.'),
+    ("The border between Northern Ireland and the Republic of Ireland became one of the most sensitive questions of the negotiations.", 'Die Grenze zwischen Nordirland und der Republik Irland wurde zu einer der heikelsten Fragen der Verhandlungen.'),
+    ("For young people, one visible change was that British universities left the Erasmus exchange programme.", 'Für junge Menschen war eine sichtbare Veränderung, dass britische Universitäten das Erasmus-Austauschprogramm verließen.'),
+    ("Whether Brexit will be judged a success or a mistake may depend on which generation is asked, and when.", 'Ob der Brexit als Erfolg oder als Fehler beurteilt wird, hängt vielleicht davon ab, welche Generation man fragt – und wann.'),
+  ], q=[
+    ("When did Britain officially leave the EU?", 'Wann trat Großbritannien offiziell aus der EU aus?', ['at the end of January 2020', 'in June 2016', 'in 2013'], 0),
+    ("What had supporters of Brexit promised?", 'Was hatten Befürworter des Brexits versprochen?', ["to 'take back control'", 'to join the euro', 'to open all borders'], 0),
+    ("Which parts of the UK voted to remain?", 'Welche Teile des Vereinigten Königreichs stimmten für den Verbleib?', ['Scotland and Northern Ireland', 'England and Wales', 'all four nations'], 0),
+    ("Which change for young people does the text mention?", 'Welche Veränderung für junge Menschen nennt der Text?', ['British universities left Erasmus.', 'School fees were abolished.', 'The voting age was lowered.'], 0),
+  ], task=[
+    ("Summarise the main arguments and consequences of Brexit as presented in the text.", 'Fasse die im Text dargestellten wichtigsten Argumente und Folgen des Brexits zusammen.'),
+    ("Comment on the idea that important national decisions should be made by referendum.", 'Nimm Stellung zu der Idee, dass wichtige nationale Entscheidungen per Volksabstimmung getroffen werden sollten.'),
+  ]),
+  dict(id='l12e', k=12, t='Indien – ein Land, viele Sprachen', lines=[
+    ("With more than 1.4 billion inhabitants, India is now the country with the largest population in the world.", 'Mit mehr als 1,4 Milliarden Einwohnern ist Indien heute das bevölkerungsreichste Land der Welt.'),
+    ("It is also one of the youngest: around half of all Indians are under thirty years old.", 'Es ist auch eines der jüngsten: Etwa die Hälfte aller Inder ist unter dreißig Jahre alt.'),
+    ("Hundreds of languages are spoken across the country, and the constitution recognises twenty-two of them officially.", 'Im ganzen Land werden Hunderte Sprachen gesprochen, und die Verfassung erkennt zweiundzwanzig davon offiziell an.'),
+    ("English, a legacy of almost two hundred years of British rule, is still used in parliament, courts and many universities.", 'Englisch, ein Erbe von fast zweihundert Jahren britischer Herrschaft, wird noch immer im Parlament, an Gerichten und an vielen Universitäten verwendet.'),
+    ("For many young Indians, good English is seen as a key to a well-paid job, for example in the IT industry around Bengaluru.", 'Für viele junge Inder gilt gutes Englisch als Schlüssel zu einem gut bezahlten Job, zum Beispiel in der IT-Branche rund um Bengaluru.'),
+    ("Others worry that regional languages and the cultures connected to them could lose their importance.", 'Andere befürchten, dass Regionalsprachen und die damit verbundenen Kulturen an Bedeutung verlieren könnten.'),
+    ("Indian writers have shaped English literature for decades, often mixing English with words and rhythms from their own languages.", 'Indische Autorinnen und Autoren prägen seit Jahrzehnten die englischsprachige Literatur und mischen das Englische oft mit Wörtern und Rhythmen aus ihren eigenen Sprachen.'),
+    ("In this way, English in India is not simply a foreign language but has become an Indian language of its own.", 'So ist Englisch in Indien nicht einfach eine Fremdsprache, sondern zu einer eigenen indischen Sprache geworden.'),
+  ], q=[
+    ("What is special about India's population?", 'Was ist besonders an Indiens Bevölkerung?', ['It is the largest in the world and very young.', 'It is shrinking quickly.', 'Most people are over sixty.'], 0),
+    ("How many languages does the constitution recognise officially?", 'Wie viele Sprachen erkennt die Verfassung offiziell an?', ['twenty-two', 'two', 'hundreds'], 0),
+    ("Why do many young Indians want to speak good English?", 'Warum wollen viele junge Inder gut Englisch sprechen?', ['to get a well-paid job', 'to move to Britain', 'to avoid regional languages'], 0),
+    ("What does the author conclude about English in India?", 'Zu welchem Schluss kommt der Autor über Englisch in Indien?', ['It has become an Indian language of its own.', 'It will soon disappear.', 'It is only spoken by tourists.'], 0),
+  ], task=[
+    ("Describe the role of English in India as presented in the text.", 'Beschreibe die Rolle des Englischen in Indien, wie sie im Text dargestellt wird.'),
+    ("Assess the chances and risks of English as a global language for smaller languages and cultures.", 'Beurteile Chancen und Risiken des Englischen als Weltsprache für kleinere Sprachen und Kulturen.'),
+  ]),
+  dict(id='l12f', k=12, t='Utopie oder Dystopie?', lines=[
+    ("In 1516 the English writer Thomas More invented an island called Utopia, where people lived in a perfectly organised society.", 'Im Jahr 1516 erfand der englische Schriftsteller Thomas More eine Insel namens Utopia, auf der die Menschen in einer perfekt geordneten Gesellschaft lebten.'),
+    ("The name is a joke: in Greek it can mean both 'good place' and 'no place'.", 'Der Name ist ein Wortspiel: Auf Griechisch kann er sowohl „guter Ort“ als auch „kein Ort“ bedeuten.'),
+    ("In the twentieth century, writers increasingly imagined the opposite: dystopias, societies in which a dream of order has turned into a nightmare.", 'Im 20. Jahrhundert stellten sich Schriftsteller zunehmend das Gegenteil vor: Dystopien, Gesellschaften, in denen ein Traum von Ordnung zum Albtraum geworden ist.'),
+    ("In George Orwell's novel Nineteen Eighty-Four, published in 1949, the state watches its citizens all the time and even controls their language.", 'In George Orwells Roman „1984“, erschienen 1949, überwacht der Staat seine Bürger ständig und kontrolliert sogar ihre Sprache.'),
+    ("Aldous Huxley's Brave New World shows a different danger: people are kept happy with entertainment and pills, so they never question the system.", 'Aldous Huxleys „Schöne neue Welt“ zeigt eine andere Gefahr: Die Menschen werden mit Unterhaltung und Pillen zufrieden gehalten, damit sie das System nie infrage stellen.'),
+    ("Today, dystopian stories are popular with young readers, from novels to films and TV series.", 'Heute sind dystopische Geschichten bei jungen Leserinnen und Lesern beliebt – von Romanen bis zu Filmen und Serien.'),
+    ("Many of them take current fears, such as surveillance, climate change or artificial intelligence, and push them to an extreme.", 'Viele greifen aktuelle Ängste wie Überwachung, Klimawandel oder künstliche Intelligenz auf und treiben sie auf die Spitze.'),
+    ("In this sense, a dystopia is less a prediction of the future than a warning about the present.", 'In diesem Sinne ist eine Dystopie weniger eine Vorhersage der Zukunft als eine Warnung vor der Gegenwart.'),
+  ], q=[
+    ("What can the name 'Utopia' mean in Greek?", 'Was kann der Name „Utopia“ auf Griechisch bedeuten?', ["both 'good place' and 'no place'", "'perfect island'", "'future world'"], 0),
+    ("What is a dystopia according to the text?", 'Was ist laut Text eine Dystopie?', ['a society in which a dream of order has become a nightmare', 'a perfect island society', 'a true story about the past'], 0),
+    ("How are people controlled in Brave New World?", 'Wie werden die Menschen in „Schöne neue Welt“ kontrolliert?', ['with entertainment and pills', 'with cameras in every room', 'with hard physical work'], 0),
+    ("What is a dystopia, in the author's view, above all?", 'Was ist eine Dystopie nach Ansicht des Autors vor allem?', ['a warning about the present', 'an exact prediction of the future', 'a story only for children'], 0),
+  ], task=[
+    ("Explain the difference between a utopia and a dystopia, using the examples from the text.", 'Erkläre den Unterschied zwischen Utopie und Dystopie anhand der Beispiele aus dem Text.'),
+    ("Discuss which of the dangers described by Orwell and Huxley you consider more relevant today.", 'Erörtere, welche der von Orwell und Huxley beschriebenen Gefahren du heute für aktueller hältst.'),
+  ]),
 ]
