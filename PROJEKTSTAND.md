@@ -477,3 +477,9 @@ Datenmodell (geplant, `src/data.json` → `school`):
 - Keine Code-Änderung nötig (srMine/Probe-Klausur nehmen die Texte automatisch). Liegt in data-more.json; index.html nur durch die Neuigkeit größer (770 KB, Budget 820 KB).
 - Tests: Core OK, UI 298 OK (Oberstufe Kl. 12: 8 Abi-Texte; l12f mit „Explain“-Aufgabe und 4 Fragen). Kein neues Speicherfeld, kein neuer Datenfluss.
 - AUTOPLAN hat danach keine offenen ⬜-Punkte mehr → Vorschläge im Ideen-Speicher.
+
+## Release 0.52 (01.01.2027) – Sprachmittlung Englisch → Deutsch + Teil 2 der Probe-Arbeit (AUTOPLAN 28/29, mit Andre)
+- `content/mittlung.py`: 10 eigene Aufgaben mit `dir='en-de'` (e7a, e7b, e8a, e8b, e9a, e9b, e10a, e10b, e11a, e12a – nur hinten anhängen); `src` englisch, `model`/`keys` deutsch. `CHECK_DE` → `D.smed.checkDe`. Aufgaben ohne `dir` bleiben Deutsch → Englisch.
+- app.js `renderSMed`: Sprachangaben je Richtung, englischer Ausgangstext mit „Vorlesen“, Wortzähler `mdCount` zählt Umlaute richtig. Prüfmodus zeigt bei EN → DE nur den englischen Text.
+- Probe-Arbeit ab Kl. 7 (nicht bei Hausaufgaben-Codes): Ergebnis-Seite bietet „Teil 2: Sprachmittlung“ (`mdPick`: zuerst noch nicht bearbeitete Aufgaben der Klasse). Danach Gesamtergebnis `C.examTotal` = (3 × Teil 1 + Sprachmittlung) / 4 mit Notentendenz. `S.schoolBest` bleibt bewusst nur Teil 1, weil Teil 2 selbst eingeschätzt ist; Teil 2 steht in `S.med`.
+- Tests: Core 84, UI 305 OK. Kein neues Speicherfeld, kein neuer Datenfluss. index.html 773 KB (Budget 820 KB).

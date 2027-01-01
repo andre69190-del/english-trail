@@ -537,7 +537,7 @@ with sync_playwright() as p:
     (ok if sp.locator('#sc-read [data-sr="l7a"] .badge.num').count() == 1 else bad)('Lesetext: Ergebnis in der Liste')
     # 0.50: Sprachmittlung Deutsch → Englisch (Kl. 7: m7a, m7b), Musterlösung erst auf Knopfdruck, Selbstkontrolle → S.med
     mdc = sp.eval_on_selector_all('#sc-med > .list [data-md]', 'b => b.map(x => x.getAttribute("data-md"))')
-    (ok if set(mdc) == {'m7a', 'm7b'} and sp.locator('#sc-med details').count() == 0 else bad)('Sprachmittlung: 2 Aufgaben für Klasse 7 (%s)' % mdc)
+    (ok if set(mdc) == {'m7a', 'm7b', 'e7a', 'e7b'} and sp.locator('#sc-med details').count() == 0 else bad)('Sprachmittlung: 4 Aufgaben für Klasse 7, beide Richtungen (%s)' % mdc)
     sp.click('#sc-med [data-md="m7a"]'); sp.wait_for_selector('#md-txt')
     (ok if sp.locator('#md-src p').count() >= 4 and sp.locator('#md-model').count() == 0 else bad)('Sprachmittlung: deutscher Text sichtbar, Musterlösung noch verdeckt')
     sp.fill('#md-txt', 'The diving pool is closed until Friday. The slide is only open at the weekend. You need a swimming cap.')
@@ -550,6 +550,14 @@ with sync_playwright() as p:
     sp.click('#md-done'); sp.wait_for_selector('#sc-med')
     (ok if sp.locator('#sc-med [data-md="m7a"] .badge.num').count() == 1 else bad)('Sprachmittlung: Ergebnis in der Liste')
     (ok if sp.evaluate("() => window.PSApp.raw().smed && !document.documentElement.outerHTML.includes('Sprungbecken bis Freitag')") else bad)('Sprachmittlung: Aufgaben aus data-more.json (nicht in index.html)')
+    # 0.52: Englisch → Deutsch
+    sp.click('#sc-med [data-md="e7a"]'); sp.wait_for_selector('#md-txt')
+    (ok if sp.get_attribute('#md-src', 'lang') == 'en' and sp.get_attribute('#md-txt', 'lang') == 'de' and sp.locator('#md-srcsay').count() == 1 and 'auf Deutsch' in sp.inner_text('main') else bad)('Sprachmittlung EN → DE: englischer Text mit Vorlesen, Antwort auf Deutsch')
+    sp.fill('#md-txt', 'Wir müssen für die Gäste früher da sein')
+    (ok if '8 Wörter' in sp.inner_text('#md-nw') else bad)('Sprachmittlung EN → DE: Umlaute richtig gezählt (%s)' % sp.inner_text('#md-nw'))
+    sp.click('#md-show'); sp.wait_for_selector('#md-model')
+    (ok if 'Gummistiefel' in sp.inner_text('#md-model') and sp.locator('#md-say').count() == 0 and sp.locator('#md-total').count() == 0 and 'halb sieben' in sp.text_content('#md-keys details') else bad)('Sprachmittlung EN → DE: deutsche Musterlösung + eigene Checkliste, kein Gesamtergebnis')
+    sp.click('#back'); sp.wait_for_selector('#sc-med')
     # 0.46: Lesen belohnen – Text mit allen richtigen Antworten bringt 1 Feder, Eltern-Bereich zeigt gelesene Texte
     rvf = lambda: int(re.search(r'🪶\s*(-?\d+)', sp.inner_text('main')).group(1)) - sp.evaluate("() => Math.floor((window.PSApp.state().xp || 0) / 50)")   # ohne XP-Federn
     sp.evaluate("() => window.PSApp.go('album')"); sp.wait_for_selector('[data-rvopen]'); f_before = rvf()
@@ -601,6 +609,18 @@ with sync_playwright() as p:
     (ok if sp.evaluate("() => { const g = window.PSApp.game(); return g && g.qs.length; }") == 20 else bad)('Probe-Klassenarbeit: 20 Fragen')
     (ok if play_through(sp, 400) else bad)('Probe-Klassenarbeit durchspielbar')
     (ok if sp.evaluate("() => (window.PSApp.state().schoolBest || {})[7] != null") else bad)('Probe-Klassenarbeit: Bestwert gespeichert')
+    # 0.52: Teil 2 Sprachmittlung, Gesamtergebnis 3:1, Bestwert bleibt Teil 1
+    p1 = sp.evaluate("() => { const m = document.querySelector('.result').innerText.match(/Probe-Klassenarbeit: (\\d+) %/); return m ? +m[1] : -1; }"); sb = sp.evaluate("() => window.PSApp.state().schoolBest[7]")
+    (ok if sp.locator('#ex-med').count() == 1 and p1 >= 0 else bad)('Probe-Arbeit: Teil 2 wird angeboten (Teil 1: %s %%)' % p1)
+    sp.click('#ex-med'); sp.wait_for_selector('#md-txt')
+    (ok if 'teil 2' in sp.inner_text('main').lower() and sp.locator('#md-model').count() == 0 else bad)('Probe-Arbeit Teil 2: Aufgabe offen, Musterlösung verdeckt')
+    sp.click('#md-show'); sp.wait_for_selector('[data-mk]')
+    for i in range(sp.locator('[data-mk]').count()): sp.check('[data-mk="%d"]' % i)
+    sp.click('#md-rate'); sp.wait_for_selector('#md-total'); tot = int((3 * p1 + 100) / 4 + 0.5)
+    (ok if ('%d %%' % tot) in sp.inner_text('#md-total') and 'Note' in sp.inner_text('#md-total') and sp.evaluate("() => window.PSApp.state().schoolBest[7]") == sb and sp.locator('#md-again').count() == 0 else bad)('Probe-Arbeit: Gesamtergebnis %d %%, Bestwert unverändert (%s)' % (tot, sp.inner_text('#md-total')))
+    (ok if sp.evaluate("() => document.documentElement.scrollWidth") <= 375 else bad)('Probe-Arbeit Teil 2: ohne horizontales Scrollen')
+    sp.screenshot(path='/tmp/p2.png', full_page=True)
+    sp.click('#md-done'); sp.wait_for_selector('#sc-med')
     sp.evaluate("() => window.PSApp.go('school')"); sp.wait_for_selector('#par-txt')
     # Vokabeln per Foto (echte Texterkennung auf dem Gerät, Testbild schräg und unscharf)
     sp.click('#sc-photo'); sp.wait_for_selector('#ph-in', state='attached')
@@ -759,7 +779,7 @@ with sync_playwright() as p:
     cur = op.eval_on_selector_all('#sc-read > .list [data-sr]', 'b => b.map(x => x.getAttribute("data-sr"))')
     (ok if set(cur) == {'l11a', 'l11b', 'l12a', 'l12b', 'l12c', 'l12d', 'l12e', 'l12f'} else bad)('Oberstufe: 8 Abi-Lesetexte (%s)' % cur)
     mdc = op.eval_on_selector_all('#sc-med > .list [data-md]', 'b => b.map(x => x.getAttribute("data-md"))')
-    (ok if set(mdc) == {'m10a', 'm10b', 'm11a', 'm12a'} and op.locator('#sc-med details [data-md]').count() == 6 else bad)('Oberstufe: Sprachmittlung Kl. 10–12, frühere eingeklappt (%s)' % mdc)
+    (ok if set(mdc) == {'m10a', 'm10b', 'm11a', 'm12a', 'e10a', 'e10b', 'e11a', 'e12a'} and op.locator('#sc-med details [data-md]').count() == 12 else bad)('Oberstufe: Sprachmittlung Kl. 10–12, frühere eingeklappt (%s)' % mdc)
     op.click('#sc-read [data-sr="l12a"]'); op.wait_for_selector('#sr-task')
     (ok if 'Summarise' in op.inner_text('#sr-task') and op.locator('.rd-q').count() == 4 else bad)('Abi-Lesetext: Fragen + Abi-Aufgaben mit Operatoren')
     # 0.51: 4 weitere Abi-Texte (l12c–l12f), z. B. Utopie/Dystopie mit „Explain …“/„Discuss …“

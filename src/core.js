@@ -670,6 +670,8 @@
     var m = pct >= 92 ? 'Note 1' : pct >= 81 ? 'Note 2' : pct >= 67 ? 'Note 3' : pct >= 50 ? 'Note 4' : pct >= 30 ? 'Note 5' : 'Note 6';
     return 'Tendenz ' + m;
   }
+  /* 0.52: Probe-Arbeit mit Teil 2 (Sprachmittlung): Teil 1 zählt dreifach, Teil 2 einfach */
+  function examTotal(p1, p2) { return Math.round((3 * p1 + p2) / 4); }
   /* English Trail: Großbritannien & Irland (lon -10.6…1.8, lat 50…58.7) im selben viewBox wie bei Polski Szlak */
   function proj(lon, lat) { return [(lon + 10.6) * 42 + 70, (58.95 - lat) * 72]; }
   function unproj(x, y) { return [(x - 70) / 42 - 10.6, 58.95 - y / 72]; }
@@ -779,7 +781,7 @@
     gform: gform, hasG: hasG, wordDiff: wordDiff, icsReminder: icsReminder,
     pmLetterOk: pmLetterOk, pmKnown: pmKnown, pmScore: pmScore,
     misspell: misspell, spellWorthy: spellWorthy,
-    schoolMark: schoolMark, speechStats: speechStats, liveWinner: liveWinner, hwCode: hwCode, kpGrade: kpGrade, schPlanObj: schPlanObj, schGradeOf: schGradeOf, schLoOf: schLoOf, schHiOf: schHiOf, wordShareEncode: wordShareEncode, wordShareDecode: wordShareDecode, ocrToList: ocrToList, ocrRows: ocrRows, ocrSplitText: ocrSplitText, hwParse: hwParse, maskOf: maskOf, fromMask: fromMask, weekChallengeCode: weekChallengeCode, parseWordList: parseWordList, writingCheck: writingCheck, numToEn: numToEn, priceEn: priceEn, priceTag: priceTag, proj: proj, unproj: unproj, distKm: distKm, hlPair: hlPair, orderOk: orderOk, scramble: scramble,
+    schoolMark: schoolMark, examTotal: examTotal, speechStats: speechStats, liveWinner: liveWinner, hwCode: hwCode, kpGrade: kpGrade, schPlanObj: schPlanObj, schGradeOf: schGradeOf, schLoOf: schLoOf, schHiOf: schHiOf, wordShareEncode: wordShareEncode, wordShareDecode: wordShareDecode, ocrToList: ocrToList, ocrRows: ocrRows, ocrSplitText: ocrSplitText, hwParse: hwParse, maskOf: maskOf, fromMask: fromMask, weekChallengeCode: weekChallengeCode, parseWordList: parseWordList, writingCheck: writingCheck, numToEn: numToEn, priceEn: priceEn, priceTag: priceTag, proj: proj, unproj: unproj, distKm: distKm, hlPair: hlPair, orderOk: orderOk, scramble: scramble,
     DIFF: DIFF, diffCfg: diffCfg, pickKind: pickKind, placementStart: placementStart, polLevel: polLevel,
     stripDia: stripDia, norm: norm, variants: variants, lev: lev, checkAnswer: checkAnswer,
     numToPl: numToPl, zlotyForm: zlotyForm, priceWords: priceWords,

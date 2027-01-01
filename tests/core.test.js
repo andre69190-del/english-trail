@@ -456,6 +456,7 @@ test('Schulmodus: Notentendenz der Probe-Klassenarbeit', () => {
   assert.equal(C.schoolMark(81), 'Tendenz Note 2');
   assert.equal(C.schoolMark(66), 'Tendenz Note 4');
   assert.equal(C.schoolMark(10), 'Tendenz Note 6');
+  assert.equal(C.examTotal(80, 40), 70); assert.equal(C.examTotal(0, 100), 25); assert.equal(C.examTotal(100, 100), 100);
 });
 
 test('Preise auf Englisch: Zahlwörter und Pfund', () => {

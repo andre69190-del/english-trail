@@ -241,7 +241,8 @@ D['sread'] = [{'id': x['id'], 'k': x['k'], 't': P(x['t']), 'lines': [{'pl': en, 
 import mittlung
 _ids = [x['id'] for x in mittlung.TASKS]; assert len(_ids) == len(set(_ids)), 'Mediation-IDs doppelt'
 D['smed'] = {'tasks': [{'id': x['id'], 'k': x['k'], 't': P(x['t']), 'sit': P(x['sit']), 'src': list(x['src']), 'task': P(x['task']),
-                        'model': x['model'], 'keys': list(x['keys'])} for x in mittlung.TASKS], 'check': [P(c) for c in mittlung.CHECK]}
+                        'model': x['model'], 'keys': list(x['keys']), **({'dir': x['dir']} if x.get('dir') else {})} for x in mittlung.TASKS],
+             'check': [P(c) for c in mittlung.CHECK], 'checkDe': [P(c) for c in mittlung.CHECK_DE]}
 
 json.dump(D, open(DATA, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print(f'OK  Trail 1: {len(new_r1)} Orte · Einheiten gesamt {len(D["units"])} (davon Schule {sum(1 for u in D["units"] if u.get("sch"))})')

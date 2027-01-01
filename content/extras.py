@@ -282,6 +282,7 @@ NEWS = [
 ]
 
 NEWS_ALL = [
+  ('0.52', '2027-01-01', ['Sprachmittlung geht jetzt auch andersherum: zehn neue Aufgaben vom Englischen ins Deutsche. Erkläre deinem Vater die Mail der Gastfamilie, deiner Oma das Schild im Museum oder deinem Opa die Antwort vom Online-Shop.', 'Die Probe-Arbeit hat ab Klasse 7 einen zweiten Teil: eine Sprachmittlung zum Selberschreiben. Danach siehst du dein Gesamtergebnis mit Note.']),
   ('0.51', '2026-12-27', ['Neu für die Oberstufe: vier weitere Abi-Lesetexte – „Immer erreichbar?“ (Digitalisierung), Großbritannien nach dem Brexit, Indien und seine Sprachen sowie Utopie und Dystopie (Thomas More, Orwell, Huxley). Jeder Text hat Verständnisfragen und zwei Abi-Aufgaben wie „Outline …“, „Discuss …“ oder „Assess …“.']),
   ('0.50', '2026-12-26', ['Neu im Schulbereich ab Klasse 7: Sprachmittlung! Du bekommst einen deutschen Text – ein Schild, einen Flyer, eine Nachricht – und erklärst ihn auf Englisch jemandem, der kein Deutsch kann. Danach vergleichst du mit einer Musterlösung und hakst ab, was du schon drin hattest.']),
   ('0.49', '2026-12-26', ['Die Probe-Klassenarbeit hat jetzt auch ein Hörverstehen: Ein kurzer englischer Text wird vorgelesen, du siehst ihn nicht und darfst ihn höchstens zweimal anhören – genau wie in der echten Klassenarbeit. Dazu gibt es zwei Fragen.']),
@@ -347,10 +348,10 @@ GUIDE = {
     ['Stoff deiner Klasse', 'Wortschatz-Pakete und Grammatik passend zum Bildungsplan.'],
     ['Startcheck', 'Wie fit bist du für deine Klasse? Danach weißt du, was du wiederholen solltest.'],
     ['Lesetexte', 'Kurze englische Geschichten und Berichte für deine Klasse – vorlesen lassen, übersetzen, Fragen beantworten.'],
-    ['Sprachmittlung (ab Klasse 7)', 'Einen deutschen Text auf Englisch weitergeben – erst selbst schreiben, dann mit der Musterlösung vergleichen und abhaken.'],
+    ['Sprachmittlung (ab Klasse 7)', 'Einen Text in der anderen Sprache weitergeben (Deutsch → Englisch oder Englisch → Deutsch) – erst selbst schreiben, dann mit der Musterlösung vergleichen und abhaken.'],
     ['Deine Buch-Vokabeln', 'Trag die Wörter aus deinem Englischbuch mit Unit ein – auch als ganze Liste.'],
     ['Vokabeln per Foto', 'Vokabelseite fotografieren, Wörter prüfen, fertig – kein Abtippen mehr.'],
-    ['Probe-Klassenarbeit', 'Grammatik, Vokabeln, Hören, Lesen, Sprachmittlung – mit Note.'],
+    ['Probe-Klassenarbeit', 'Grammatik, Vokabeln, Hören, Lesen, Sprachmittlung – mit Note. Ab Klasse 7 mit Teil 2 zum Selberschreiben.'],
     ['Schreibauftrag', 'Die App prüft Länge, Pflichtwörter und Verbindungswörter.'],
     ['Lieblingsthemen', 'Gaming, Fußball, Tiere, Musik, Social Media, Fantasy, Technik, Mode – du wählst.']]},
   {'ico': '⚔️', 't': 'Gegen andere spielen', 'go': 'practice', 'items': [
