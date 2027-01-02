@@ -483,3 +483,10 @@ Datenmodell (geplant, `src/data.json` → `school`):
 - app.js `renderSMed`: Sprachangaben je Richtung, englischer Ausgangstext mit „Vorlesen“, Wortzähler `mdCount` zählt Umlaute richtig. Prüfmodus zeigt bei EN → DE nur den englischen Text.
 - Probe-Arbeit ab Kl. 7 (nicht bei Hausaufgaben-Codes): Ergebnis-Seite bietet „Teil 2: Sprachmittlung“ (`mdPick`: zuerst noch nicht bearbeitete Aufgaben der Klasse). Danach Gesamtergebnis `C.examTotal` = (3 × Teil 1 + Sprachmittlung) / 4 mit Notentendenz. `S.schoolBest` bleibt bewusst nur Teil 1, weil Teil 2 selbst eingeschätzt ist; Teil 2 steht in `S.med`.
 - Tests: Core 84, UI 305 OK. Kein neues Speicherfeld, kein neuer Datenfluss. index.html 773 KB (Budget 820 KB).
+
+## Release 0.53 (02.01.2027) – Literatur für die Oberstufe + 8 Sprachmittlungs-Aufgaben (AUTOPLAN 30/31, mit Andre)
+- `content/mittlung.py`: m7c, m8c, m9c, m10c (DE → EN) und e7c, e8c, e9c, e10c (EN → DE) → 28 Aufgaben gesamt.
+- `content/lesen.py`: 4 eigene literarische Texte l11c, l11d, l12g, l12h mit neuen Feldern `lit` (story/poem/drama) und `notes` (Analyse-Hilfe: Begriff, deutsche Erklärung). merge.py übernimmt beide Felder.
+- app.js: `srCard` zeigt Literatur als eigene Liste „📚 Literatur“ (Kl. 11: 2 Texte, Kl. 12/13: 4); `renderSRead` mit aufklappbarer Analyse-Hilfe, Gedicht mit Strophen-Abstand (alle 4 Verse). `srExamQs`: Literatur kommt im Leseverstehen vor, aber nie als Hörverstehen.
+- Tests: Core 84, UI 311 OK. Kein neues Speicherfeld (`S.read`, `S.med`), kein neuer Datenfluss. index.html 774 KB (Budget 820 KB).
+- AUTOPLAN hat keine offenen ⬜-Punkte mehr.

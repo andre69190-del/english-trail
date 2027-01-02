@@ -236,7 +236,8 @@ import lesen
 _ids = [x['id'] for x in lesen.TEXTS]; assert len(_ids) == len(set(_ids)), 'Lesetext-IDs doppelt'
 D['sread'] = [{'id': x['id'], 'k': x['k'], 't': P(x['t']), 'lines': [{'pl': en, 'tr': P(de)} for en, de in x['lines']],
                'q': [{'q': qen, 'tr': P(qde), 'o': list(o), 'a': a} for qen, qde, o, a in x['q']],
-               **({'task': [{'pl': en, 'tr': P(de)} for en, de in x['task']]} if x.get('task') else {})} for x in lesen.TEXTS]
+               **({'task': [{'pl': en, 'tr': P(de)} for en, de in x['task']]} if x.get('task') else {}),
+               **({'lit': x['lit'], 'notes': [{'w': w, 'd': P(d)} for w, d in x['notes']]} if x.get('lit') else {})} for x in lesen.TEXTS]
 # 0.50: Sprachmittlung Deutsch → Englisch (eigene Texte; IDs nie ändern, nur anhängen)
 import mittlung
 _ids = [x['id'] for x in mittlung.TASKS]; assert len(_ids) == len(set(_ids)), 'Mediation-IDs doppelt'

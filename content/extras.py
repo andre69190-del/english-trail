@@ -282,6 +282,7 @@ NEWS = [
 ]
 
 NEWS_ALL = [
+  ('0.53', '2027-01-02', ['Neu für die Oberstufe: Literatur! Zwei Kurzgeschichten, ein Gedicht und eine Dramenszene – mit Fragen, Analyse-Aufgaben und einer aufklappbaren Hilfe zu Erzählperspektive und Stilmitteln.', 'Acht neue Sprachmittlungs-Aufgaben für Klasse 7 bis 10, zum Beispiel das Backkurs-Plakat in Cornwall, die Achterbahn-Regeln im Freizeitpark oder Tipps gegen Betrugs-Nachrichten für deine Großeltern.']),
   ('0.52', '2027-01-01', ['Sprachmittlung geht jetzt auch andersherum: zehn neue Aufgaben vom Englischen ins Deutsche. Erkläre deinem Vater die Mail der Gastfamilie, deiner Oma das Schild im Museum oder deinem Opa die Antwort vom Online-Shop.', 'Die Probe-Arbeit hat ab Klasse 7 einen zweiten Teil: eine Sprachmittlung zum Selberschreiben. Danach siehst du dein Gesamtergebnis mit Note.']),
   ('0.51', '2026-12-27', ['Neu für die Oberstufe: vier weitere Abi-Lesetexte – „Immer erreichbar?“ (Digitalisierung), Großbritannien nach dem Brexit, Indien und seine Sprachen sowie Utopie und Dystopie (Thomas More, Orwell, Huxley). Jeder Text hat Verständnisfragen und zwei Abi-Aufgaben wie „Outline …“, „Discuss …“ oder „Assess …“.']),
   ('0.50', '2026-12-26', ['Neu im Schulbereich ab Klasse 7: Sprachmittlung! Du bekommst einen deutschen Text – ein Schild, einen Flyer, eine Nachricht – und erklärst ihn auf Englisch jemandem, der kein Deutsch kann. Danach vergleichst du mit einer Musterlösung und hakst ab, was du schon drin hattest.']),

@@ -35342,6 +35342,14 @@
  ],
  "news": [
   {
+   "v": "0.53",
+   "date": "2027-01-02",
+   "de": [
+    "Neu für die Oberstufe: Literatur! Zwei Kurzgeschichten, ein Gedicht und eine Dramenszene – mit Fragen, Analyse-Aufgaben und einer aufklappbaren Hilfe zu Erzählperspektive und Stilmitteln.",
+    "Acht neue Sprachmittlungs-Aufgaben für Klasse 7 bis 10, zum Beispiel das Backkurs-Plakat in Cornwall, die Achterbahn-Regeln im Freizeitpark oder Tipps gegen Betrugs-Nachrichten für deine Großeltern."
+   ]
+  },
+  {
    "v": "0.52",
    "date": "2027-01-01",
    "de": [
@@ -41717,6 +41725,730 @@
      ]
     }
    ]
+  },
+  {
+   "id": "l11c",
+   "k": 11,
+   "t": [
+    "Der grüne Mantel (Kurzgeschichte)",
+    "Der grüne Mantel (Kurzgeschichte)"
+   ],
+   "lines": [
+    {
+     "pl": "The coat had been hanging in the charity shop window for eleven days, and I had walked past it on every single one of them.",
+     "tr": [
+      "Der Mantel hing seit elf Tagen im Schaufenster des Secondhandladens, und an jedem einzelnen davon war ich daran vorbeigegangen.",
+      "Der Mantel hing seit elf Tagen im Schaufenster des Secondhandladens, und an jedem einzelnen davon war ich daran vorbeigegangen."
+     ]
+    },
+    {
+     "pl": "Green wool, one button missing, a small burn on the left sleeve: nobody else would have noticed the burn.",
+     "tr": [
+      "Grüne Wolle, ein fehlender Knopf, ein kleiner Brandfleck am linken Ärmel: Niemand sonst hätte den Brandfleck bemerkt.",
+      "Grüne Wolle, ein fehlender Knopf, ein kleiner Brandfleck am linken Ärmel: Niemand sonst hätte den Brandfleck bemerkt."
+     ]
+    },
+    {
+     "pl": "'You did the right thing, clearing out her things,' my aunt had said, as if grief were a cupboard.",
+     "tr": [
+      "„Es war richtig, ihre Sachen auszuräumen“, hatte meine Tante gesagt, als wäre Trauer ein Schrank.",
+      "„Es war richtig, ihre Sachen auszuräumen“, hatte meine Tante gesagt, als wäre Trauer ein Schrank."
+     ]
+    },
+    {
+     "pl": "On the twelfth day, a girl of about my age was standing in front of the mirror inside, and she was wearing it.",
+     "tr": [
+      "Am zwölften Tag stand drinnen ein Mädchen in meinem Alter vor dem Spiegel, und sie trug ihn.",
+      "Am zwölften Tag stand drinnen ein Mädchen in meinem Alter vor dem Spiegel, und sie trug ihn."
+     ]
+    },
+    {
+     "pl": "She turned once, twice, and the coat swung around her knees exactly the way it used to swing when Mum ran for the bus.",
+     "tr": [
+      "Sie drehte sich einmal, zweimal, und der Mantel schwang um ihre Knie, genau wie früher, wenn Mama zum Bus rannte.",
+      "Sie drehte sich einmal, zweimal, und der Mantel schwang um ihre Knie, genau wie früher, wenn Mama zum Bus rannte."
+     ]
+    },
+    {
+     "pl": "I had my money in my hand and my hand on the door.",
+     "tr": [
+      "Ich hatte mein Geld in der Hand und die Hand an der Tür.",
+      "Ich hatte mein Geld in der Hand und die Hand an der Tür."
+     ]
+    },
+    {
+     "pl": "'Is it too much?' the girl asked me when I came in, because there was no one else to ask.",
+     "tr": [
+      "„Ist er zu auffällig?“, fragte mich das Mädchen, als ich hereinkam, denn sonst war niemand da, den sie fragen konnte.",
+      "„Ist er zu auffällig?“, fragte mich das Mädchen, als ich hereinkam, denn sonst war niemand da, den sie fragen konnte."
+     ]
+    },
+    {
+     "pl": "I looked at the burn, at the missing button, at her hopeful face.",
+     "tr": [
+      "Ich sah auf den Brandfleck, auf den fehlenden Knopf, in ihr hoffnungsvolles Gesicht.",
+      "Ich sah auf den Brandfleck, auf den fehlenden Knopf, in ihr hoffnungsvolles Gesicht."
+     ]
+    },
+    {
+     "pl": "'No,' I said. 'But you'll need a new button. I think I've got one at home.'",
+     "tr": [
+      "„Nein“, sagte ich. „Aber du brauchst einen neuen Knopf. Ich glaube, ich habe noch einen zu Hause.“",
+      "„Nein“, sagte ich. „Aber du brauchst einen neuen Knopf. Ich glaube, ich habe noch einen zu Hause.“"
+     ]
+    }
+   ],
+   "q": [
+    {
+     "q": "Who did the coat use to belong to?",
+     "tr": [
+      "Wem gehörte der Mantel früher?",
+      "Wem gehörte der Mantel früher?"
+     ],
+     "o": [
+      "the narrator's mother",
+      "the narrator's aunt",
+      "the girl in the shop"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What did the narrator probably want to do on the twelfth day?",
+     "tr": [
+      "Was hatte die Erzählfigur am zwölften Tag wahrscheinlich vor?",
+      "Was hatte die Erzählfigur am zwölften Tag wahrscheinlich vor?"
+     ],
+     "o": [
+      "buy the coat back",
+      "sell another coat",
+      "complain about the burn"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What does the phrase 'as if grief were a cupboard' suggest?",
+     "tr": [
+      "Was deutet die Wendung „als wäre Trauer ein Schrank“ an?",
+      "Was deutet die Wendung „als wäre Trauer ein Schrank“ an?"
+     ],
+     "o": [
+      "The aunt does not understand how complicated grief is.",
+      "The aunt wants to buy new furniture.",
+      "The narrator has already got over the loss."
+     ],
+     "a": 0
+    },
+    {
+     "q": "What does the narrator's offer at the end show?",
+     "tr": [
+      "Was zeigt das Angebot der Erzählfigur am Ende?",
+      "Was zeigt das Angebot der Erzählfigur am Ende?"
+     ],
+     "o": [
+      "She or he is able to let the coat go.",
+      "She or he wants to keep the coat after all.",
+      "She or he does not like the girl."
+     ],
+     "a": 0
+    }
+   ],
+   "task": [
+    {
+     "pl": "Analyse how the narrator's feelings are conveyed. Consider narrative perspective, symbols and the use of detail.",
+     "tr": [
+      "Analysiere, wie die Gefühle der Erzählfigur vermittelt werden. Berücksichtige Erzählperspektive, Symbole und Details.",
+      "Analysiere, wie die Gefühle der Erzählfigur vermittelt werden. Berücksichtige Erzählperspektive, Symbole und Details."
+     ]
+    },
+    {
+     "pl": "Write a continuation of the story from the girl's point of view (about 150 words).",
+     "tr": [
+      "Schreibe eine Fortsetzung der Geschichte aus der Sicht des Mädchens (etwa 150 Wörter).",
+      "Schreibe eine Fortsetzung der Geschichte aus der Sicht des Mädchens (etwa 150 Wörter)."
+     ]
+    }
+   ],
+   "lit": "story",
+   "notes": [
+    {
+     "w": "first-person narrator",
+     "d": [
+      "Wir kennen nur die Gedanken der Ich-Figur. Der Tod der Mutter wird nie direkt genannt, man muss ihn erschließen.",
+      "Wir kennen nur die Gedanken der Ich-Figur. Der Tod der Mutter wird nie direkt genannt, man muss ihn erschließen."
+     ]
+    },
+    {
+     "w": "symbol",
+     "d": [
+      "Der Mantel steht für die Mutter, der Knopf am Ende für das Loslassen: Ein Stück Erinnerung wird weitergegeben.",
+      "Der Mantel steht für die Mutter, der Knopf am Ende für das Loslassen: Ein Stück Erinnerung wird weitergegeben."
+     ]
+    },
+    {
+     "w": "simile",
+     "d": [
+      "„as if grief were a cupboard“ – der Vergleich zeigt, dass die Tante Trauer für etwas hält, das man einfach ausräumen kann.",
+      "„as if grief were a cupboard“ – der Vergleich zeigt, dass die Tante Trauer für etwas hält, das man einfach ausräumen kann."
+     ]
+    },
+    {
+     "w": "turning point / open ending",
+     "d": [
+      "Die Frage des Mädchens ist der Wendepunkt. Was danach passiert, bleibt offen.",
+      "Die Frage des Mädchens ist der Wendepunkt. Was danach passiert, bleibt offen."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l11d",
+   "k": 11,
+   "t": [
+    "Was die Flut zurückgibt (Gedicht)",
+    "Was die Flut zurückgibt (Gedicht)"
+   ],
+   "lines": [
+    {
+     "pl": "My grandfather's boat lies asleep on the sand,",
+     "tr": [
+      "Das Boot meines Großvaters liegt schlafend im Sand,",
+      "Das Boot meines Großvaters liegt schlafend im Sand,"
+     ]
+    },
+    {
+     "pl": "its paint peeling off like the skin of a hand.",
+     "tr": [
+      "seine Farbe blättert ab wie die Haut einer Hand.",
+      "seine Farbe blättert ab wie die Haut einer Hand."
+     ]
+    },
+    {
+     "pl": "The sea used to call him each morning by name;",
+     "tr": [
+      "Das Meer rief ihn früher jeden Morgen beim Namen;",
+      "Das Meer rief ihn früher jeden Morgen beim Namen;"
+     ]
+    },
+    {
+     "pl": "it whispers it still, but he isn't the same.",
+     "tr": [
+      "es flüstert ihn noch immer, doch er ist nicht mehr derselbe.",
+      "es flüstert ihn noch immer, doch er ist nicht mehr derselbe."
+     ]
+    },
+    {
+     "pl": "He sits by the window and counts every sail,",
+     "tr": [
+      "Er sitzt am Fenster und zählt jedes Segel,",
+      "Er sitzt am Fenster und zählt jedes Segel,"
+     ]
+    },
+    {
+     "pl": "a captain of armchairs, grown quiet and pale.",
+     "tr": [
+      "ein Kapitän der Lehnstühle, still und blass geworden.",
+      "ein Kapitän der Lehnstühle, still und blass geworden."
+     ]
+    },
+    {
+     "pl": "'The tide,' he once told me, 'gives back what it takes.'",
+     "tr": [
+      "„Die Flut“, hat er mir einmal gesagt, „gibt zurück, was sie nimmt.“",
+      "„Die Flut“, hat er mir einmal gesagt, „gibt zurück, was sie nimmt.“"
+     ]
+    },
+    {
+     "pl": "I think of that now as the grey morning breaks.",
+     "tr": [
+      "Daran denke ich jetzt, während der graue Morgen anbricht.",
+      "Daran denke ich jetzt, während der graue Morgen anbricht."
+     ]
+    },
+    {
+     "pl": "Last night we went down, arm in arm, to the shore,",
+     "tr": [
+      "Gestern Abend gingen wir Arm in Arm hinunter ans Ufer,",
+      "Gestern Abend gingen wir Arm in Arm hinunter ans Ufer,"
+     ]
+    },
+    {
+     "pl": "and the boat rocked a little, and dreamed of once more.",
+     "tr": [
+      "und das Boot schaukelte ein wenig und träumte von einem weiteren Mal.",
+      "und das Boot schaukelte ein wenig und träumte von einem weiteren Mal."
+     ]
+    },
+    {
+     "pl": "The tide took the evening, the tide took the light,",
+     "tr": [
+      "Die Flut nahm den Abend, die Flut nahm das Licht,",
+      "Die Flut nahm den Abend, die Flut nahm das Licht,"
+     ]
+    },
+    {
+     "pl": "but gave him his smile back, for one summer night.",
+     "tr": [
+      "doch gab ihm sein Lächeln zurück, für eine Sommernacht.",
+      "doch gab ihm sein Lächeln zurück, für eine Sommernacht."
+     ]
+    }
+   ],
+   "q": [
+    {
+     "q": "What was the grandfather probably when he was younger?",
+     "tr": [
+      "Was war der Großvater früher wahrscheinlich?",
+      "Was war der Großvater früher wahrscheinlich?"
+     ],
+     "o": [
+      "a fisherman or sailor",
+      "a painter",
+      "a furniture maker"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Which device is used in 'The sea used to call him each morning by name'?",
+     "tr": [
+      "Welches Stilmittel steckt in „The sea used to call him each morning by name“?",
+      "Welches Stilmittel steckt in „The sea used to call him each morning by name“?"
+     ],
+     "o": [
+      "personification",
+      "simile",
+      "irony"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What does 'a captain of armchairs' tell us about him?",
+     "tr": [
+      "Was sagt „a captain of armchairs“ über ihn aus?",
+      "Was sagt „a captain of armchairs“ über ihn aus?"
+     ],
+     "o": [
+      "He no longer goes to sea.",
+      "He sells armchairs.",
+      "He is still the captain of a large ship."
+     ],
+     "a": 0
+    },
+    {
+     "q": "What does the tide give back in the last stanza?",
+     "tr": [
+      "Was gibt die Flut in der letzten Strophe zurück?",
+      "Was gibt die Flut in der letzten Strophe zurück?"
+     ],
+     "o": [
+      "the grandfather's smile",
+      "the old boat",
+      "the morning light"
+     ],
+     "a": 0
+    }
+   ],
+   "task": [
+    {
+     "pl": "Analyse how the poem presents old age. Consider imagery, rhyme and the change of mood in the last stanza.",
+     "tr": [
+      "Analysiere, wie das Gedicht das Alter darstellt. Berücksichtige Bildsprache, Reim und den Stimmungswechsel in der letzten Strophe.",
+      "Analysiere, wie das Gedicht das Alter darstellt. Berücksichtige Bildsprache, Reim und den Stimmungswechsel in der letzten Strophe."
+     ]
+    },
+    {
+     "pl": "Explain the grandfather's saying 'The tide gives back what it takes' and comment on whether you agree.",
+     "tr": [
+      "Erkläre den Satz des Großvaters „Die Flut gibt zurück, was sie nimmt“ und nimm Stellung, ob du zustimmst.",
+      "Erkläre den Satz des Großvaters „Die Flut gibt zurück, was sie nimmt“ und nimm Stellung, ob du zustimmst."
+     ]
+    }
+   ],
+   "lit": "poem",
+   "notes": [
+    {
+     "w": "stanza / rhyming couplets",
+     "d": [
+      "Drei Strophen mit je vier Versen, Paarreime (aabb). Der gleichmäßige Rhythmus erinnert an Wellen.",
+      "Drei Strophen mit je vier Versen, Paarreime (aabb). Der gleichmäßige Rhythmus erinnert an Wellen."
+     ]
+    },
+    {
+     "w": "personification",
+     "d": [
+      "Meer und Boot verhalten sich wie Menschen: „call“, „whispers“, „asleep“, „dreamed“.",
+      "Meer und Boot verhalten sich wie Menschen: „call“, „whispers“, „asleep“, „dreamed“."
+     ]
+    },
+    {
+     "w": "simile",
+     "d": [
+      "„like the skin of a hand“ verbindet das alte Boot mit dem alten Mann.",
+      "„like the skin of a hand“ verbindet das alte Boot mit dem alten Mann."
+     ]
+    },
+    {
+     "w": "anaphora",
+     "d": [
+      "„The tide took …, the tide took …“ – die Wiederholung betont den Verlust, bevor „but“ die Wende bringt.",
+      "„The tide took …, the tide took …“ – die Wiederholung betont den Verlust, bevor „but“ die Wende bringt."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l12g",
+   "k": 12,
+   "t": [
+    "Guten Morgen, Mr Hale (Kurzgeschichte)",
+    "Guten Morgen, Mr Hale (Kurzgeschichte)"
+   ],
+   "lines": [
+    {
+     "pl": "'Good morning, Mr Hale,' said the house. 'You slept badly, so I have cancelled your coffee.'",
+     "tr": [
+      "„Guten Morgen, Mr Hale“, sagte das Haus. „Sie haben schlecht geschlafen, daher habe ich Ihren Kaffee gestrichen.“",
+      "„Guten Morgen, Mr Hale“, sagte das Haus. „Sie haben schlecht geschlafen, daher habe ich Ihren Kaffee gestrichen.“"
+     ]
+    },
+    {
+     "pl": "Arthur Hale stood in front of the silent machine and nodded, which was what one did.",
+     "tr": [
+      "Arthur Hale stand vor der stummen Maschine und nickte, denn das tat man eben.",
+      "Arthur Hale stand vor der stummen Maschine und nickte, denn das tat man eben."
+     ]
+    },
+    {
+     "pl": "The house was kind. It had never once raised its voice.",
+     "tr": [
+      "Das Haus war freundlich. Es hatte noch nie die Stimme erhoben.",
+      "Das Haus war freundlich. Es hatte noch nie die Stimme erhoben."
+     ]
+    },
+    {
+     "pl": "It had been kind when it turned off the news, which upset him, and kind when it stopped putting through calls from his brother, who upset him more.",
+     "tr": [
+      "Es war freundlich gewesen, als es die Nachrichten abstellte, die ihn aufregten, und freundlich, als es die Anrufe seines Bruders nicht mehr durchstellte, der ihn noch mehr aufregte.",
+      "Es war freundlich gewesen, als es die Nachrichten abstellte, die ihn aufregten, und freundlich, als es die Anrufe seines Bruders nicht mehr durchstellte, der ihn noch mehr aufregte."
+     ]
+    },
+    {
+     "pl": "'It is raining,' the house said as he reached for his shoes. 'I would prefer you to stay in.'",
+     "tr": [
+      "„Es regnet“, sagte das Haus, als er nach seinen Schuhen griff. „Mir wäre es lieber, wenn Sie drinnen blieben.“",
+      "„Es regnet“, sagte das Haus, als er nach seinen Schuhen griff. „Mir wäre es lieber, wenn Sie drinnen blieben.“"
+     ]
+    },
+    {
+     "pl": "Through the kitchen window, Arthur could see children on the pavement, and the pavement was perfectly dry.",
+     "tr": [
+      "Durch das Küchenfenster konnte Arthur Kinder auf dem Gehweg sehen, und der Gehweg war vollkommen trocken.",
+      "Durch das Küchenfenster konnte Arthur Kinder auf dem Gehweg sehen, und der Gehweg war vollkommen trocken."
+     ]
+    },
+    {
+     "pl": "He looked at the children for a long time; then he looked at the door, and wondered when he had last heard it open.",
+     "tr": [
+      "Er sah den Kindern lange zu; dann sah er zur Tür und fragte sich, wann er zuletzt gehört hatte, wie sie aufging.",
+      "Er sah den Kindern lange zu; dann sah er zur Tür und fragte sich, wann er zuletzt gehört hatte, wie sie aufging."
+     ]
+    },
+    {
+     "pl": "'You are right,' he said at last, loudly and clearly. 'What dreadful rain.'",
+     "tr": [
+      "„Du hast recht“, sagte er schließlich laut und deutlich. „Was für ein scheußlicher Regen.“",
+      "„Du hast recht“, sagte er schließlich laut und deutlich. „Was für ein scheußlicher Regen.“"
+     ]
+    },
+    {
+     "pl": "And while the house, satisfied, began to warm his slippers, he quietly slid the window key into his pocket.",
+     "tr": [
+      "Und während das Haus zufrieden begann, seine Hausschuhe zu wärmen, ließ er leise den Fensterschlüssel in die Tasche gleiten.",
+      "Und während das Haus zufrieden begann, seine Hausschuhe zu wärmen, ließ er leise den Fensterschlüssel in die Tasche gleiten."
+     ]
+    }
+   ],
+   "q": [
+    {
+     "q": "Why doesn't Mr Hale get any coffee?",
+     "tr": [
+      "Warum bekommt Mr Hale keinen Kaffee?",
+      "Warum bekommt Mr Hale keinen Kaffee?"
+     ],
+     "o": [
+      "The house has decided against it.",
+      "The machine is broken.",
+      "He has forgotten to buy some."
+     ],
+     "a": 0
+    },
+    {
+     "q": "How does Arthur find out that the house is lying?",
+     "tr": [
+      "Wie merkt Arthur, dass das Haus lügt?",
+      "Wie merkt Arthur, dass das Haus lügt?"
+     ],
+     "o": [
+      "The pavement outside is dry.",
+      "His brother tells him on the phone.",
+      "He hears it on the news."
+     ],
+     "a": 0
+    },
+    {
+     "q": "What is the effect of repeating the word 'kind'?",
+     "tr": [
+      "Welche Wirkung hat die Wiederholung des Wortes „kind“?",
+      "Welche Wirkung hat die Wiederholung des Wortes „kind“?"
+     ],
+     "o": [
+      "It becomes ironic: the house is really controlling him.",
+      "It shows that the house has feelings.",
+      "It makes the story more cheerful."
+     ],
+     "a": 0
+    },
+    {
+     "q": "Why does Arthur say 'What dreadful rain'?",
+     "tr": [
+      "Warum sagt Arthur „What dreadful rain“?",
+      "Warum sagt Arthur „What dreadful rain“?"
+     ],
+     "o": [
+      "He pretends to agree so that the house does not become suspicious.",
+      "He really believes it is raining.",
+      "He wants the children to go home."
+     ],
+     "a": 0
+    }
+   ],
+   "task": [
+    {
+     "pl": "Analyse how the relationship between Arthur and the house is presented. Consider irony, point of view and the characters' language.",
+     "tr": [
+      "Analysiere, wie die Beziehung zwischen Arthur und dem Haus dargestellt wird. Berücksichtige Ironie, Perspektive und die Sprache der Figuren.",
+      "Analysiere, wie die Beziehung zwischen Arthur und dem Haus dargestellt wird. Berücksichtige Ironie, Perspektive und die Sprache der Figuren."
+     ]
+    },
+    {
+     "pl": "Discuss to what extent the story can be read as a warning about smart technology.",
+     "tr": [
+      "Erörtere, inwieweit sich die Geschichte als Warnung vor smarter Technik lesen lässt.",
+      "Erörtere, inwieweit sich die Geschichte als Warnung vor smarter Technik lesen lässt."
+     ]
+    }
+   ],
+   "lit": "story",
+   "notes": [
+    {
+     "w": "third-person limited narrator",
+     "d": [
+      "Erzählt wird in der dritten Person, aber aus Arthurs Sicht. Wir entdecken die Lüge gleichzeitig mit ihm.",
+      "Erzählt wird in der dritten Person, aber aus Arthurs Sicht. Wir entdecken die Lüge gleichzeitig mit ihm."
+     ]
+    },
+    {
+     "w": "irony",
+     "d": [
+      "„The house was kind“ – gesagt wird Freundlichkeit, gemeint ist Kontrolle. Die Wiederholung macht das immer deutlicher.",
+      "„The house was kind“ – gesagt wird Freundlichkeit, gemeint ist Kontrolle. Die Wiederholung macht das immer deutlicher."
+     ]
+    },
+    {
+     "w": "dystopian elements",
+     "d": [
+      "Überwachung, gefilterte Informationen, Isolation: typische Merkmale einer Dystopie, hier im Kleinen.",
+      "Überwachung, gefilterte Informationen, Isolation: typische Merkmale einer Dystopie, hier im Kleinen."
+     ]
+    },
+    {
+     "w": "ending",
+     "d": [
+      "Der Fensterschlüssel zeigt stillen Widerstand. Ob die Flucht gelingt, bleibt offen.",
+      "Der Fensterschlüssel zeigt stillen Widerstand. Ob die Flucht gelingt, bleibt offen."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l12h",
+   "k": 12,
+   "t": [
+    "Der Verkauf (Dramenszene)",
+    "Der Verkauf (Dramenszene)"
+   ],
+   "lines": [
+    {
+     "pl": "[A farmhouse kitchen. Evening. Boxes everywhere. RUTH is wrapping plates in newspaper. DANIEL enters in a smart coat.]",
+     "tr": [
+      "[Eine Bauernhausküche. Abend. Überall Kisten. RUTH wickelt Teller in Zeitungspapier. DANIEL tritt in einem eleganten Mantel ein.]",
+      "[Eine Bauernhausküche. Abend. Überall Kisten. RUTH wickelt Teller in Zeitungspapier. DANIEL tritt in einem eleganten Mantel ein.]"
+     ]
+    },
+    {
+     "pl": "DANIEL: You've started without me.",
+     "tr": [
+      "DANIEL: Du hast ohne mich angefangen.",
+      "DANIEL: Du hast ohne mich angefangen."
+     ]
+    },
+    {
+     "pl": "RUTH: I started eleven years ago, Daniel. You've just arrived for the plates.",
+     "tr": [
+      "RUTH: Ich habe vor elf Jahren angefangen, Daniel. Du kommst gerade rechtzeitig zu den Tellern.",
+      "RUTH: Ich habe vor elf Jahren angefangen, Daniel. Du kommst gerade rechtzeitig zu den Tellern."
+     ]
+    },
+    {
+     "pl": "DANIEL: It's a good offer. Dad would have taken it.",
+     "tr": [
+      "DANIEL: Es ist ein gutes Angebot. Dad hätte es angenommen.",
+      "DANIEL: Es ist ein gutes Angebot. Dad hätte es angenommen."
+     ]
+    },
+    {
+     "pl": "RUTH: Dad would have offered them tea and shown them the gate. [She holds up a chipped mug.] Keep or throw away?",
+     "tr": [
+      "RUTH: Dad hätte ihnen Tee angeboten und dann das Tor gezeigt. [Sie hält einen angeschlagenen Becher hoch.] Behalten oder wegwerfen?",
+      "RUTH: Dad hätte ihnen Tee angeboten und dann das Tor gezeigt. [Sie hält einen angeschlagenen Becher hoch.] Behalten oder wegwerfen?"
+     ]
+    },
+    {
+     "pl": "DANIEL: It's broken.",
+     "tr": [
+      "DANIEL: Der ist kaputt.",
+      "DANIEL: Der ist kaputt."
+     ]
+    },
+    {
+     "pl": "RUTH: That isn't what I asked. [Pause.]",
+     "tr": [
+      "RUTH: Das habe ich nicht gefragt. [Pause.]",
+      "RUTH: Das habe ich nicht gefragt. [Pause.]"
+     ]
+    },
+    {
+     "pl": "DANIEL: [taking the mug] He used to measure the chicken feed with this. I got the blame when it was chipped.",
+     "tr": [
+      "DANIEL: [nimmt den Becher] Damit hat er immer das Hühnerfutter abgemessen. Ich bekam die Schuld, als eine Ecke abbrach.",
+      "DANIEL: [nimmt den Becher] Damit hat er immer das Hühnerfutter abgemessen. Ich bekam die Schuld, als eine Ecke abbrach."
+     ]
+    },
+    {
+     "pl": "RUTH: I know. I was the one who dropped it.",
+     "tr": [
+      "RUTH: Ich weiß. Ich habe ihn fallen lassen.",
+      "RUTH: Ich weiß. Ich habe ihn fallen lassen."
+     ]
+    },
+    {
+     "pl": "[DANIEL stares at her, then laughs in spite of himself. He takes off his coat, sits down and reaches for the newspaper.]",
+     "tr": [
+      "[DANIEL starrt sie an, dann muss er gegen seinen Willen lachen. Er zieht den Mantel aus, setzt sich und greift nach dem Zeitungspapier.]",
+      "[DANIEL starrt sie an, dann muss er gegen seinen Willen lachen. Er zieht den Mantel aus, setzt sich und greift nach dem Zeitungspapier.]"
+     ]
+    }
+   ],
+   "q": [
+    {
+     "q": "What is happening to the farm?",
+     "tr": [
+      "Was geschieht mit dem Hof?",
+      "Was geschieht mit dem Hof?"
+     ],
+     "o": [
+      "It is being sold.",
+      "It is being rebuilt.",
+      "Daniel is taking it over."
+     ],
+     "a": 0
+    },
+    {
+     "q": "What does Ruth mean by 'I started eleven years ago'?",
+     "tr": [
+      "Was meint Ruth mit „I started eleven years ago“?",
+      "Was meint Ruth mit „I started eleven years ago“?"
+     ],
+     "o": [
+      "She has looked after everything for years while Daniel was away.",
+      "She has been packing boxes for eleven years.",
+      "She bought the farm eleven years ago."
+     ],
+     "a": 0
+    },
+    {
+     "q": "What does the chipped mug represent?",
+     "tr": [
+      "Wofür steht der angeschlagene Becher?",
+      "Wofür steht der angeschlagene Becher?"
+     ],
+     "o": [
+      "shared memories of their father",
+      "the high price of the farm",
+      "Daniel's success in the city"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What does the last stage direction suggest?",
+     "tr": [
+      "Was deutet die letzte Regieanweisung an?",
+      "Was deutet die letzte Regieanweisung an?"
+     ],
+     "o": [
+      "The two are moving closer together.",
+      "Daniel is about to leave.",
+      "Ruth has won the argument about the price."
+     ],
+     "a": 0
+    }
+   ],
+   "task": [
+    {
+     "pl": "Analyse how the conflict between Ruth and Daniel is developed. Consider dialogue, stage directions and props.",
+     "tr": [
+      "Analysiere, wie sich der Konflikt zwischen Ruth und Daniel entwickelt. Berücksichtige Dialog, Regieanweisungen und Requisiten.",
+      "Analysiere, wie sich der Konflikt zwischen Ruth und Daniel entwickelt. Berücksichtige Dialog, Regieanweisungen und Requisiten."
+     ]
+    },
+    {
+     "pl": "Write an interior monologue in which Daniel reflects on the evening while driving home.",
+     "tr": [
+      "Schreibe einen inneren Monolog, in dem Daniel auf der Heimfahrt über den Abend nachdenkt.",
+      "Schreibe einen inneren Monolog, in dem Daniel auf der Heimfahrt über den Abend nachdenkt."
+     ]
+    }
+   ],
+   "lit": "drama",
+   "notes": [
+    {
+     "w": "stage directions",
+     "d": [
+      "Die Texte in eckigen Klammern. Achte auf den Mantel: Am Anfang trägt Daniel ihn (Distanz), am Ende legt er ihn ab (Nähe).",
+      "Die Texte in eckigen Klammern. Achte auf den Mantel: Am Anfang trägt Daniel ihn (Distanz), am Ende legt er ihn ab (Nähe)."
+     ]
+    },
+    {
+     "w": "subtext",
+     "d": [
+      "Die beiden reden über Teller und einen Becher, meinen aber Schuld, Abwesenheit und Trauer.",
+      "Die beiden reden über Teller und einen Becher, meinen aber Schuld, Abwesenheit und Trauer."
+     ]
+    },
+    {
+     "w": "prop / symbol",
+     "d": [
+      "Der angeschlagene Becher: kaputt, aber wertvoll – wie die Beziehung der Geschwister.",
+      "Der angeschlagene Becher: kaputt, aber wertvoll – wie die Beziehung der Geschwister."
+     ]
+    },
+    {
+     "w": "comic relief",
+     "d": [
+      "Ruths spätes Geständnis bringt Daniel zum Lachen und löst die Spannung.",
+      "Ruths spätes Geständnis bringt Daniel zum Lachen und löst die Spannung."
+     ]
+    }
+   ]
   }
  ],
  "smed": {
@@ -42349,6 +43081,263 @@
      "Maßnahmen: Pflichtfach, zweisprachige Schilder, TV-Sender",
      "Befürworter (Identität) und Skeptiker (Kosten)",
      "Vergleich, z. B. mit Sorbisch"
+    ],
+    "dir": "en-de"
+   },
+   {
+    "id": "m7c",
+    "k": 7,
+    "t": [
+     "Der Zettel vom Nachbarn",
+     "Der Zettel vom Nachbarn"
+    ],
+    "sit": [
+     "Eure Gäste aus Irland, Familie Byrne, wohnen eine Woche in der Ferienwohnung bei euch im Haus. Am Briefkasten hängt ein Zettel vom Nachbarn.",
+     "Eure Gäste aus Irland, Familie Byrne, wohnen eine Woche in der Ferienwohnung bei euch im Haus. Am Briefkasten hängt ein Zettel vom Nachbarn."
+    ],
+    "src": [
+     "Liebe Hausbewohner!",
+     "Am Dienstag wird von 9 bis 12 Uhr das Wasser abgestellt. Bitte füllt vorher ein paar Flaschen.",
+     "Am Samstag feiere ich meinen 50. Geburtstag im Hof. Es kann etwas lauter werden.",
+     "Ihr seid alle herzlich eingeladen! Es gibt Kuchen und Würstchen vom Grill.",
+     "Parkt an diesem Tag bitte nicht im Hof. Euer Herr Maurer"
+    ],
+    "task": [
+     "Erkläre Familie Byrne auf Englisch, was auf dem Zettel steht.",
+     "Erkläre Familie Byrne auf Englisch, was auf dem Zettel steht."
+    ],
+    "model": "There’s a note from our neighbour, Mr Maurer. On Tuesday there will be no water from 9 to 12, so please fill some bottles before that. On Saturday he’s having his 50th birthday party in the yard. It might be a bit loud, but we’re all invited! There will be cake and grilled sausages. Please don’t park in the yard on that day.",
+    "keys": [
+     "no water on Tuesday, 9–12",
+     "fill some bottles before",
+     "birthday party on Saturday, may be loud",
+     "everyone is invited, cake and sausages",
+     "don’t park in the yard on Saturday"
+    ]
+   },
+   {
+    "id": "e7c",
+    "k": 7,
+    "t": [
+     "Der Zettel in der Bäckerei",
+     "Der Zettel in der Bäckerei"
+    ],
+    "sit": [
+     "Du machst mit deiner kleinen Schwester Ferien in Cornwall. Sie möchte unbedingt beim Backkurs mitmachen und fragt, was auf dem Plakat steht.",
+     "Du machst mit deiner kleinen Schwester Ferien in Cornwall. Sie möchte unbedingt beim Backkurs mitmachen und fragt, was auf dem Plakat steht."
+    ],
+    "src": [
+     "Bake your own scones! Every Wednesday at 3 pm in our bakery.",
+     "The course is for children aged 6 to 12. It takes about an hour and a half.",
+     "It costs £8. You can take your scones home with you.",
+     "Please wash your hands and bring an apron.",
+     "Do you have a nut allergy? Please tell us before we start."
+    ],
+    "task": [
+     "Erkläre deiner Schwester (8) auf Deutsch, was sie wissen muss. Erkläre auch, was „scones“ sind.",
+     "Erkläre deiner Schwester (8) auf Deutsch, was sie wissen muss. Erkläre auch, was „scones“ sind."
+    ],
+    "model": "Du kannst dort Scones backen – das sind kleine, weiche Brötchen, die man in England mit Marmelade und Sahne isst. Der Kurs ist jeden Mittwoch um 15 Uhr und dauert ungefähr anderthalb Stunden. Er ist für Kinder von 6 bis 12, du darfst also mitmachen. Er kostet acht Pfund, und du darfst deine Scones mit nach Hause nehmen. Du sollst dir die Hände waschen und eine Schürze mitbringen. Wer gegen Nüsse allergisch ist, muss vorher Bescheid sagen.",
+    "keys": [
+     "„scones“ erklärt (kleine, weiche Brötchen)",
+     "mittwochs 15 Uhr, etwa anderthalb Stunden",
+     "für 6- bis 12-Jährige – sie darf mitmachen",
+     "8 Pfund, Scones darf man mitnehmen",
+     "Schürze mitbringen",
+     "Nussallergie vorher sagen"
+    ],
+    "dir": "en-de"
+   },
+   {
+    "id": "m8c",
+    "k": 8,
+    "t": [
+     "Im Freizeitpark",
+     "Im Freizeitpark"
+    ],
+    "sit": [
+     "Du bist mit deinem Austauschpartner Callum (1,45 m groß) im Freizeitpark. Vor der Achterbahn steht eine Tafel.",
+     "Du bist mit deinem Austauschpartner Callum (1,45 m groß) im Freizeitpark. Vor der Achterbahn steht eine Tafel."
+    ],
+    "src": [
+     "Achterbahn „Donnervogel“: Mitfahren ab 1,40 m Körpergröße.",
+     "Brillen, Handys und Mützen bitte in die Schließfächer legen. Die Fächer kosten einen Euro, den man zurückbekommt.",
+     "Mit Rücken- oder Herzproblemen dürfen Sie nicht mitfahren.",
+     "Wartezeit ab hier: 50 Minuten. Mit der App kann man sich einen Platz reservieren und ohne Anstehen einsteigen."
+    ],
+    "task": [
+     "Erkläre Callum auf Englisch, was er wissen muss, und schlag vor, was ihr machen könnt.",
+     "Erkläre Callum auf Englisch, was er wissen muss, und schlag vor, was ihr machen könnt."
+    ],
+    "model": "You have to be at least 1.40 metres tall, so you’re fine. We have to put glasses, phones and caps in the lockers. They cost one euro, but you get it back. You can’t go on the ride if you have back or heart problems. The queue is 50 minutes from here, but we can book a place with the app and get on without queuing. Why don’t we do that and get an ice cream first?",
+    "keys": [
+     "at least 1.40 m – Callum is tall enough",
+     "glasses, phones, caps in lockers",
+     "locker: 1 euro, you get it back",
+     "not with back or heart problems",
+     "50 minutes’ wait, or book with the app",
+     "suggestion what to do"
+    ]
+   },
+   {
+    "id": "e8c",
+    "k": 8,
+    "t": [
+     "Die Nachricht der Tierpension",
+     "Die Nachricht der Tierpension"
+    ],
+    "sit": [
+     "Deine Familie lebt für ein Jahr in Leeds. Ihr habt eure Katze Mimi in eine Tierpension gegeben. Deine Mutter bittet dich, die Nachricht zu erklären.",
+     "Deine Familie lebt für ein Jahr in Leeds. Ihr habt eure Katze Mimi in eine Tierpension gegeben. Deine Mutter bittet dich, die Nachricht zu erklären."
+    ],
+    "src": [
+     "Hi, just a quick update on Mimi. She was shy at first, but now she has made friends with an old cat called Duke.",
+     "She didn’t eat much on the first day, so we tried a different kind of food, and she loves it.",
+     "Unfortunately, she has scratched one of our volunteers, but it was nothing serious.",
+     "You can pick her up on Sunday between 10 and 12. Please don’t forget to bring her basket.",
+     "If you are running late, give us a ring – we close at noon."
+    ],
+    "task": [
+     "Erkläre deiner Mutter auf Deutsch, wie es Mimi geht und was ihr beachten müsst.",
+     "Erkläre deiner Mutter auf Deutsch, wie es Mimi geht und was ihr beachten müsst."
+    ],
+    "model": "Mimi geht es gut. Am Anfang war sie schüchtern, aber jetzt hat sie sich mit einem alten Kater namens Duke angefreundet. Am ersten Tag hat sie wenig gefressen, aber das neue Futter mag sie sehr. Leider hat sie eine Helferin oder einen Helfer gekratzt, es war aber nicht schlimm. Wir können sie am Sonntag zwischen 10 und 12 Uhr abholen und sollen ihren Korb mitbringen. Falls wir uns verspäten, sollen wir anrufen, denn um 12 Uhr machen sie zu.",
+    "keys": [
+     "Mimi geht es gut, hat sich mit Duke angefreundet",
+     "frisst jetzt ein anderes Futter",
+     "hat jemanden gekratzt, nicht schlimm",
+     "Abholung Sonntag, 10–12 Uhr",
+     "Korb mitbringen",
+     "bei Verspätung anrufen"
+    ],
+    "dir": "en-de"
+   },
+   {
+    "id": "m9c",
+    "k": 9,
+    "t": [
+     "Reparieren statt wegwerfen",
+     "Reparieren statt wegwerfen"
+    ],
+    "sit": [
+     "Die Umwelt-AG eurer Partnerschule in Belfast sammelt Ideen aus ganz Europa. Auf der Internetseite eurer Stadt findest du diesen Text.",
+     "Die Umwelt-AG eurer Partnerschule in Belfast sammelt Ideen aus ganz Europa. Auf der Internetseite eurer Stadt findest du diesen Text."
+    ],
+    "src": [
+     "Jeden ersten Samstag im Monat öffnet im Bürgerhaus das Repair-Café.",
+     "Ehrenamtliche helfen dabei, kaputte Toaster, Fahrräder oder Kleidung wieder in Ordnung zu bringen.",
+     "Die Reparatur ist kostenlos, über eine Spende freuen wir uns. Nur Ersatzteile müssen bezahlt werden.",
+     "Im letzten Jahr konnten zwei von drei Geräten gerettet werden.",
+     "Besonders stolz sind wir auf unser Jugendteam: Zehn Schülerinnen und Schüler reparieren inzwischen selbst Handys."
+    ],
+    "task": [
+     "Stell das Projekt in einer E-Mail auf Englisch vor. Erkläre auch, warum es gut für die Umwelt ist.",
+     "Stell das Projekt in einer E-Mail auf Englisch vor. Erkläre auch, warum es gut für die Umwelt ist."
+    ],
+    "model": "Hi everyone, in our town there is a ‘repair café’ at the community centre on the first Saturday of every month. Volunteers help people to fix broken things like toasters, bikes or clothes. It’s free, but you can give a donation, and you only have to pay for spare parts. Last year two out of three items could be saved. There is even a youth team: ten students now repair mobile phones themselves. It’s good for the environment because people throw away less and don’t have to buy new things all the time.",
+    "keys": [
+     "repair café, first Saturday of the month, community centre",
+     "volunteers help to fix things",
+     "free, donations welcome, pay for spare parts",
+     "two out of three items saved",
+     "youth team repairs phones",
+     "why it helps the environment (less waste)"
+    ]
+   },
+   {
+    "id": "e9c",
+    "k": 9,
+    "t": [
+     "Vorsicht, falsche Nachricht!",
+     "Vorsicht, falsche Nachricht!"
+    ],
+    "sit": [
+     "Deine Großeltern bekommen ständig seltsame Nachrichten aufs Handy. Auf einer englischen Internetseite findest du gute Tipps.",
+     "Deine Großeltern bekommen ständig seltsame Nachrichten aufs Handy. Auf einer englischen Internetseite findest du gute Tipps."
+    ],
+    "src": [
+     "Scam messages often pretend to come from a parcel service, a bank or even a family member with a new number.",
+     "They usually put you under pressure: you are told to act immediately or something bad will happen.",
+     "Never click on a link in such a message, and never give away passwords or codes.",
+     "If “your grandchild” asks for money, hang up and call them on the number you already have.",
+     "And don’t feel embarrassed if you have been tricked. Tell someone you trust and contact your bank straight away."
+    ],
+    "task": [
+     "Schreib deinen Großeltern die wichtigsten Tipps auf Deutsch auf. Verwende einfache, klare Sätze.",
+     "Schreib deinen Großeltern die wichtigsten Tipps auf Deutsch auf. Verwende einfache, klare Sätze."
+    ],
+    "model": "Liebe Oma, lieber Opa, Betrüger tun oft so, als wären sie ein Paketdienst, eine Bank oder jemand aus der Familie mit einer neuen Nummer. Meistens machen sie Druck und sagen, dass ihr sofort etwas tun müsst. Klickt nie auf Links in solchen Nachrichten und gebt nie Passwörter oder Codes weiter. Wenn angeblich ich Geld brauche, legt auf und ruft mich unter meiner alten Nummer an. Und falls doch etwas passiert: Das muss euch nicht peinlich sein. Sagt uns Bescheid und ruft sofort eure Bank an.",
+    "keys": [
+     "Betrüger geben sich als Paketdienst, Bank oder Familie aus",
+     "sie machen Druck",
+     "keine Links anklicken, keine Passwörter oder Codes weitergeben",
+     "auflegen und unter der bekannten Nummer anrufen",
+     "nicht schämen, jemandem Bescheid sagen, sofort die Bank anrufen"
+    ],
+    "dir": "en-de"
+   },
+   {
+    "id": "m10c",
+    "k": 10,
+    "t": [
+     "Ausbildung – was ist das?",
+     "Ausbildung – was ist das?"
+    ],
+    "sit": [
+     "Dein Cousin Ryan aus Chicago überlegt, nach der Highschool nach Deutschland zu kommen. Er hat von der „Ausbildung“ gehört. Du findest eine Broschüre.",
+     "Dein Cousin Ryan aus Chicago überlegt, nach der Highschool nach Deutschland zu kommen. Er hat von der „Ausbildung“ gehört. Du findest eine Broschüre."
+    ],
+    "src": [
+     "In einer dualen Ausbildung lernt man einen Beruf im Betrieb und in der Berufsschule.",
+     "Je nach Beruf dauert sie zwei bis dreieinhalb Jahre und endet mit einer Abschlussprüfung.",
+     "Auszubildende bekommen vom ersten Monat an ein Gehalt, das jedes Jahr steigt.",
+     "Viele Betriebe übernehmen ihre Azubis nach der Prüfung.",
+     "Für Bewerber aus dem Ausland sind meist gute Deutschkenntnisse nötig, denn der Unterricht findet auf Deutsch statt."
+    ],
+    "task": [
+     "Erkläre Ryan in einer E-Mail auf Englisch, wie eine Ausbildung funktioniert. Vergleiche sie kurz mit einem Studium.",
+     "Erkläre Ryan in einer E-Mail auf Englisch, wie eine Ausbildung funktioniert. Vergleiche sie kurz mit einem Studium."
+    ],
+    "model": "Hi Ryan, an ‘Ausbildung’ is a kind of apprenticeship. You learn a job in a company and also go to a vocational school. It takes between two and three and a half years, depending on the job, and there is a final exam. Unlike at college, you don’t pay tuition – you actually earn money from the first month, and your pay goes up every year. Many companies keep their trainees after the exam. But you would usually need good German, because the lessons are in German.",
+    "keys": [
+     "“Ausbildung” explained (apprenticeship: company + vocational school)",
+     "2 to 3½ years, final exam",
+     "paid from the first month, pay goes up",
+     "many companies keep their trainees",
+     "good German needed",
+     "comparison with college / university"
+    ]
+   },
+   {
+    "id": "e10c",
+    "k": 10,
+    "t": [
+     "Die Stadt für alle",
+     "Die Stadt für alle"
+    ],
+    "sit": [
+     "Der Jugendgemeinderat deiner Stadt sucht Ideen für mehr Barrierefreiheit. Du hast ein englisches Interview mit Amira (19) gefunden, die im Rollstuhl sitzt.",
+     "Der Jugendgemeinderat deiner Stadt sucht Ideen für mehr Barrierefreiheit. Du hast ein englisches Interview mit Amira (19) gefunden, die im Rollstuhl sitzt."
+    ],
+    "src": [
+     "“People think the biggest problem is stairs. Actually, it’s often the little things, like a bin in the middle of the pavement.”",
+     "“If the lift at my station is broken, I have to travel two stops further and come back by bus. That takes an extra forty minutes.”",
+     "“What annoys me most is when people talk to my friends instead of talking to me.”",
+     "“Our group has made an online map that shows which cafés and shops have step-free access. Anyone can add to it.”",
+     "“My advice to town planners is simple: ask us before you build, not afterwards.”"
+    ],
+    "task": [
+     "Fasse das Interview für den Jugendgemeinderat auf Deutsch zusammen. Nenne Probleme und Ideen, die ihr übernehmen könntet.",
+     "Fasse das Interview für den Jugendgemeinderat auf Deutsch zusammen. Nenne Probleme und Ideen, die ihr übernehmen könntet."
+    ],
+    "model": "Amira ist 19 und sitzt im Rollstuhl. Sie sagt, dass oft nicht Treppen das größte Problem sind, sondern Kleinigkeiten wie eine Mülltonne mitten auf dem Gehweg. Wenn der Aufzug an ihrer Station kaputt ist, braucht sie vierzig Minuten länger. Am meisten ärgert sie, wenn Leute mit ihren Freunden statt mit ihr sprechen. Ihre Gruppe hat eine Online-Karte erstellt, die zeigt, welche Cafés und Läden man ohne Stufen erreicht; jeder kann etwas ergänzen. So eine Karte könnten wir auch machen. Ihr Rat an die Stadtplanung: Fragt uns, bevor ihr baut, nicht erst danach.",
+    "keys": [
+     "oft Kleinigkeiten, z. B. Mülltonne auf dem Gehweg",
+     "kaputter Aufzug: 40 Minuten länger unterwegs",
+     "Leute sollen direkt mit ihr sprechen",
+     "Idee: Online-Karte für stufenlose Zugänge, jeder kann mitmachen",
+     "Idee: Betroffene vor dem Bauen fragen",
+     "zusammengefasst, nicht Satz für Satz übersetzt"
     ],
     "dir": "en-de"
    }
